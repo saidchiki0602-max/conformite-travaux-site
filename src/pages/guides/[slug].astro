@@ -35,7 +35,7 @@ const ld = [
 <section style="padding-top:clamp(24px,3vw,36px)"><div class="wrap" style="max-width:780px">
   <div class="rep"><div class="lbl">La réponse courte</div><p>{g.reponse}</p></div>
   <div class="art">
-    {g.sections.map(s => <><h2>{s.h}</h2>{s.p.map(x => <p set:html={x} />)}</>)}
+    {g.sections.map((s: any) => <><h2>{s.h}</h2>{s.p.map((x: string) => <p set:html={x} />)}{s.table && <div class="tbl"><table><thead><tr>{s.table.head.map((h: string) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r: string[]) => <tr>{r.map((c: string, i: number) => i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>)}</tr>)}</tbody></table></div>}{s.after && s.after.map((x: string) => <p set:html={x} />)}</>)}
   </div>
   <div class="src">
     <b>Textes de référence</b>
