@@ -16,4 +16,4 @@ const script = await import('./forms.client.js?raw').then(m => m.default);
   <div class="err" data-err hidden></div>
   <p style="font-size:12px;color:rgba(255,255,255,.4);margin-top:12px">Vos coordonnées servent à vous prévenir, à rien d'autre. Suppression sur simple demande à contact@kaertgroupe.com.</p>
 </form>
-<script is:inline define:vars={{ FORM_ENDPOINT: import.meta.env.PUBLIC_FORM_ENDPOINT ?? '', FORM_ANON: import.meta.env.PUBLIC_SUPABASE_ANON ?? '' }} set:html={script} />
+<script is:inline define:vars={{ FORM_ENDPOINT: (import.meta.env.PUBLIC_FORM_ENDPOINT || (import.meta.env.PUBLIC_SUPABASE_ANON ? (import.meta.env.PUBLIC_SUPABASE_URL || 'https://ibwtnvvudnmkiwtavwpe.supabase.co') + '/rest/v1/contacts_sites' : '')), FORM_ANON: import.meta.env.PUBLIC_SUPABASE_ANON ?? '' }} set:html={script} />

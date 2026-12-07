@@ -15,12 +15,15 @@ function wire(form,extra){
       err.hidden=false; btn.disabled=false; return;
     }
     fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','apikey':FORM_ANON,'Authorization':'Bearer '+FORM_ANON,'Prefer':'return=minimal'},body:JSON.stringify(payload)})
-      .then(function(r){ if(!r.ok) throw 0; ok.hidden=false; form.reset(); })
+      .then(function(r){ if(!r.ok) throw 0; ok.hidden=false; form.reset(); window.mesure&&window.mesure('formulaire',payload.role||form.id); })
       .catch(function(){ err.textContent='Envoi impossible pour le moment. Écrivez-nous à contact@kaertgroupe.com.'; err.hidden=false; btn.disabled=false; });
   });
 }
 wire(document.getElementById('mailf'),function(){ var r=window._lastResult||{}; return 'test:'+JSON.stringify(r.answers||{})+' ko='+r.ko+' warn='+r.warn+' ok='+r.ok; });
 wire(document.getElementById('waitf'));
+
+/* Test terminé : compté (sans les réponses) pour savoir combien vont au bout. */
+window.addEventListener('ct:result',function(){ var r=window._lastResult||{}; window.mesure&&window.mesure('outil','test:'+(r.ko?'bloquant':r.warn?'a-verifier':'ok')); });
 
 /* Le visiteur a cliqué depuis une offre : le formulaire s'ouvre déjà à son rôle. */
 document.addEventListener('click', function (e) {

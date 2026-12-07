@@ -1,4 +1,5 @@
 ---
+import Mesure from '../components/Mesure.astro';
 // Enveloppe commune : <head>, balises Google / réseaux, Organization + SoftwareApplication.
 // Aucune phrase destinée au visiteur ici — elles vivent dans src/data/pages/*.json.
 import '@fontsource/inter/400.css';
@@ -65,5 +66,6 @@ const app = {
 <body>
   <slot />
   {CF && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: CF })}></script>}
+  <Mesure site="conformitetravaux" />
 </body>
 </html>

@@ -62,4 +62,4 @@ const script = engine.replace(/^export function/gm, 'function') + '\n' + client;
   </div>
 </div>
 
-<script is:inline define:vars={{ GUIDES, FORM_ENDPOINT: import.meta.env.PUBLIC_FORM_ENDPOINT ?? '', FORM_ANON: import.meta.env.PUBLIC_SUPABASE_ANON ?? '' }} set:html={script} />
+<script is:inline define:vars={{ GUIDES, FORM_ENDPOINT: (import.meta.env.PUBLIC_FORM_ENDPOINT || (import.meta.env.PUBLIC_SUPABASE_ANON ? (import.meta.env.PUBLIC_SUPABASE_URL || 'https://ibwtnvvudnmkiwtavwpe.supabase.co') + '/rest/v1/contacts_sites' : '')), FORM_ANON: import.meta.env.PUBLIC_SUPABASE_ANON ?? '' }} set:html={script} />
