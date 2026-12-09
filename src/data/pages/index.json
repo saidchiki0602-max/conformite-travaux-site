@@ -3,9 +3,9 @@
   "description": "Conformité de la maison avant la vente : les pièces de travaux que le notaire exigera (permis, achèvement, assurances), ce qui manque, comment régulariser.",
   "path": "/",
   "hero": {
-    "who": "Vendeurs · agents immobiliers · notaires",
-    "h1": "Vendre une maison après des travaux : les pièces que le notaire va exiger, trouvées avant la signature.",
-    "sub": "Extension, véranda, piscine, électricité refaite, maison construite soi-même : le notaire va demander des papiers que personne n'a préparés. Cinq questions, et vous savez lesquels, ce que leur absence coûte, et comment régulariser à temps.",
+    "who": "Vous vendez une maison qui a eu des travaux",
+    "h1": "Vendre une maison après travaux sans blocage : les pièces du notaire, trouvées avant la signature.",
+    "sub": "Vendez au prix et à la date prévus, sans mauvaise surprise chez le notaire ni litige avec l'acheteur. Extension, véranda, piscine, électricité refaite : cinq questions, et vous savez quels papiers manquent, ce que leur absence coûte, et comment régulariser à temps.",
     "cta": "Faire le test gratuit",
     "cta2": "Pour les agences et les études",
     "fine": "Sans compte · 2 minutes · <b>fondé sur le Code de l'urbanisme et le Code des assurances</b>, pas sur des généralités"
@@ -259,5 +259,27 @@
       }
     ],
     "note": "Si la mairie répond qu'elle n'a aucune trace à cette adresse, vous recevez sa réponse et le bouton de remboursement apparaît dans votre dossier : un clic, rendu sous trois jours. Personne à appeler, personne à convaincre."
+  },
+  "gains": {
+    "lbl": "Ce que vous y gagnez",
+    "h2": "Une vente qui se passe comme prévu.",
+    "items": [
+      {
+        "t": "La vente ne bloque pas",
+        "p": "Les pièces manquantes sont repérées avant le compromis, quand il reste le temps de régulariser. Pas trois semaines avant la signature."
+      },
+      {
+        "t": "Votre prix tient",
+        "p": "Un dossier incomplet découvert tard, c'est souvent une baisse de prix demandée au dernier moment. Un dossier complet, c'est un argument de plus."
+      },
+      {
+        "t": "Pas de litige après la vente",
+        "p": "Un acheteur qui découvre un problème non signalé peut se retourner contre vous. Un dossier clair vous protège."
+      },
+      {
+        "t": "Rien à courir après",
+        "p": "Les courriers à la mairie sont rédigés à votre nom et les relances se font toutes seules. Vous suivez, vous ne cherchez pas."
+      }
+    ]
   }
 }

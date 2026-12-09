@@ -31,6 +31,12 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
   <a class="btn s" href={L('/#pourqui')}>{d.probar.cta}</a>
 </div></aside>
 
+<section class="recois" id="gains"><div class="wrap">
+  <div class="lbl">{d.gains.lbl}</div>
+  <h2 style="margin-top:12px">{d.gains.h2}</h2>
+  <div class="tl2">{d.gains.items.map(i => <div><b>{i.t}</b><p>{i.p}</p></div>)}</div>
+</div></section>
+
 <section class="outil" id="outil"><div class="wrap">
   <div class="head">
     <div><div class="lbl">{d.outil.lbl}</div><h2 style="margin-top:12px">{d.outil.h2}</h2></div>
