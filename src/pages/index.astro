@@ -45,24 +45,16 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
   <Tool />
 </div></section>
 
-<section class="recois"><div class="wrap">
-  <div class="lbl">{d.recois.lbl}</div>
-  <h2 style="margin-top:12px">{d.recois.h2}</h2>
-  <p class="sub" style="margin-top:14px">{d.recois.sub}</p>
-  <div class="tl2">{d.recois.items.map(i => <div><b>{i.t}</b><p>{i.p}</p></div>)}</div>
-  <p class="note2">{d.recois.note}</p>
-</div></section>
-
 <section class="who" id="pourqui"><div class="wrap">
   <div class="lbl">{d.pourqui.lbl}</div>
   <h2 style="margin-top:12px">{d.pourqui.h2}</h2>
-  <p class="sub" style="margin-top:14px">{d.pourqui.sub}</p>
+  <p class="sub" style="margin-top:14px">{d.pourqui.sub_home}</p>
   <div class="g">
     {d.pourqui.offres.map(o => (
       <div class={'card' + (o.feat ? ' feat' : '')}>
         <div class="lbl">{o.who}</div><h3>{o.t}</h3>
         <div class="pr">{o.pr}<span>{o.unit}</span></div>
-        <ul>{o.items.map(i => <li><i>§</i>{i}</li>)}</ul>
+        <ul>{o.items.slice(0, 3).map(i => <li><i>§</i><span>{i}</span></li>)}</ul>
         <a class={'btn ' + (o.feat ? 'p' : 's')} href={L('/#commencer')} data-role={o.role}>{o.cta}</a>
         <div class="note">{o.note}</div>
         <div class="note"><a href={L(o.page)} style="color:var(--acc);font-weight:700">En savoir plus →</a></div>
@@ -77,25 +69,16 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
   <div class="steps">
     {d.comment.steps.map((s, i) => <div class="st"><div class="n">0{i + 1}</div><b>{s.t}</b><p>{s.p}</p></div>)}
   </div>
-  <div class="claim">{d.comment.claims.map(c => <div><b>{c.t}</b><p>{c.p}</p></div>)}</div>
   <p class="sub" style="margin-top:22px"><a href={L('/comment-ca-marche/')} style="color:var(--acc);font-weight:700">Le fonctionnement en détail →</a></p>
-</div></section>
-
-<section class="gloss"><div class="wrap">
-  <div class="lbl">{d.gloss.lbl}</div>
-  <h2 style="margin-top:12px">{d.gloss.h2}</h2>
-  <p class="sub" style="margin-top:14px">{d.gloss.sub}</p>
-  <div class="g">{d.gloss.items.map(i => <div class="gi"><b>{i.t}</b><p>{i.p}</p></div>)}</div>
-  <p class="sub" style="margin-top:22px"><a href={L('/lexique/')} style="color:var(--acc);font-weight:700">Tout le lexique →</a></p>
 </div></section>
 
 <section class="verif"><div class="wrap">
   <div class="lbl">{d.verif.lbl}</div>
   <h2 style="margin-top:12px">{d.verif.h2}</h2>
   <div class="g">
-    {d.verif.items.map(i => <div class="vi" style={i.hl ? 'background:var(--accl)' : ''}><b style={i.hl ? 'color:var(--acc)' : ''}>{i.t}</b><p>{i.p}</p></div>)}
+    {d.verif.items.map(i => <details class="vi" style={i.hl ? 'background:var(--accl)' : ''}><summary><b style={i.hl ? 'color:var(--acc)' : ''}>{i.t}</b></summary><p>{i.p}</p></details>)}
   </div>
-  <p class="sub" style="margin-top:26px">Un cas précis ? <a href={L('/guides/')} style="color:var(--acc);font-weight:700">Les guides</a> détaillent les situations les plus fréquentes : extension sans permis, déclaration d'achèvement jamais déposée, véranda ou piscine non déclarée.</p>
+  <p class="sub" style="margin-top:26px">Un mot inconnu ? <a href={L('/lexique/')} style="color:var(--acc);font-weight:700">Le lexique</a> traduit DAACT, décennale, dommages-ouvrage. Un cas précis ? <a href={L('/guides/')} style="color:var(--acc);font-weight:700">Les guides</a> : extension sans permis, achèvement jamais déclaré, véranda ou piscine non déclarée.</p>
 </div></section>
 
 <Faq title={d.faq.title} items={d.faq.items} />

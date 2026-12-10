@@ -5,7 +5,7 @@
   "hero": {
     "who": "Vous vendez une maison qui a eu des travaux",
     "h1": "Vendre une maison après travaux sans blocage : les pièces du notaire, trouvées avant la signature.",
-    "sub": "Vendez au prix et à la date prévus, sans mauvaise surprise chez le notaire ni litige avec l'acheteur. Extension, véranda, piscine, électricité refaite : cinq questions, et vous savez quels papiers manquent, ce que leur absence coûte, et comment régulariser à temps.",
+    "sub": "Vendez au prix et à la date prévus, sans mauvaise surprise chez le notaire. Extension, véranda, piscine : cinq questions, et vous savez quels papiers manquent.",
     "cta": "Faire le test gratuit",
     "cta2": "Pour les agences et les études",
     "fine": "Sans compte · 2 minutes · <b>fondé sur le Code de l'urbanisme et le Code des assurances</b>, pas sur des généralités"
@@ -72,7 +72,8 @@
         "role": "Notaire ou clerc",
         "page": "/notaire-pieces-travaux-vente/"
       }
-    ]
+    ],
+    "sub_home": "Un dossier par bien, que chacun complète. Aucune offre n'est encore ouverte : laissez un e-mail, on vous prévient."
   },
   "comment": {
     "lbl": "Comment ça marche",
@@ -266,19 +267,19 @@
     "items": [
       {
         "t": "La vente ne bloque pas",
-        "p": "Les pièces manquantes sont repérées avant le compromis, quand il reste le temps de régulariser. Pas trois semaines avant la signature."
+        "p": "Les pièces manquantes repérées avant le compromis, quand il reste le temps de régulariser."
       },
       {
         "t": "Votre prix tient",
-        "p": "Un dossier incomplet découvert tard, c'est souvent une baisse de prix demandée au dernier moment. Un dossier complet, c'est un argument de plus."
+        "p": "Pas de baisse de prix demandée au dernier moment."
       },
       {
         "t": "Pas de litige après la vente",
-        "p": "Un acheteur qui découvre un problème non signalé peut se retourner contre vous. Un dossier clair vous protège."
+        "p": "Un dossier clair vous protège si l'acheteur se retourne contre vous."
       },
       {
         "t": "Rien à courir après",
-        "p": "Les courriers à la mairie sont rédigés à votre nom et les relances se font toutes seules. Vous suivez, vous ne cherchez pas."
+        "p": "Courriers rédigés à votre nom, relances automatiques."
       }
     ]
   }

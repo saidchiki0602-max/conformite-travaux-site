@@ -304,3 +304,8 @@ footer a{color:var(--ink2);text-decoration:none}
 .art thead th{color:var(--ink);font-weight:700;border-bottom:2px solid var(--line,#d0d0d0)}
 .art tbody th{color:var(--ink);font-weight:600}
 .art td{color:var(--ink2)}
+.verif .g{align-items:start}
+details.vi summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.vi summary::-webkit-details-marker{display:none}
+details.vi summary::after{content:"+";font-weight:700;color:var(--acc);font-size:18px}
+details.vi[open] summary::after{content:"–"}
