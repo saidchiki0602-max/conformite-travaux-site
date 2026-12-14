@@ -1,6 +1,8 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 14/12/2026
+- Guide « Véranda ou piscine non déclarée » recentré sur la véranda (même adresse) ; la partie piscine renvoie au guide Piscine.
+- Nouveaux guides : « Attestation de non-contestation de conformité et vente » et « Travaux sans permis : prescription de 6 ou 10 ans et vente ». Ajoutés au plan du site, à llms.txt et aux liens « À lire aussi ».
 - « À lire aussi » en bas de chaque guide : liens choisis par sujet voisin au lieu des 3 premiers guides de la liste. Chaque guide reçoit maintenant au moins 3 liens depuis le site (5 guides n'en avaient qu'un : garage, combles, abri, piscine, fenêtres).
 - Search Console : validation lancée le 11/12 pour les 8 pages « détectées, non indexées ».
 
