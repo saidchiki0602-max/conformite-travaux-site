@@ -41,9 +41,9 @@
  "guides/veranda-piscine-non-declaree-vente": {
   "requete": "véranda non déclarée",
   "variantes": [
-   "piscine non déclarée vente",
    "véranda non déclarée vendre maison",
-   "abri de jardin sans déclaration préalable"
+   "véranda sans déclaration préalable",
+   "carport sans déclaration"
   ],
   "intention": "Une annexe a été construite sans déclaration préalable.",
   "pourquoi": "Deuxième cause de dossier incomplet."
@@ -161,5 +161,25 @@
   "variantes": [],
   "intention": "",
   "pourquoi": ""
+ },
+ "guides/attestation-non-contestation-conformite-vente": {
+  "requete": "attestation de non-contestation de conformité",
+  "variantes": [
+   "certificat de conformité vente maison",
+   "notaire demande certificat de conformité",
+   "mairie ne délivre pas attestation de conformité"
+  ],
+  "intention": "Le notaire réclame la pièce avant la vente.",
+  "pourquoi": "Question réelle des vendeurs (forums, notaires)."
+ },
+ "guides/prescription-travaux-sans-permis-vente": {
+  "requete": "travaux sans permis prescription vente",
+  "variantes": [
+   "prescription 10 ans construction sans permis",
+   "construction illégale plus de 10 ans vente",
+   "travaux non déclarés prescription"
+  ],
+  "intention": "Le vendeur pense être couvert par la prescription.",
+  "pourquoi": "Croyance fréquente et partiellement fausse."
  }
 }

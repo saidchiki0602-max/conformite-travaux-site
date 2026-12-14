@@ -163,36 +163,40 @@
     "lies": [
       "vendre-maison-extension-sans-permis",
       "regulariser-construction-sans-permis",
-      "vendre-maison-construite-soi-meme"
+      "attestation-non-contestation-conformite-vente"
     ]
   },
   {
     "slug": "veranda-piscine-non-declaree-vente",
-    "title": "Véranda ou piscine non déclarée : vendre la maison",
-    "description": "Véranda, piscine ou abri non déclaré : les seuils qui imposaient une déclaration, la régularisation, et ce que le notaire exige à la vente d'une maison.",
-    "h1": "Véranda ou piscine non déclarée : la vente de la maison",
-    "chapo": "Les annexes sont la deuxième cause de dossier incomplet chez le notaire, souvent parce que le propriétaire ignorait qu'une formalité était due. Tout dépend de quelques seuils de surface.",
+    "title": "Véranda non déclarée : vendre la maison",
+    "description": "Véranda, abri ou carport jamais déclaré : les seuils qui imposaient une déclaration, la régularisation en un mois, et ce que le notaire attend à la vente.",
+    "h1": "Véranda non déclarée : ce qu'il faut régler avant la vente",
+    "chapo": "La véranda est l'annexe qu'on oublie le plus souvent de déclarer, parce qu'on la voit comme une pièce vitrée et non comme une construction. Le notaire, lui, la voit sur le plan et sur les photos de l'annonce.",
     "sections": [
       {
-        "h": "Véranda, abri, piscine : à partir de quelle surface faut-il déclarer ?",
+        "h": "Véranda, abri, carport : à partir de quelle surface faut-il déclarer ?",
         "p": [
-          "En dessous de 5 m² d'emprise au sol, une construction annexe ne demande aucune formalité. Entre 5 et 20 m², une déclaration préalable est exigée — seuil porté à 40 m² en zone urbaine couverte par un PLU, pour une extension d'un bâtiment existant. Au-delà, c'est le permis de construire.",
-          "Pour les piscines, le régime est propre : un bassin de moins de 10 m² ne demande rien ; entre 10 et 100 m² et sans abri de plus de 1,80 m de haut, une déclaration préalable ; au-delà, un permis. Un abri de piscine de plus de 1,80 m bascule à lui seul le dossier en permis de construire.",
-          "Vérifiez ces seuils avant de conclure à une irrégularité : beaucoup de propriétaires s'inquiètent pour un abri de jardin qui n'a jamais rien exigé."
+          "En dessous de 5 m² d'emprise au sol, une véranda ou une annexe ne demande aucune formalité. Entre 5 et 20 m², une déclaration préalable est exigée — seuil porté à 40 m² en zone urbaine couverte par un PLU, pour une extension d'un bâtiment existant. Au-delà, c'est le permis de construire.",
+          "Attention au seuil des 150 m² : si la véranda fait passer la surface totale de la maison au-dessus de 150 m², le permis devient obligatoire et le recours à un architecte aussi, même pour une petite véranda.",
+          "Vérifiez ces seuils avant de conclure à une irrégularité : beaucoup de propriétaires s'inquiètent pour un abri de jardin ou un carport qui n'a jamais rien exigé."
         ]
       },
       {
-        "h": "Piscine : quel dispositif de sécurité est exigé à la vente ?",
+        "h": "Que dit le notaire quand la véranda n'a jamais été déclarée ?",
         "p": [
-          "Toute piscine enterrée ou semi-enterrée, non close et privative, doit être équipée d'un dispositif de sécurité normalisé : barrière, alarme, couverture ou abri. L'attestation de conformité du fabricant ou de l'installateur est demandée à la vente, indépendamment de toute question d'urbanisme.",
-          "C'est une pièce qui se retrouve rarement du premier coup, et que l'installateur peut rééditer."
+          "Il ne refuse pas l'acte : la vente reste possible. Il doit en revanche informer l'acquéreur, et l'écrire dans la promesse et dans l'acte. C'est souvent là que la discussion sur le prix commence, parce que l'acquéreur reprend à son compte le risque d'un refus de la mairie pendant dix ans.",
+          "Le plus simple est d'arriver au compromis avec la régularisation déposée, ou au moins avec le récépissé de dépôt : l'acquéreur voit que le sujet est traité, et la clause devient une formalité."
         ]
       },
       {
-        "h": "Comment régulariser une véranda ou une piscine, et à quel prix ?",
+        "h": "Comment régulariser une véranda, et à quel prix ?",
         "p": [
-          "Une déclaration préalable de régularisation s'instruit en un mois. La taxe d'aménagement devient exigible si elle ne l'a jamais été : elle se calcule sur une valeur forfaitaire au mètre carré pour les annexes, et sur un forfait par mètre carré de bassin pour les piscines. C'est le vrai coût de l'opération, et il reste sans commune mesure avec une renégociation de prix.",
+          "Une déclaration préalable de régularisation s'instruit en un mois, comme une déclaration normale. Elle n'est acceptée que si la véranda respecte le PLU d'aujourd'hui (recul, hauteur, aspect) : c'est le premier point à vérifier.",
+          "La taxe d'aménagement devient exigible si elle ne l'a jamais été : elle se calcule sur la surface créée. C'est le vrai coût de l'opération, sans commune mesure avec une renégociation de prix.",
           "La surface créée doit aussi être signalée au service des impôts dans les quatre-vingt-dix jours de l'achèvement. Une véranda jamais déclarée, c'est une taxe foncière sous-évaluée — et un rappel qui tombera sur l'acquéreur."
+        ],
+        "after": [
+          "Vous avez aussi une piscine jamais déclarée ? Elle obéit à ses propres seuils et à une obligation de sécurité exigée à la vente : voir <a href=\"/guides/piscine-non-declaree-vente-maison/\">Piscine non déclarée : ce qu'il faut régler avant de vendre</a>."
         ]
       }
     ],
@@ -206,26 +210,26 @@
         "a": "Même régime que les annexes : rien en dessous de 5 m² d'emprise, déclaration préalable au-delà, permis passé les seuils. Le fait qu'il soit ouvert ne change pas le calcul de l'emprise."
       },
       {
-        "q": "La piscine augmente-t-elle la taxe foncière ?",
-        "a": "Oui, elle entre dans la valeur locative cadastrale. C'est précisément pour cela qu'elle doit être déclarée, et c'est ce que l'administration retrouve aujourd'hui par comparaison de vues aériennes."
+        "q": "Une véranda de plus de dix ans doit-elle être régularisée avant la vente ?",
+        "a": "Passé dix ans après l'achèvement, la mairie ne peut plus en principe refuser un nouveau permis à cause d'elle, sauf exceptions (construction qui exigeait un permis et n'en a jamais eu, zone à risque). La déclaration fiscale, elle, reste due."
       },
       {
-        "q": "Faut-il régulariser une piscine de plus de dix ans ?",
-        "a": "Le risque de démolition est prescrit, mais la déclaration fiscale reste due, et le dispositif de sécurité est exigé à la vente quelle que soit l'ancienneté."
+        "q": "La véranda augmente-t-elle la taxe foncière ?",
+        "a": "Oui, la surface créée entre dans la valeur locative cadastrale. C'est pour cela qu'elle doit être déclarée aux impôts, et c'est ce que l'administration retrouve aujourd'hui par comparaison de vues aériennes."
       }
     ],
-    "reponse": "Une véranda ou un abri de plus de 5 m² d'emprise au sol, et une piscine de plus de 10 m², devaient faire l'objet d'une déclaration préalable. Non déclarées, elles n'empêchent pas la vente mais doivent être signalées à l'acquéreur ; une déclaration préalable de régularisation s'instruit en un mois si la construction respecte le PLU.",
+    "reponse": "Une véranda de plus de 5 m² d'emprise au sol devait faire l'objet d'une déclaration préalable, et d'un permis au-delà de 20 m² (40 m² en zone urbaine d'un PLU, si la maison ne dépasse pas 150 m² après travaux). Non déclarée, elle n'empêche pas la vente mais doit être signalée à l'acquéreur ; une déclaration préalable de régularisation s'instruit en un mois si la véranda respecte le PLU.",
     "sources": [
-      "Code de l'urbanisme, art. R421-2, R421-9 et R421-17 (seuils de dispense et de déclaration préalable)",
-      "Code de la construction et de l'habitation, art. L134-10 (sécurité des piscines privatives)",
+      "Code de l'urbanisme, art. R421-9, R421-14 et R421-17 (seuils de dispense, de déclaration préalable et de permis)",
+      "Code de l'urbanisme, art. L421-9 (prescription administrative de dix ans et ses exceptions)",
       "Code général des impôts, art. 1406 (déclaration des constructions nouvelles)"
     ],
     "publie": "2026-11-21",
-    "maj": "2026-11-26",
+    "maj": "2026-12-14",
     "liens": [
       [
-        "Service-Public — Installation ou construction d'une piscine privative",
-        "https://www.service-public.gouv.fr/particuliers/vosdroits/F31404"
+        "Service-Public — Quelle autorisation pour construire une véranda ?",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F36768"
       ],
       [
         "Service-Public — Déclaration préalable de travaux",
@@ -237,9 +241,9 @@
       ]
     ],
     "lies": [
-      "piscine-non-declaree-vente-maison",
       "surface-non-declaree-taxe-fonciere",
-      "regulariser-construction-sans-permis"
+      "regulariser-construction-sans-permis",
+      "piscine-non-declaree-vente-maison"
     ]
   },
   {
@@ -328,7 +332,7 @@
     "lies": [
       "vendre-maison-extension-sans-permis",
       "abri-de-jardin-sans-autorisation",
-      "garage-transforme-en-chambre-sans-declaration"
+      "prescription-travaux-sans-permis-vente"
     ]
   },
   {
@@ -1050,6 +1054,141 @@
       "declaration-achevement-daact-non-deposee",
       "acheter-maison-travaux-non-declares",
       "regulariser-construction-sans-permis"
+    ]
+  },
+  {
+    "slug": "attestation-non-contestation-conformite-vente",
+    "title": "Attestation de non-contestation de conformité et vente",
+    "description": "Le notaire réclame l'attestation de non-contestation de conformité : ce qu'elle prouve, le délai, et que faire si la mairie ne répond pas.",
+    "h1": "Attestation de non-contestation de conformité : l'obtenir avant la vente",
+    "chapo": "C'est la pièce que les vendeurs découvrent le jour où le notaire la demande. Elle s'obtient pourtant en quinze jours quand la déclaration d'achèvement a été déposée — le problème commence quand elle ne l'a pas été.",
+    "reponse": "L'attestation de non-contestation de la conformité prouve que la mairie n'a pas contesté vos travaux dans les trois mois (cinq mois en cas de visite obligatoire) suivant le dépôt de la déclaration d'achèvement. Elle se demande par simple courrier à la mairie, qui doit la délivrer sous quinze jours ; à défaut, c'est le préfet qui la fournit. Sans déclaration d'achèvement déposée, il faut d'abord la déposer et attendre le délai.",
+    "sections": [
+      {
+        "h": "Que prouve exactement cette attestation ?",
+        "p": [
+          "Elle certifie qu'après le dépôt de votre déclaration attestant l'achèvement et la conformité des travaux (la DAACT), la mairie n'a pas contesté cette conformité dans le délai prévu. Ce délai est de trois mois, porté à cinq mois quand une visite de récolement est obligatoire (par exemple en site classé ou pour un établissement recevant du public).",
+          "Elle remplace en pratique l'ancien certificat de conformité. Le notaire la demande parce qu'une fois ce délai passé sans contestation, la mairie ne peut plus remettre en cause la conformité des travaux à l'autorisation, sauf fraude."
+        ]
+      },
+      {
+        "h": "Comment l'obtenir, et en combien de temps ?",
+        "p": [
+          "Si la DAACT a été déposée et que le délai de trois ou cinq mois est écoulé, il suffit d'en faire la demande écrite à la mairie : elle doit délivrer l'attestation sous quinzaine. Joignez le numéro du permis ou de la déclaration préalable et la date de dépôt de la DAACT.",
+          "Si la mairie ne répond pas ou refuse sans motif, la demande se fait au préfet, qui la fournit à sa place. Gardez une copie datée de chaque envoi : c'est ce que le notaire voudra voir si l'attestation tarde."
+        ]
+      },
+      {
+        "h": "Et si la déclaration d'achèvement n'a jamais été déposée ?",
+        "p": [
+          "C'est le cas le plus fréquent. Il faut alors déposer la DAACT maintenant, puis attendre le délai de contestation avant de demander l'attestation : comptez trois à cinq mois. Si la vente est proche, le notaire peut prévoir dans la promesse une condition suspensive liée à son obtention.",
+          "Si les travaux réalisés ne correspondent plus à l'autorisation (surface, ouvertures, implantation), déposer la DAACT déclenche un contrôle : mieux vaut d'abord régulariser l'écart par une demande modificative ou une déclaration de régularisation. Voir <a href=\"/guides/declaration-achevement-daact-non-deposee/\">Déclaration d'achèvement de travaux non déposée</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "L'attestation est-elle obligatoire pour vendre ?",
+        "a": "Aucun texte n'impose de la produire pour signer. Mais beaucoup de notaires la demandent pour les travaux de moins de dix ans, et peuvent en faire une condition suspensive de la vente."
+      },
+      {
+        "q": "La mairie peut-elle encore contester après l'attestation ?",
+        "a": "Non, sauf fraude. Une fois le délai de contestation passé, la conformité des travaux à l'autorisation ne peut plus être remise en cause par la mairie."
+      },
+      {
+        "q": "Faut-il cette attestation pour des travaux de plus de dix ans ?",
+        "a": "En général non : passé dix ans, la mairie ne peut plus en principe refuser de nouvelles autorisations à cause de ces travaux, sauf exceptions. Le notaire vérifie surtout que l'autorisation existait."
+      },
+      {
+        "q": "Combien coûte l'attestation ?",
+        "a": "Rien : elle se demande gratuitement à la mairie. Le seul coût éventuel est celui d'une régularisation si les travaux ne sont pas conformes."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. R462-1 à R462-10 (déclaration d'achèvement, délais de contestation, attestation)",
+      "Code de l'urbanisme, art. L462-2 (contrôle de la conformité et délai)"
+    ],
+    "publie": "2026-12-14",
+    "maj": "2026-12-14",
+    "liens": [
+      [
+        "Service-Public — Déclaration attestant l'achèvement et la conformité des travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1997"
+      ]
+    ],
+    "lies": [
+      "declaration-achevement-daact-non-deposee",
+      "vendre-maison-construite-soi-meme",
+      "regulariser-construction-sans-permis"
+    ]
+  },
+  {
+    "slug": "prescription-travaux-sans-permis-vente",
+    "title": "Travaux sans permis : prescription de 6 ou 10 ans et vente",
+    "description": "Travaux sans autorisation : ce que couvrent vraiment les délais de 6 ans, 10 ans et 5 ans, les exceptions, et ce que cela change pour vendre la maison.",
+    "h1": "Travaux sans permis : la prescription protège-t-elle la vente ?",
+    "chapo": "« Au bout de dix ans, c'est prescrit » : c'est vrai pour une partie des risques seulement. Selon le délai dont on parle, la vente se passe très différemment.",
+    "reponse": "Il y a trois délais : six ans pour les poursuites pénales, dix ans pour l'action de la mairie en démolition ou mise en conformité, cinq ans pour l'action d'un voisin. Passé dix ans, la mairie ne peut plus en principe refuser une nouvelle autorisation à cause des travaux, sauf exceptions — dont une construction qui exigeait un permis et n'en a jamais eu. La vente reste possible dans tous les cas, mais l'acquéreur doit être informé.",
+    "sections": [
+      {
+        "h": "Quels sont les délais, et que couvrent-ils ?",
+        "p": [
+          "Six ans à compter de l'achèvement pour les poursuites pénales : passé ce délai, le propriétaire ne peut plus être condamné à une amende pour avoir construit sans autorisation.",
+          "Dix ans pour l'action civile de la mairie : passé ce délai, elle ne peut plus demander en justice la démolition ou la mise en conformité. Cinq ans pour un voisin qui subit un préjudice : passé ce délai, il ne peut plus agir sur ce fondement.",
+          "Ces délais partent de l'achèvement des travaux. C'est au propriétaire de pouvoir le dater : factures, photos datées, déclaration fiscale, témoignages. Sans preuve, le délai est difficile à opposer."
+        ]
+      },
+      {
+        "h": "La prescription de dix ans a-t-elle des exceptions ?",
+        "p": [
+          "Oui, et elles comptent pour la vente. Passé dix ans, la mairie ne peut en principe plus refuser un nouveau permis au motif que la construction existante est irrégulière. Mais cette règle ne joue pas notamment pour une construction réalisée sans permis alors qu'un permis était exigé, pour une construction en zone à risque, ou quand une action en démolition a déjà été engagée.",
+          "Concrètement : une véranda de 15 m² construite sans déclaration préalable il y a douze ans est en général couverte. Une extension de 50 m² construite sans permis de construire ne l'est pas : l'acquéreur pourra se voir refuser ses propres travaux futurs."
+        ]
+      },
+      {
+        "h": "Ce que cela change pour vendre",
+        "p": [
+          "La vente n'est jamais bloquée par principe : le notaire informe l'acquéreur et l'écrit dans l'acte. Mais cacher des travaux irréguliers expose le vendeur à une action pour vice caché ou pour dol, même si les délais d'urbanisme sont passés.",
+          "Le bon réflexe : dater les travaux avec des preuves, vérifier si l'exception « sans permis » s'applique, et, si les travaux sont récents ou dans l'exception, régulariser avant le compromis. Voir <a href=\"/guides/regulariser-construction-sans-permis/\">Régulariser une construction sans permis</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Peut-on vendre une maison avec des travaux sans permis de plus de dix ans ?",
+        "a": "Oui. Le notaire informe l'acquéreur. Selon le type de travaux, l'acquéreur pourra ou non obtenir de nouvelles autorisations sur la maison : c'est ce point qui pèse dans la négociation."
+      },
+      {
+        "q": "Comment prouver la date des travaux ?",
+        "a": "Factures datées, photos (y compris vues aériennes historiques), déclaration fiscale de la surface, attestations de voisins. Plusieurs preuves concordantes valent mieux qu'une seule."
+      },
+      {
+        "q": "Le délai de six ans protège-t-il l'acquéreur ?",
+        "a": "Il protège celui qui a construit contre une amende. Il ne règle ni l'action civile de la mairie pendant dix ans, ni la question des futurs permis de l'acquéreur."
+      },
+      {
+        "q": "Faut-il régulariser même si c'est prescrit ?",
+        "a": "Pas toujours. C'est utile si les travaux relèvent d'une exception, s'ils sont récents, ou si l'acquéreur a un projet d'agrandissement. La déclaration fiscale de la surface reste due dans tous les cas."
+      }
+    ],
+    "sources": [
+      "Code de procédure pénale, art. 8 (prescription des délits : six ans)",
+      "Code de l'urbanisme, art. L480-14 (action civile de la commune : dix ans)",
+      "Code civil, art. 2224 (action des tiers : cinq ans)",
+      "Code de l'urbanisme, art. L421-9 (prescription administrative et ses exceptions)"
+    ],
+    "publie": "2026-12-14",
+    "maj": "2026-12-14",
+    "liens": [
+      [
+        "Justice.fr — Infractions aux règles d'urbanisme : délais de prescription",
+        "https://www.justice.fr/fiche/infractions-regles-urbanisme-delais-prescription"
+      ]
+    ],
+    "lies": [
+      "regulariser-construction-sans-permis",
+      "vendre-maison-extension-sans-permis",
+      "acheter-maison-travaux-non-declares"
     ]
   }
 ]
