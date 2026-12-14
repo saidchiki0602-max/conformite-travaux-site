@@ -11,7 +11,7 @@ const { g } = Astro.props;
 const site = Astro.site?.href.replace(/\/$/, '') ?? '';
 const url = site + '/guides/' + g.slug + '/';
 const fr = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-const autres = guides.filter(x => x.slug !== g.slug).slice(0, 3);
+const autres = g.lies ? g.lies.map((s: string) => guides.find(x => x.slug === s)).filter(Boolean) : guides.filter(x => x.slug !== g.slug).slice(0, 3);
 const ld = [
   { '@type': 'Article', headline: g.h1, description: g.description, inLanguage: 'fr-FR', mainEntityOfPage: url,
     datePublished: g.publie, dateModified: g.maj,
