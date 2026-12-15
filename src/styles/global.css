@@ -179,6 +179,13 @@ section{padding-block:clamp(56px,8vw,104px)}
 footer{padding:34px 0;font-size:13.5px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--ink2);text-decoration:none}
+footer .soc{margin:-34px 0 28px;background:var(--dark);color:#fff;padding:22px 0}
+footer .soc .wrap{align-items:center}
+footer .soc strong{display:block;font-family:var(--display,inherit);font-size:17px;color:#fff}
+footer .soc span{color:#CFCAD9;font-size:14px}
+footer .soc nav{display:flex;gap:10px;flex-wrap:wrap}
+footer .soc nav a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:999px}
+footer .soc nav a:hover{background:var(--accl);color:var(--acc)}
 footer .leg{flex-basis:100%;padding-top:14px;border-top:1px solid var(--line)}
 .qui{padding-block:clamp(36px,5vw,56px)}
 .qui .box{background:var(--bg1,#fff);border:1px solid var(--line);border-radius:22px;padding:26px 28px;display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:center}
