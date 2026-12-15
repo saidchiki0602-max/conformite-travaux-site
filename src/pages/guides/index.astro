@@ -11,7 +11,7 @@ const faq = [
 ];
 const faqLd = { '@type': 'FAQPage', mainEntity: faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
 const title = "Guides — travaux non déclarés et vente d'une maison";
-const description = "Extension sans permis, déclaration d'achèvement jamais déposée, véranda ou piscine non déclarée : ce que le notaire exige et comment régulariser avant la vente.";
+const description = "Extension sans permis, achèvement jamais déclaré, véranda ou piscine non déclarée : ce que le notaire exige et comment régulariser avant la vente.";
 const ld = [faqLd, { '@type': 'ItemList', itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: '/guides/' + g.slug + '/' })) }];
 ---
 <Page title={title} description={description} path="/guides/" ld={ld}>

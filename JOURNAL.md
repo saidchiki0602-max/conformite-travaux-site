@@ -1,5 +1,9 @@
 # Journal des modifications — conformitetravaux.com
 
+## 15/12/2026
+- Référencement : description de la page Guides ramenée sous 155 caractères.
+- Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne.
+
 ## 14/12/2026
 - Guide « Véranda ou piscine non déclarée » recentré sur la véranda (même adresse) ; la partie piscine renvoie au guide Piscine.
 - Nouveaux guides : « Attestation de non-contestation de conformité et vente » et « Travaux sans permis : prescription de 6 ou 10 ans et vente ». Ajoutés au plan du site, à llms.txt et aux liens « À lire aussi ».

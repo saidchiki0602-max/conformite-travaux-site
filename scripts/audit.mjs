@@ -46,7 +46,7 @@ for (const f of files) {
   } else if (!legal) warns.push(`${p}: pas d'entrée dans seo.json (requête visée non définie)`);
   pages.push({ page: p, title, desc, h1s, h2s, canonical, lds, words, faqN, broken, imgsNoAlt, kw, legal });
   if (!title) errs.push(`${p}: pas de <title>`); else if (title.length > 65) warns.push(`${p}: title ${title.length} caractères (> 60)`);
-  if (!desc) errs.push(`${p}: pas de description`); else if (desc.length > 160) warns.push(`${p}: description ${desc.length} caractères (> 155)`);
+  if (!desc) errs.push(`${p}: pas de description`); else if (desc.length > 155) errs.push(`${p}: description ${desc.length} caractères (> 155)`);
   if (h1s.length !== 1 && p !== 'demo') (legal ? warns : errs).push(`${p}: ${h1s.length} <h1> (il en faut un)`);
   if (!canonical) errs.push(`${p}: pas de canonical`);
   if (lds.includes('INVALID')) errs.push(`${p}: JSON-LD invalide`);
