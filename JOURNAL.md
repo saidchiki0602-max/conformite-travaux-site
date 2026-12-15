@@ -1,6 +1,8 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 15/12/2026
+- Référencement : encadré « Vous vendez la maison ? » (test gratuit + lien page vendeur) sous la réponse courte de 5 guides : abri de jardin, taxe foncière, combles, garage, façade. Pourquoi : 44 des 58 recherches où le site apparaît parlent d'abri de jardin ; on ramène ce trafic vers la vente sans toucher aux titres.
+- Liens internes : le guide abri renvoie désormais vers les guides vendeur (extension, véranda, prescription) et vers « Vendre une maison avec des travaux non déclarés ».
 - Référencement : description de la page Guides ramenée sous 155 caractères.
 - Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne.
 - Design : fond rayé retiré du haut de page ; titre raccourci (« Vendre une maison après travaux, sans blocage chez le notaire. ») pour que le bouton du test soit visible sans défiler ; prix vendeur « 349 € » remis sur sa propre ligne.

@@ -34,6 +34,10 @@ const ld = [
 </div></header>
 <section style="padding-top:clamp(24px,3vw,36px)"><div class="wrap" style="max-width:780px">
   <div class="rep"><div class="lbl">La réponse courte</div><p>{g.reponse}</p></div>
+  {g.pont && <div class="next" style="margin:0 0 30px">
+    <div><h3>{g.pont.h}</h3><p>{g.pont.p} <a href={L(g.pont.lien[0])}>{g.pont.lien[1]} →</a></p></div>
+    <a class="btn p" href={L('/#outil')}>Faire le test gratuit</a>
+  </div>}
   <div class="art">
     {g.sections.map((s: any) => <><h2>{s.h}</h2>{s.p.map((x: string) => <p set:html={x} />)}{s.table && <div class="tbl"><table><thead><tr>{s.table.head.map((h: string) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r: string[]) => <tr>{r.map((c: string, i: number) => i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>)}</tr>)}</tbody></table></div>}{s.after && s.after.map((x: string) => <p set:html={x} />)}</>)}
   </div>

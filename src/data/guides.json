@@ -503,7 +503,15 @@
       "veranda-piscine-non-declaree-vente",
       "combles-amenages-sans-declaration",
       "garage-transforme-en-chambre-sans-declaration"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Une surface jamais déclarée aux impôts l'est souvent aussi à la mairie. Le notaire demandera les autorisations : mieux vaut savoir avant le compromis.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Vendre avec des travaux non déclarés"
+      ]
+    }
   },
   {
     "slug": "garage-transforme-en-chambre-sans-declaration",
@@ -591,7 +599,15 @@
       "combles-amenages-sans-declaration",
       "surface-non-declaree-taxe-fonciere",
       "fenetres-facade-modifiees-sans-declaration"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Une chambre qui était un garage, le notaire et l'acheteur la remarqueront. Le test en 5 questions vous dit quoi préparer avant le compromis.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Vendre avec des travaux non déclarés"
+      ]
+    }
   },
   {
     "slug": "combles-amenages-sans-declaration",
@@ -674,7 +690,15 @@
       "garage-transforme-en-chambre-sans-declaration",
       "fenetres-facade-modifiees-sans-declaration",
       "surface-non-declaree-taxe-fonciere"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Des combles aménagés sans déclaration se voient au diagnostic et sur l'annonce. Le test en 5 questions vous dit quoi préparer avant le compromis.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Vendre avec des travaux non déclarés"
+      ]
+    }
   },
   {
     "slug": "abri-de-jardin-sans-autorisation",
@@ -743,7 +767,8 @@
         "h": "Faut-il régulariser un abri de jardin avant de vendre ?",
         "p": [
           "Si l'abri fait moins de 5 m², il n'y a rien à régulariser : conservez simplement une photo et les dimensions. Entre 5 et 20 m², une déclaration préalable de régularisation règle la question en un mois, à condition de respecter les règles d'implantation du PLU, notamment la distance aux limites du terrain.",
-          "Si ces règles ne sont pas respectées, déplacer ou démonter l'abri coûte souvent moins cher que d'en discuter à la signature."
+          "Si ces règles ne sont pas respectées, déplacer ou démonter l'abri coûte souvent moins cher que d'en discuter à la signature.",
+          "L'abri pèse peu dans une vente. Ce que le notaire regarde vraiment, ce sont les travaux plus importants : véranda, extension, combles, garage transformé. Pour ceux-là, voir <a href=\"/vendre-maison-travaux-non-declares/\">vendre une maison avec des travaux non déclarés</a>."
         ]
       }
     ],
@@ -781,7 +806,7 @@
       "Code général des impôts, art. 1406 (déclaration dans les 90 jours)"
     ],
     "publie": "2026-11-22",
-    "maj": "2026-12-07",
+    "maj": "2026-12-15",
     "liens": [
       [
         "Service-Public — Quelle autorisation d'urbanisme pour installer un abri de jardin ?",
@@ -805,10 +830,18 @@
       ]
     ],
     "lies": [
-      "regulariser-construction-sans-permis",
-      "piscine-non-declaree-vente-maison",
-      "veranda-piscine-non-declaree-vente"
-    ]
+      "vendre-maison-extension-sans-permis",
+      "veranda-piscine-non-declaree-vente",
+      "prescription-travaux-sans-permis-vente"
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "L'abri est rarement le problème. Une véranda, une extension ou des combles jamais déclarés, si : le notaire les verra. Le test en 5 questions vous dit quoi préparer avant le compromis.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Vendre avec des travaux non déclarés"
+      ]
+    }
   },
   {
     "slug": "piscine-non-declaree-vente-maison",
@@ -972,7 +1005,15 @@
       "combles-amenages-sans-declaration",
       "garage-transforme-en-chambre-sans-declaration",
       "declaration-achevement-daact-non-deposee"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Une façade modifiée sans déclaration est un point de plus dans le dossier du notaire. Le test en 5 questions vous dit quoi préparer avant le compromis.",
+      "lien": [
+        "/verifier-travaux-avant-vente/",
+        "Vérifier ses travaux avant la vente"
+      ]
+    }
   },
   {
     "slug": "vendre-maison-construite-soi-meme",
