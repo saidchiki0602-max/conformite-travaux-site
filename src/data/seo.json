@@ -181,5 +181,25 @@
   ],
   "intention": "Le vendeur pense être couvert par la prescription.",
   "pourquoi": "Croyance fréquente et partiellement fausse."
+ },
+ "guides/vendre-maison-sans-dommages-ouvrage": {
+  "requete": "vendre maison sans dommages ouvrage",
+  "variantes": [
+   "vendre maison sans décennale",
+   "vendre maison sans garantie décennale",
+   "maison moins de 10 ans sans dommage ouvrage"
+  ],
+  "intention": "Le vendeur n'a pas d'assurance à donner au notaire et craint que la vente bloque.",
+  "pourquoi": "Le site apparaît déjà sur « vendre maison sans décennale » ; question fréquente sur les forums."
+ },
+ "guides/factures-travaux-vente-maison": {
+  "requete": "factures travaux vente maison",
+  "variantes": [
+   "papiers travaux pour vendre",
+   "attestation décennale vente maison",
+   "documents travaux notaire"
+  ],
+  "intention": "Le vendeur veut savoir quels papiers de travaux réunir et quoi faire s'il les a perdus.",
+  "pourquoi": "Question pratique de tout vendeur après travaux ; mène au test."
  }
 }

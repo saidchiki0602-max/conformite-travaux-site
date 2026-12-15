@@ -418,7 +418,7 @@
     ],
     "lies": [
       "vendre-maison-extension-sans-permis",
-      "declaration-achevement-daact-non-deposee",
+      "factures-travaux-vente-maison",
       "vendre-maison-construite-soi-meme"
     ]
   },
@@ -1092,9 +1092,9 @@
       ]
     ],
     "lies": [
+      "vendre-maison-sans-dommages-ouvrage",
       "declaration-achevement-daact-non-deposee",
-      "acheter-maison-travaux-non-declares",
-      "regulariser-construction-sans-permis"
+      "acheter-maison-travaux-non-declares"
     ]
   },
   {
@@ -1230,6 +1230,215 @@
       "regulariser-construction-sans-permis",
       "vendre-maison-extension-sans-permis",
       "acheter-maison-travaux-non-declares"
+    ]
+  },
+  {
+    "slug": "vendre-maison-sans-dommages-ouvrage",
+    "title": "Vendre sa maison sans dommages-ouvrage ni décennale",
+    "h1": "Vendre une maison sans assurance dommages-ouvrage ni décennale : possible, mais voici ce qui change",
+    "description": "Travaux de moins de 10 ans sans dommages-ouvrage ou faits vous-même : la vente reste possible. Ce que le notaire écrit et ce dont vous restez responsable.",
+    "chapo": "Une maison construite ou agrandie il y a moins de dix ans, et aucune attestation d'assurance à donner au notaire. C'est fréquent, et la vente reste possible. Ce qui change : ce qui est écrit dans l'acte, et ce dont vous restez responsable après la vente.",
+    "reponse": "Oui, on peut vendre. Si les travaux ont moins de dix ans, le notaire doit écrire dans l'acte s'il existe ou non une assurance dommages-ouvrage. Son absence n'annule pas la vente, mais elle pèse sur le prix et peut faire hésiter l'acheteur ou sa banque. Et si vous avez construit ou fait construire, vous restez responsable des dommages graves pendant dix ans après les travaux.",
+    "sections": [
+      {
+        "h": "Quels travaux sont concernés ?",
+        "p": [
+          "L'assurance dommages-ouvrage est obligatoire pour toute personne qui fait réaliser des travaux de construction, particulier compris. Elle vise les vrais travaux de bâtiment : maison neuve, extension, surélévation, travaux qui touchent la structure ou le clos et le couvert. Une cuisine refaite, des peintures ou un changement de sol n'en relèvent pas.",
+          "La question ne se pose que pendant dix ans à compter de la réception des travaux, c'est-à-dire du jour où vous avez accepté le chantier de l'entreprise. Si vous avez fait les travaux vous-même, les tribunaux retiennent en général la date d'achèvement. Passé dix ans, l'absence d'assurance ne compte plus pour la vente."
+        ]
+      },
+      {
+        "h": "Ce que le notaire va écrire dans l'acte",
+        "p": [
+          "Pour toute vente intervenant moins de dix ans après les travaux, le Code des assurances impose de mentionner dans l'acte, ou en annexe, l'existence ou l'absence d'assurance. Le notaire vous demandera donc l'attestation dommages-ouvrage. Si vous ne l'avez pas, il l'écrit, et c'est tout : il ne refuse pas de signer pour cette raison.",
+          "La Cour de cassation l'a jugé : l'absence de dommages-ouvrage ne suffit pas à faire annuler la vente. L'annulation n'est possible que si le vendeur l'a cachée volontairement et que l'assurance était décisive pour l'acheteur. D'où la règle simple : dites-le dès le départ, avant le compromis.",
+          "Dans les faits, c'est le prix qui bouge. L'acheteur sait qu'en cas de dommage grave, il ne sera pas indemnisé rapidement par un assureur et devra agir contre les responsables. Certains négocient, certaines banques demandent des explications."
+        ]
+      },
+      {
+        "h": "Vous restez responsable dix ans après les travaux",
+        "p": [
+          "Le Code civil traite comme un constructeur la personne qui vend un ouvrage qu'elle a construit ou fait construire. Concrètement : pendant dix ans après les travaux, l'acheteur peut se retourner contre vous pour un dommage qui compromet la solidité de la maison ou la rend impropre à son usage, même si l'acte dit « vendu sans garantie ».",
+          "Si une entreprise assurée a fait les travaux, l'acheteur peut aussi agir contre elle et contre son assureur décennal. C'est pour cela que les attestations décennales des entreprises valent de l'or au moment de vendre : elles montrent qu'un assureur est derrière les travaux, même sans dommages-ouvrage.",
+          "Si vous avez fait les travaux vous-même, aucun assureur ne prend le relais. Voir notre guide <a href=\"/guides/vendre-maison-construite-soi-meme/\">vendre une maison construite soi-même</a>."
+        ]
+      },
+      {
+        "h": "Ce que vous pouvez faire avant de vendre",
+        "p": [
+          "Réunissez ce qui rassure : attestations décennales des entreprises valables à la date du chantier, factures, procès-verbal de réception, et les autorisations d'urbanisme si les travaux en demandaient. Un dossier complet fait souvent plus pour le prix qu'une assurance manquante n'enlève.",
+          "Quelques assureurs proposent une dommages-ouvrage souscrite après coup. L'offre est rare, chère et limitée aux travaux récents : demandez un devis si l'enjeu est important, sans en faire votre plan principal.",
+          "Annoncez la situation dès l'annonce ou la première visite sérieuse, et faites-la écrire au compromis. Un acheteur informé négocie ; un acheteur qui découvre l'absence d'assurance chez le notaire, lui, peut partir."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le notaire peut-il refuser de signer sans assurance dommages-ouvrage ?",
+        "a": "Non. Il doit seulement mentionner dans l'acte l'existence ou l'absence de l'assurance pour des travaux de moins de dix ans. L'acheteur signe en connaissance de cause."
+      },
+      {
+        "q": "L'acheteur peut-il faire annuler la vente ?",
+        "a": "Pas pour la seule absence de dommages-ouvrage. Il faudrait prouver que vous l'avez cachée volontairement et que cette assurance était décisive pour lui. Si elle est écrite dans le compromis, ce risque disparaît."
+      },
+      {
+        "q": "Peut-on souscrire une dommages-ouvrage après les travaux ?",
+        "a": "Certains assureurs le proposent pour des travaux récents, mais c'est rare et coûteux. Demandez un devis si l'enjeu le justifie."
+      },
+      {
+        "q": "Risque-t-on une amende pour ne pas l'avoir prise ?",
+        "a": "Non, si vous êtes un particulier qui a construit pour vous loger ou loger votre conjoint, vos parents ou vos enfants. La sanction pénale prévue par le Code des assurances ne s'applique pas dans ce cas."
+      },
+      {
+        "q": "Au bout de combien de temps la question ne se pose plus ?",
+        "a": "Dix ans après la réception des travaux. Au-delà, l'absence d'assurance n'a plus à figurer dans l'acte et votre responsabilité décennale est éteinte."
+      },
+      {
+        "q": "Décennale et dommages-ouvrage, quelle différence ?",
+        "a": "La décennale est l'assurance de l'entreprise : elle paie quand sa responsabilité est reconnue. La dommages-ouvrage est celle du propriétaire : elle préfinance les réparations sans attendre de savoir qui est responsable."
+      }
+    ],
+    "sources": [
+      "Code des assurances, art. L242-1 (obligation d'assurance dommages-ouvrage)",
+      "Code des assurances, art. L243-2 (mention dans l'acte de l'existence ou de l'absence d'assurance)",
+      "Code des assurances, art. L243-3 (sanction pénale et exception pour le particulier qui construit pour se loger)",
+      "Code civil, art. 1792 et 1792-1 (vendeur réputé constructeur)",
+      "Code civil, art. 1792-4-1 (durée de dix ans)",
+      "Cour de cassation, 3e chambre civile, 13 novembre 2003 (absence de dommages-ouvrage et nullité de la vente)"
+    ],
+    "liens": [
+      [
+        "ANIL — Absence d'assurance dommages-ouvrage et nullité de la vente",
+        "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/jurisprudence/jurisprudence-2004/contrat-de-vente-/-nullite-/-absence-de-souscription-dassurance-dommages-ouvrage-/-notaire/"
+      ],
+      [
+        "Ministère de la Transition écologique — Assurance construction",
+        "https://www.ecologie.gouv.fr/politiques-publiques/assurance-construction"
+      ]
+    ],
+    "publie": "2026-12-15",
+    "maj": "2026-12-15",
+    "lies": [
+      "vendre-maison-construite-soi-meme",
+      "factures-travaux-vente-maison",
+      "declaration-achevement-daact-non-deposee"
+    ]
+  },
+  {
+    "slug": "factures-travaux-vente-maison",
+    "title": "Factures de travaux et vente de maison : quoi réunir",
+    "h1": "Factures de travaux et vente de la maison : quelles pièces donner au notaire ?",
+    "description": "Vente de maison après travaux : factures, attestations décennales, PV de réception, autorisations à réunir, et que faire si vous ne les avez plus.",
+    "chapo": "Le jour du compromis, le notaire vous demande « les papiers des travaux ». Lesquels, exactement ? Et si la facture de la véranda a disparu dans un déménagement ? Voici ce qui compte vraiment, et comment le retrouver.",
+    "reponse": "Pour des travaux de moins de dix ans, le notaire demande surtout l'attestation d'assurance dommages-ouvrage, les attestations décennales des entreprises et, si une autorisation était nécessaire, le permis ou la déclaration préalable avec la déclaration d'achèvement. Les factures et le procès-verbal de réception datent les travaux et permettent à l'acheteur d'agir contre l'entreprise. Perdus, ils se redemandent à l'entreprise ou à son assureur.",
+    "sections": [
+      {
+        "h": "Quels papiers pour quels travaux ?",
+        "p": [
+          "Tout dépend de la nature des travaux et de leur âge. Au-delà de dix ans, les assurances ne sont plus demandées ; les autorisations d'urbanisme, elles, restent utiles."
+        ],
+        "table": {
+          "head": [
+            "Travaux de moins de 10 ans",
+            "Papiers à réunir"
+          ],
+          "rows": [
+            [
+              "Maison neuve, extension, surélévation",
+              "Permis ou déclaration préalable, déclaration d'achèvement, dommages-ouvrage, décennales des entreprises, factures, PV de réception"
+            ],
+            [
+              "Toiture, charpente, murs porteurs",
+              "Décennale de l'entreprise, facture, PV de réception"
+            ],
+            [
+              "Combles aménagés, garage transformé",
+              "Déclaration préalable ou permis si surface créée, décennale, factures"
+            ],
+            [
+              "Véranda, piscine",
+              "Autorisation d'urbanisme, déclaration d'achèvement, décennale, factures"
+            ],
+            [
+              "Assainissement individuel",
+              "Rapport de contrôle du SPANC de moins de 3 ans, exigé à la vente"
+            ],
+            [
+              "Cuisine, peinture, sols",
+              "Factures utiles pour l'acheteur, rien d'exigé"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "À quoi servent les factures et le PV de réception",
+        "p": [
+          "Ils datent les travaux. C'est la date de réception qui fait partir les dix ans de garantie décennale, et la date d'achèvement qui compte pour les délais d'urbanisme. Sans date prouvée, ces délais sont difficiles à opposer.",
+          "Ils prouvent qui a fait les travaux. Une entreprise identifiée avec son assurance, c'est un recours pour l'acheteur en cas de dommage grave. Sans facture, vous restez seul responsable envers lui, comme si vous aviez construit vous-même, sans assureur derrière.",
+          "Ils évitent les soupçons. Un acheteur qui découvre des travaux sans aucune trace peut parler de vice caché. Un dossier complet, remis avant le compromis, ferme cette porte."
+        ]
+      },
+      {
+        "h": "Vous ne les avez plus : comment les retrouver",
+        "p": [
+          "Les factures : redemandez une copie à l'entreprise. Les commerçants doivent conserver leurs pièces comptables dix ans, elle peut donc vous la renvoyer. À défaut, vos relevés bancaires prouvent le paiement et sa date.",
+          "Les attestations décennales : demandez à l'entreprise celle qui couvrait l'année du chantier. Le nom de l'assureur figure souvent sur le devis ou la facture. Si l'entreprise a fermé, l'assureur qui couvrait le chantier reste tenu pour ces travaux : écrivez-lui avec l'adresse du chantier et la date.",
+          "Les autorisations d'urbanisme : la mairie conserve les dossiers de permis et de déclarations préalables. Demandez une copie en indiquant l'adresse et l'année. Si la déclaration d'achèvement n'a jamais été déposée, voir <a href=\"/guides/declaration-achevement-daact-non-deposee/\">déclaration d'achèvement non déposée</a>.",
+          "Pour des travaux faits vous-même : factures de matériaux, photos datées du chantier, déclarations fiscales si vous avez eu un crédit d'impôt."
+        ]
+      },
+      {
+        "h": "Quand les réunir",
+        "p": [
+          "Avant le compromis. Le notaire en a besoin pour rédiger l'acte, l'acheteur et sa banque pour se décider. Les chercher une fois l'acheteur trouvé, c'est risquer des semaines de retard, ou une renégociation.",
+          "Le test gratuit en 5 questions vous donne la liste des pièces qui concernent vos travaux, avec le chemin pour chacune."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le notaire exige-t-il toutes les factures de travaux ?",
+        "a": "Non. Pour des travaux de moins de dix ans, il demande surtout les attestations d'assurance (dommages-ouvrage, décennales) et les autorisations d'urbanisme. Les factures restent très utiles pour dater les travaux et rassurer l'acheteur."
+      },
+      {
+        "q": "Combien de temps garder les factures de travaux ?",
+        "a": "Au moins dix ans après la réception, durée de la garantie décennale. En cas de vente, remettez-les à l'acheteur : elles lui permettent d'agir contre l'entreprise."
+      },
+      {
+        "q": "L'entreprise a fermé, que faire ?",
+        "a": "Retrouvez son assureur décennal (sur le devis, la facture ou l'ancienne attestation). L'assurance qui couvrait le chantier reste due pour ces travaux, même après la fermeture de l'entreprise."
+      },
+      {
+        "q": "Des travaux payés sans facture, est-ce un problème pour vendre ?",
+        "a": "Vous pourrez vendre, mais sans preuve de l'entreprise ni de son assurance, vous restez seul responsable des dommages graves pendant dix ans. Dites-le à l'acheteur et faites-le écrire au compromis."
+      },
+      {
+        "q": "Faut-il donner les factures à l'acheteur ?",
+        "a": "Oui, c'est la bonne pratique, avec les attestations d'assurance et le PV de réception. Elles lui servent si un dommage apparaît, et elles montrent que les travaux ont été faits par des professionnels."
+      }
+    ],
+    "sources": [
+      "Code des assurances, art. L243-2 (assurance mentionnée dans l'acte pour les travaux de moins de dix ans)",
+      "Code civil, art. 1792-1 et 1792-4-1 (vendeur réputé constructeur, dix ans à compter de la réception)",
+      "Code de commerce, art. L123-22 (conservation des pièces comptables pendant dix ans)",
+      "Code de la santé publique, art. L1331-11-1 (contrôle de l'assainissement non collectif à la vente)"
+    ],
+    "liens": [
+      [
+        "Ministère de la Transition écologique — Assainissement non collectif : acheteurs et vendeurs",
+        "https://www.assainissement-non-collectif.developpement-durable.gouv.fr/IMG/pdf/plaquette_acheteurs-vendeurs_vf-2.pdf"
+      ],
+      [
+        "Ministère de la Transition écologique — Assurance construction",
+        "https://www.ecologie.gouv.fr/politiques-publiques/assurance-construction"
+      ]
+    ],
+    "publie": "2026-12-15",
+    "maj": "2026-12-15",
+    "lies": [
+      "vendre-maison-sans-dommages-ouvrage",
+      "declaration-achevement-daact-non-deposee",
+      "vendre-maison-extension-sans-permis"
     ]
   }
 ]

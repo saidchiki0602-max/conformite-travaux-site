@@ -1,6 +1,7 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 15/12/2026
+- Nouveaux guides : « Vendre sa maison sans dommages-ouvrage ni décennale » et « Factures de travaux et vente de maison : quoi réunir ». Pourquoi : questions réelles de vendeurs (le site apparaît déjà sur « vendre maison sans décennale »). Ajoutés au sitemap et à llms.txt ; liés depuis « Vendre une maison construite soi-même » et « Acheter une maison avec travaux non déclarés ».
 - Référencement : encadré « Vous vendez la maison ? » (test gratuit + lien page vendeur) sous la réponse courte de 5 guides : abri de jardin, taxe foncière, combles, garage, façade. Pourquoi : 44 des 58 recherches où le site apparaît parlent d'abri de jardin ; on ramène ce trafic vers la vente sans toucher aux titres.
 - Liens internes : le guide abri renvoie désormais vers les guides vendeur (extension, véranda, prescription) et vers « Vendre une maison avec des travaux non déclarés ».
 - Référencement : description de la page Guides ramenée sous 155 caractères.
