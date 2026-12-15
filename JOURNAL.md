@@ -1,6 +1,7 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 15/12/2026
+- Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Faire le test gratuit »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Bouton en haut des pages Tarifs, Comment ça marche et Guides ; encadré « Votre cas n'est pas dans la liste ? » sur la liste des guides (elle n'avait aucun bouton).
 - Réseaux sociaux mis en avant : bandeau « Suivez … » en haut du pied de page, sur toutes les pages, avec boutons Facebook et LinkedIn. Liens ajoutés aux données lues par Google (sameAs).
 - Nouveaux guides : « Vendre sa maison sans dommages-ouvrage ni décennale » et « Factures de travaux et vente de maison : quoi réunir ». Pourquoi : questions réelles de vendeurs (le site apparaît déjà sur « vendre maison sans décennale »). Ajoutés au sitemap et à llms.txt ; liés depuis « Vendre une maison construite soi-même » et « Acheter une maison avec travaux non déclarés ».
 - Référencement : encadré « Vous vendez la maison ? » (test gratuit + lien page vendeur) sous la réponse courte de 5 guides : abri de jardin, taxe foncière, combles, garage, façade. Pourquoi : 44 des 58 recherches où le site apparaît parlent d'abri de jardin ; on ramène ce trafic vers la vente sans toucher aux titres.

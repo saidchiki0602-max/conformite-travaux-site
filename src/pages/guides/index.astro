@@ -19,6 +19,7 @@ const ld = [faqLd, { '@type': 'ItemList', itemListElement: guides.map((g, i) => 
   <div class="lbl">Guides</div>
   <h1 style="margin-top:12px">Travaux non déclarés et vente : les cas les plus fréquents.</h1>
   <p class="sub" style="margin-top:16px">Ce que dit la loi, ce que le notaire exigera, et le chemin de régularisation — situation par situation. Pour votre cas précis, le <a href={L('/#outil')} style="color:var(--acc);font-weight:700">test en 5 questions</a> donne la liste des pièces.</p>
+  <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
 </div></header>
 <section style="padding-bottom:0"><div class="wrap" style="max-width:780px"><div class="art">
   <h2>Pourquoi les travaux bloquent une vente</h2>
@@ -32,5 +33,9 @@ const ld = [faqLd, { '@type': 'ItemList', itemListElement: guides.map((g, i) => 
     {guides.map(g => <a class="gcard" href={L('/guides/' + g.slug + '/')}><b>{g.title}</b><p>{g.chapo}</p><span>Lire le guide →</span></a>)}
   </div>
 </div></section>
+<section style="padding-top:0"><div class="wrap"><div class="next">
+  <div><h3>Votre cas n'est pas dans la liste ?</h3><p>Le test en 5 questions vous dit quelles pièces le notaire demandera pour vos travaux, et quoi faire pour celles qui manquent.</p></div>
+  <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
+</div></div></section>
 <Faq title="Questions fréquentes" items={faq} />
 </Page>
