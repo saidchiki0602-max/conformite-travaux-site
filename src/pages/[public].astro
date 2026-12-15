@@ -39,7 +39,7 @@ const ld = [
     </div>
     <div class="card feat">
       <div class="lbl">{o.who}</div><h3>{o.t}</h3>
-      <div class="pr">{o.pr}<span>{o.unit}</span></div>
+      <div class="pr">{o.pr}<span>{o.unit}</span></div>{o.pr2 && <div class="pr2">{o.pr2}</div>}
       <a class="btn p" href="#commencer" data-role={p.role} style="margin-top:18px">{o.cta}</a>
       <div class="note">{o.note}</div>
       <div class="note"><a href={L('/tarifs/')} style="color:var(--acc);font-weight:700">Tous les tarifs →</a></div>

@@ -35,6 +35,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
   <div class="lbl">{d.gains.lbl}</div>
   <h2 style="margin-top:12px">{d.gains.h2}</h2>
   <div class="tl2">{d.gains.items.map(i => <div><b>{i.t}</b><p>{i.p}</p></div>)}</div>
+  <video controls muted playsinline preload="none" poster="/video/poster.jpg" width="1280" height="720" style="display:block;width:100%;max-width:880px;height:auto;border-radius:22px;margin-top:34px;box-shadow:var(--sh2)" aria-label="Conformité Travaux en 32 secondes : exemple du test des pièces à fournir au notaire"><source src="/video/conformite-travaux.mp4" type="video/mp4" /></video>
 </div></section>
 
 <section class="outil" id="outil"><div class="wrap">
@@ -53,7 +54,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
     {d.pourqui.offres.map(o => (
       <div class={'card' + (o.feat ? ' feat' : '')}>
         <div class="lbl">{o.who}</div><h3>{o.t}</h3>
-        <div class="pr">{o.pr}<span>{o.unit}</span></div>
+        <div class="pr">{o.pr}<span>{o.unit}</span></div>{o.pr2 && <div class="pr2">{o.pr2}</div>}
         <ul>{o.items.slice(0, 3).map(i => <li><i>§</i><span>{i}</span></li>)}</ul>
         <a class={'btn ' + (o.feat ? 'p' : 's')} href={L('/#commencer')} data-role={o.role}>{o.cta}</a>
         <div class="note">{o.note}</div>
@@ -82,6 +83,20 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
 </div></section>
 
 <Faq title={d.faq.title} items={d.faq.items} />
+
+<section class="qui" id="qui"><div class="wrap"><div class="box">
+  <div>
+    <div class="lbl">Qui est derrière</div>
+    <h2 style="margin-top:10px">Une entreprise bretonne, pas une plateforme anonyme.</h2>
+    <p>Conformité Travaux est édité par Kaërt Groupe, société immatriculée au RCS de Rennes. Une question : <a href="mailto:contact@kaertgroupe.com" style="color:var(--acc);font-weight:700">contact@kaertgroupe.com</a>.</p>
+  </div>
+  <ul>
+    <li>Test gratuit, sans compte, en 2 minutes</li>
+    <li>Fondé sur le Code de l'urbanisme et le Code des assurances</li>
+    <li>Vos coordonnées supprimées sur simple demande</li>
+    <li>Un outil d'information : votre notaire garde la main</li>
+  </ul>
+</div></div></section>
 
 <section class="final" id="commencer"><div class="wrap">
   <div>

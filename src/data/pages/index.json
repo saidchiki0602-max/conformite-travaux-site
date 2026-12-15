@@ -4,8 +4,8 @@
   "path": "/",
   "hero": {
     "who": "Vous vendez une maison qui a eu des travaux",
-    "h1": "Vendre une maison après travaux sans blocage : les pièces du notaire, trouvées avant la signature.",
-    "sub": "Vendez au prix et à la date prévus, sans mauvaise surprise chez le notaire. Extension, véranda, piscine : cinq questions, et vous savez quels papiers manquent.",
+    "h1": "Vendre une maison après travaux, sans blocage chez le notaire.",
+    "sub": "Les pièces que le notaire exigera, trouvées avant la signature. Extension, véranda, piscine : cinq questions, et vous savez quels papiers manquent.",
     "cta": "Faire le test gratuit",
     "cta2": "Pour les agences et les études",
     "fine": "Sans compte · 2 minutes · <b>fondé sur le Code de l'urbanisme et le Code des assurances</b>, pas sur des généralités"
@@ -24,7 +24,7 @@
         "who": "Vendeur",
         "t": "Vendre sans surprise chez le notaire",
         "pr": "149 €",
-        "unit": " · une fois, pour ce bien · 349 € si plusieurs chantiers ou une régularisation",
+        "unit": " · une fois, pour ce bien",
         "feat": true,
         "cta": "Être prévenu à l'ouverture",
         "note": "Ouverture prévue en janvier. Le test, lui, est disponible maintenant et vous garde votre liste.",
@@ -36,7 +36,8 @@
           "Le dossier en PDF pour votre notaire ou votre agent — ou un lien direct"
         ],
         "role": "Vendeur",
-        "page": "/vendre-maison-travaux-non-declares/"
+        "page": "/vendre-maison-travaux-non-declares/",
+        "pr2": "349 € si plusieurs chantiers ou une régularisation"
       },
       {
         "who": "Agence immobilière",
@@ -166,7 +167,7 @@
     "lbl": "Ouverture",
     "h2": "Le test est ouvert. Le dossier complet arrive.",
     "p": "Laissez un e-mail : vous êtes prévenu le jour où le dossier complet ouvre, et avant tout le monde pour les agences et les études. Un message à l'ouverture, pas de relance.",
-    "p2": "Conformité Travaux fait partie de la suite Kaërt pour le bâtiment, avec Kōv, MOEpilote et Travaux Sans Piège. Un dossier commencé dans l'une se retrouve dans les autres."
+    "p2": "Conformité Travaux est édité par Kaërt Groupe, entreprise bretonne qui conçoit des outils pour le bâtiment."
   },
   "faq": {
     "title": "Travaux non déclarés et vente d'une maison : les questions fréquentes.",
