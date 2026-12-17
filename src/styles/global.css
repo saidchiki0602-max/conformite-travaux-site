@@ -320,6 +320,7 @@ footer .leg{flex-basis:100%;padding-top:14px;border-top:1px solid var(--line)}
 .art thead th{color:var(--ink);font-weight:700;border-bottom:2px solid var(--line,#d0d0d0)}
 .art tbody th{color:var(--ink);font-weight:600}
 .art td{color:var(--ink2)}
+@media(max-width:640px){.art .tbl{overflow:visible}.art table,.art tbody,.art tbody tr,.art tbody th,.art td{display:block}.art thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.art tbody tr{padding:14px 0;border-bottom:1px solid var(--line,#e3e3e3)}.art tbody th,.art td{border:0;padding:0}.art tbody th{font-size:17px;margin-bottom:6px}.art td{margin-top:4px}.art td::before{content:attr(data-label) " : ";font-weight:600;color:var(--ink)}}
 .verif .g{align-items:start}
 details.vi summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
 details.vi summary::-webkit-details-marker{display:none}

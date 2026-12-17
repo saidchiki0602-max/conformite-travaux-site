@@ -1,5 +1,11 @@
 # Journal des modifications — conformitetravaux.com
 
+## 17/12/2026
+- 3 nouveaux guides pour le vendeur déjà en cours de vente : « Compromis signé : le notaire réclame un papier de travaux », « Certificat de conformité et vente de maison : quel papier ? », « Attestation décennale introuvable avant la vente : que faire ». Pourquoi : attirer des vendeurs qui ont un besoin urgent (futurs clients), pas des curieux. Faits vérifiés sur Légifrance, Service-Public, notaires.fr, réponse ministérielle du 28/05/2020.
+- Ajoutés au sitemap, à llms.txt et à seo.json ; liés depuis la page Vendeur et depuis 4 guides (déclaration d'achèvement, attestation de non-contestation, factures, dommages-ouvrage).
+- Téléphone : les tableaux des guides s'affichent en fiches (une ligne = un bloc) au lieu de déborder à droite. Concerne les 5 tableaux du site.
+- Non fait, volontairement : guide assainissement (l'appli ne traite pas cette pièce), guide terrasse (attire surtout des curieux, comme l'abri de jardin).
+
 ## 15/12/2026
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Faire le test gratuit »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Bouton en haut des pages Tarifs, Comment ça marche et Guides ; encadré « Votre cas n'est pas dans la liste ? » sur la liste des guides (elle n'avait aucun bouton).
 - Réseaux sociaux mis en avant : bandeau « Suivez … » en haut du pied de page, sur toutes les pages, avec boutons Facebook et LinkedIn. Liens ajoutés aux données lues par Google (sameAs).

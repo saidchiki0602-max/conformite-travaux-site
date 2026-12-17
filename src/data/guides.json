@@ -149,7 +149,7 @@
       "Formulaire Cerfa n° 13408 (déclaration attestant l'achèvement et la conformité des travaux)"
     ],
     "publie": "2026-11-21",
-    "maj": "2026-11-26",
+    "maj": "2026-12-17",
     "liens": [
       [
         "Service-Public — Déclaration attestant l'achèvement et la conformité des travaux (DAACT)",
@@ -161,9 +161,9 @@
       ]
     ],
     "lies": [
-      "vendre-maison-extension-sans-permis",
-      "regulariser-construction-sans-permis",
-      "attestation-non-contestation-conformite-vente"
+      "attestation-non-contestation-conformite-vente",
+      "compromis-signe-notaire-demande-papier-travaux",
+      "certificat-de-conformite-maison-vente"
     ]
   },
   {
@@ -1150,7 +1150,7 @@
       "Code de l'urbanisme, art. L462-2 (contrôle de la conformité et délai)"
     ],
     "publie": "2026-12-14",
-    "maj": "2026-12-14",
+    "maj": "2026-12-17",
     "liens": [
       [
         "Service-Public — Déclaration attestant l'achèvement et la conformité des travaux",
@@ -1159,8 +1159,8 @@
     ],
     "lies": [
       "declaration-achevement-daact-non-deposee",
-      "vendre-maison-construite-soi-meme",
-      "regulariser-construction-sans-permis"
+      "certificat-de-conformite-maison-vente",
+      "compromis-signe-notaire-demande-papier-travaux"
     ]
   },
   {
@@ -1317,11 +1317,11 @@
       ]
     ],
     "publie": "2026-12-15",
-    "maj": "2026-12-15",
+    "maj": "2026-12-17",
     "lies": [
       "vendre-maison-construite-soi-meme",
       "factures-travaux-vente-maison",
-      "declaration-achevement-daact-non-deposee"
+      "attestation-decennale-introuvable-vente"
     ]
   },
   {
@@ -1434,11 +1434,390 @@
       ]
     ],
     "publie": "2026-12-15",
-    "maj": "2026-12-15",
+    "maj": "2026-12-17",
+    "lies": [
+      "attestation-decennale-introuvable-vente",
+      "vendre-maison-sans-dommages-ouvrage",
+      "compromis-signe-notaire-demande-papier-travaux"
+    ]
+  },
+  {
+    "slug": "compromis-signe-notaire-demande-papier-travaux",
+    "title": "Compromis signé : le notaire réclame un papier de travaux",
+    "h1": "Compromis signé, le notaire réclame un papier de travaux : que faire avant l'acte ?",
+    "description": "Compromis signé et le notaire réclame un papier de travaux : ce que peut faire l'acheteur, les démarches à lancer, comment signer à la date prévue.",
+    "chapo": "Le compromis est signé, la date de l'acte approche, et le notaire vous écrit : il lui manque le permis de l'extension, la déclaration d'achèvement ou l'assurance de l'entreprise. Pas de panique : dans la plupart des cas la vente se fait, à condition d'agir dans la semaine.",
+    "reponse": "Un papier de travaux manquant après le compromis ne fait pas tomber la vente tout seul. Une fois ses dix jours de rétractation passés, l'acheteur ne peut se retirer que si le compromis en fait une condition, ou si les travaux lui ont été cachés. Lancez tout de suite les démarches possibles, dites les choses par écrit, et faites prévoir par le notaire une clause, une somme bloquée ou un report de date.",
+    "sections": [
+      {
+        "h": "Pourquoi le notaire le demande seulement maintenant",
+        "p": [
+          "Entre le compromis et l'acte, le notaire vérifie le dossier du bien : titre de propriété, urbanisme, assurances des travaux de moins de dix ans. C'est souvent là qu'il voit qu'une véranda, une extension ou des combles aménagés n'apparaissent dans aucun papier, ou que la déclaration d'achèvement n'a jamais été déposée.",
+          "Il ne cherche pas à bloquer la vente. Il doit informer l'acheteur de ce qui manque et l'écrire dans l'acte : s'il ne le fait pas, sa propre responsabilité peut être engagée. Plus vous lui répondez vite et précisément, plus il a de solutions."
+        ]
+      },
+      {
+        "h": "L'acheteur peut-il se retirer ?",
+        "p": [
+          "<b>Pendant les dix jours qui suivent le compromis</b>, oui, sans donner de raison : c'est son droit de rétractation.",
+          "<b>Après ces dix jours</b>, il est engagé. Il ne peut sortir sans rien devoir que dans deux cas. Soit le compromis prévoit une condition liée à ce papier (par exemple « sous réserve de la remise de l'attestation de non-contestation »), et elle n'est pas remplie à la date prévue. Soit vous lui avez caché une information importante que vous connaissiez : la loi vous oblige à la donner, et un silence volontaire peut faire annuler la vente, même après l'acte, avec des dommages et intérêts.",
+          "Si vous avez dit les choses et que rien dans le compromis ne lie la vente à ce papier, l'acheteur qui refuse de signer s'expose à la pénalité prévue au compromis. Dans les faits, presque tout se règle par une discussion : il veut être rassuré, ou obtenir un geste sur le prix."
+        ]
+      },
+      {
+        "h": "Ce que vous pouvez lancer cette semaine",
+        "p": [
+          "Chaque papier a son chemin et son délai. Certains s'obtiennent en quelques jours, d'autres non : autant le savoir tout de suite pour choisir la bonne solution avec le notaire."
+        ],
+        "table": {
+          "head": [
+            "Ce qui manque",
+            "La démarche",
+            "Le délai"
+          ],
+          "rows": [
+            [
+              "Copie du permis ou de la déclaration préalable",
+              "Demande écrite au service urbanisme de la mairie, avec l'adresse et l'année des travaux",
+              "Quelques jours à quelques semaines selon la mairie"
+            ],
+            [
+              "Déclaration d'achèvement (DAACT) jamais déposée",
+              "Dépôt en mairie du formulaire Cerfa 13408 par le propriétaire actuel",
+              "Dépôt le jour même ; la mairie a ensuite 3 mois pour contester, 5 en secteur protégé"
+            ],
+            [
+              "Attestation de non-contestation",
+              "Demande écrite à la mairie une fois ce délai passé",
+              "15 jours après la demande"
+            ],
+            [
+              "Travaux faits sans autorisation",
+              "Déclaration préalable ou permis de régularisation portant sur l'existant",
+              "1 à 3 mois d'instruction, à vérifier d'abord avec le PLU"
+            ],
+            [
+              "Attestation décennale de l'entreprise",
+              "Demande à l'entreprise ou à son assureur, avec l'adresse et la date du chantier",
+              "Quelques jours le plus souvent"
+            ],
+            [
+              "Assurance dommages-ouvrage jamais prise",
+              "Rien à obtenir : son absence est écrite dans l'acte",
+              "Immédiat"
+            ]
+          ]
+        },
+        "after": [
+          "Le détail est dans nos guides : <a href=\"/guides/declaration-achevement-daact-non-deposee/\">déclaration d'achèvement non déposée</a>, <a href=\"/guides/regulariser-construction-sans-permis/\">régulariser une construction sans permis</a>, <a href=\"/guides/attestation-decennale-introuvable-vente/\">attestation décennale introuvable</a>."
+        ]
+      },
+      {
+        "h": "Trois façons de signer quand même à la date prévue",
+        "p": [
+          "<b>La clause d'information.</b> L'acte dit clairement ce qui manque, ce que vous avez déjà déposé et à quelle date. L'acheteur reconnaît en avoir été informé et achète en connaissance de cause. C'est la solution la plus courante quand le risque est faible, par exemple des travaux anciens.",
+          "<b>La somme bloquée chez le notaire.</b> Une partie du prix reste à l'étude jusqu'à l'arrivée du papier, avec une date limite. Si le papier arrive, la somme vous revient ; sinon elle sert à l'acheteur. C'est ce qui rassure quand la déclaration d'achèvement vient d'être déposée et que le délai de la mairie court encore.",
+          "<b>Le report de la date.</b> Vendeur et acheteur signent un avenant qui repousse l'acte de quelques semaines, le temps d'obtenir le papier. À vérifier avec le notaire : la durée de l'offre de prêt de l'acheteur, et le fait qu'un avenant qui change un point important peut lui rouvrir dix jours de rétractation.",
+          "Une baisse de prix peut s'ajouter à l'une de ces solutions. Elle se discute mieux avec un dossier clair en main qu'avec des réponses floues."
+        ]
+      },
+      {
+        "h": "L'erreur à ne pas faire : se taire",
+        "p": [
+          "Dire au notaire « je ne sais pas » alors que vous savez qu'aucune autorisation n'a été demandée est le vrai danger. Des travaux non déclarés révélés avant l'acte se négocient. Découverts après, ils peuvent conduire l'acheteur à demander l'annulation de la vente ou une indemnité, pendant des années.",
+          "Écrivez au notaire ce que vous savez : quels travaux, quelle année, par qui, avec ou sans autorisation. C'est ce qui lui permet de rédiger une clause qui vous protège aussi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le notaire peut-il refuser de signer l'acte s'il manque un papier de travaux ?",
+        "a": "Il ne refuse pas pour un papier manquant si l'acheteur est informé et d'accord. Il écrit la situation dans l'acte. Il peut en revanche demander un report le temps de vérifier un point qui met l'acheteur en risque."
+      },
+      {
+        "q": "L'acheteur peut-il annuler le compromis à cause de travaux non déclarés ?",
+        "a": "Pendant ses dix jours de rétractation, oui, sans motif. Après, seulement si le compromis contient une condition qui n'est pas remplie, ou si les travaux lui ont été cachés alors que vous les connaissiez."
+      },
+      {
+        "q": "Combien de temps faut-il pour obtenir l'attestation de non-contestation ?",
+        "a": "Si la déclaration d'achèvement n'a jamais été déposée : trois mois après le dépôt (cinq en secteur protégé), puis quinze jours pour l'attestation. C'est souvent plus long que le délai avant l'acte, d'où la clause ou la somme bloquée."
+      },
+      {
+        "q": "Faut-il prévenir l'acheteur ou laisser faire le notaire ?",
+        "a": "Prévenez le notaire par écrit, il informera l'acheteur dans les formes. L'important est qu'il existe une trace datée montrant que vous avez dit ce que vous saviez."
+      },
+      {
+        "q": "Qui paie la régularisation ?",
+        "a": "En principe le vendeur, puisque les travaux sont les siens. Vendeur et acheteur peuvent aussi convenir que l'acheteur s'en charge, contre une baisse de prix écrite dans l'acte."
+      }
+    ],
+    "sources": [
+      "Code de la construction et de l'habitation, art. L271-1 (dix jours de rétractation de l'acheteur)",
+      "Code civil, art. 1112-1 et 1137 (devoir d'information, dissimulation volontaire)",
+      "Code de l'urbanisme, art. R462-6 et R462-10 (délai de contestation de la mairie, attestation sous quinze jours)",
+      "Code des assurances, art. L243-2 (assurance mentionnée dans l'acte pour les travaux de moins de dix ans)"
+    ],
+    "liens": [
+      [
+        "Service-Public — Déclaration attestant l'achèvement et la conformité des travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1997"
+      ],
+      [
+        "Notaires de France — Obligation d'information du vendeur",
+        "https://www.notaires.fr/fr/immobilier-fiscalite/achat-et-vente-les-etapes/les-obligations-liees-a-la-vente"
+      ],
+      [
+        "Service-Public — Infractions aux règles d'urbanisme : sanctions et délais de prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ]
+    ],
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
+    "lies": [
+      "declaration-achevement-daact-non-deposee",
+      "attestation-non-contestation-conformite-vente",
+      "factures-travaux-vente-maison"
+    ]
+  },
+  {
+    "slug": "certificat-de-conformite-maison-vente",
+    "title": "Certificat de conformité et vente de maison : quel papier ?",
+    "h1": "Certificat de conformité demandé pour la vente de la maison : quel papier donner au notaire ?",
+    "description": "Certificat de conformité et vente de maison : il n'existe plus depuis 2007. Le papier à donner au notaire selon l'année des travaux, que faire sans lui.",
+    "chapo": "« Il me faut le certificat de conformité de la maison. » La phrase revient dans beaucoup de ventes, alors que ce document n'est plus délivré depuis 2007. Voici ce que le notaire ou l'acheteur attend vraiment, selon la date de vos travaux.",
+    "reponse": "Le certificat de conformité n'est plus délivré depuis le 1er octobre 2007. Pour des travaux terminés depuis cette date, le notaire attend la déclaration d'achèvement des travaux (DAACT) et l'attestation de non-contestation de la mairie. Pour des travaux plus anciens, il attend le certificat de l'époque, dont la mairie peut fournir une copie. Aucun de ces papiers n'est exigé par la loi pour vendre, mais leur absence doit être dite à l'acheteur.",
+    "sections": [
+      {
+        "h": "Quel papier selon l'année des travaux ?",
+        "p": [
+          "Tout dépend de la date à laquelle la construction, l'extension ou la véranda a été terminée. On parle ici de travaux qui demandaient un permis de construire ou une déclaration préalable."
+        ],
+        "table": {
+          "head": [
+            "Travaux terminés",
+            "Le papier attendu",
+            "Où le demander"
+          ],
+          "rows": [
+            [
+              "Avant le 1er octobre 2007",
+              "Certificat de conformité délivré à l'époque",
+              "Vos archives, le notaire de votre achat, ou une copie au service urbanisme de la mairie"
+            ],
+            [
+              "Depuis le 1er octobre 2007",
+              "Déclaration d'achèvement (DAACT) avec sa preuve de dépôt, et attestation de non-contestation",
+              "La DAACT se dépose en mairie ; l'attestation se demande à la mairie par écrit"
+            ],
+            [
+              "Travaux sans permis ni déclaration",
+              "Aucun des deux n'existe : il faut d'abord régulariser, ou s'appuyer sur l'ancienneté des travaux",
+              "Service urbanisme de la mairie"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Ce que ce papier prouve, et pourquoi on vous le demande",
+        "p": [
+          "Le permis dit ce que vous aviez le droit de construire. Le certificat de conformité, hier, et l'attestation de non-contestation, aujourd'hui, disent que la mairie n'a rien trouvé à redire sur ce qui a réellement été construit.",
+          "L'acheteur y tient pour une raison simple : sans ce papier, il ne sait pas si la maison correspond au permis. Un écart peut le gêner plus tard, par exemple le jour où il demandera lui-même une autorisation pour agrandir. Sa banque peut aussi poser la question."
+        ]
+      },
+      {
+        "h": "Est-il obligatoire pour vendre ?",
+        "p": [
+          "Non. Aucun texte n'impose de fournir ce document pour vendre un logement, et le ministère l'a rappelé en 2020. La vente peut se signer sans lui.",
+          "Mais deux choses comptent. Le notaire doit expliquer à l'acheteur ce que l'absence du papier implique, et l'écrire dans l'acte. Et l'acheteur peut en faire une condition du compromis : dans ce cas, la vente dépend de sa remise à la date prévue. Lisez votre compromis avant de répondre au notaire."
+        ]
+      },
+      {
+        "h": "Vous ne l'avez pas : que faire selon votre cas",
+        "p": [
+          "<b>Travaux d'avant 2007, certificat introuvable.</b> Demandez une copie à la mairie avec l'adresse, le numéro du permis et l'année. S'il n'a jamais été délivré, la mairie ne peut plus en établir un aujourd'hui. Pour des travaux aussi anciens, ce sont les délais qui jouent : voir <a href=\"/guides/prescription-travaux-sans-permis-vente/\">prescription de 6 ou 10 ans et vente</a>. Gardez toute preuve de la date de fin des travaux : factures, taxe foncière, photos datées.",
+          "<b>Travaux d'après 2007, déclaration d'achèvement jamais déposée.</b> C'est le cas le plus fréquent, et il se rattrape : le propriétaire actuel peut la déposer des années après. La mairie a alors trois mois pour contester, cinq en secteur protégé, puis délivre l'attestation sous quinze jours. Voir <a href=\"/guides/declaration-achevement-daact-non-deposee/\">déclaration d'achèvement non déposée</a>.",
+          "<b>Ce qui a été construit ne correspond pas au permis.</b> Ne déposez pas la déclaration d'achèvement telle quelle : elle peut déclencher un contrôle. Il faut d'abord faire accepter l'écart par la mairie. Voir <a href=\"/guides/regulariser-construction-sans-permis/\">régulariser une construction sans permis</a>.",
+          "<b>La vente est dans quelques semaines.</b> Le papier n'arrivera pas à temps. Le notaire peut prévoir une clause d'information ou une somme bloquée jusqu'à sa remise : voir <a href=\"/guides/compromis-signe-notaire-demande-papier-travaux/\">compromis signé, le notaire réclame un papier</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le certificat de conformité existe-t-il encore ?",
+        "a": "Non. Depuis le 1er octobre 2007, il est remplacé par la déclaration d'achèvement des travaux (DAACT), déposée par le propriétaire, et par l'attestation de non-contestation que la mairie délivre sur demande."
+      },
+      {
+        "q": "Peut-on vendre une maison sans certificat de conformité ?",
+        "a": "Oui. Aucun texte ne l'exige pour vendre. Son absence doit être dite à l'acheteur et écrite dans l'acte, et l'acheteur peut en faire une condition du compromis."
+      },
+      {
+        "q": "Où trouver le certificat de conformité de ma maison ?",
+        "a": "Dans les papiers remis à votre achat, chez le notaire qui a signé cet achat, ou au service urbanisme de la mairie, qui conserve les dossiers de permis."
+      },
+      {
+        "q": "La mairie peut-elle délivrer un certificat de conformité aujourd'hui ?",
+        "a": "Non, ce document n'est plus délivré. Pour des travaux récents, elle délivre une attestation de non-contestation après le dépôt de la déclaration d'achèvement."
+      },
+      {
+        "q": "Faut-il un certificat de conformité pour une maison de plus de dix ans ?",
+        "a": "Le notaire le demande moins souvent, car les principales actions de la mairie sont éteintes après dix ans. Il reste utile : il montre que la maison correspond au permis."
+      },
+      {
+        "q": "Certificat de conformité et Consuel, est-ce la même chose ?",
+        "a": "Non. Le Consuel concerne l'installation électrique. Le certificat de conformité dont parle le notaire concerne le respect du permis de construire."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. L462-1 et R462-1 (déclaration attestant l'achèvement et la conformité des travaux)",
+      "Code de l'urbanisme, art. R462-6 et R462-10 (délai de contestation, attestation de non-contestation)",
+      "Code de l'urbanisme, art. L421-9 et L480-14 (travaux de plus de dix ans)",
+      "Réponse ministérielle publiée au Journal officiel du Sénat le 28 mai 2020 (attestation non exigée pour vendre)"
+    ],
+    "liens": [
+      [
+        "Service-Public — Déclaration attestant l'achèvement et la conformité des travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1997"
+      ],
+      [
+        "Sénat — Réponse ministérielle du 28 mai 2020 sur l'attestation de non-contestation et la vente",
+        "https://www.senat.fr/questions/base/2019/qSEQ191012863.html"
+      ],
+      [
+        "Service-Public — Infractions aux règles d'urbanisme : sanctions et délais de prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ]
+    ],
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
+    "lies": [
+      "attestation-non-contestation-conformite-vente",
+      "declaration-achevement-daact-non-deposee",
+      "prescription-travaux-sans-permis-vente"
+    ]
+  },
+  {
+    "slug": "attestation-decennale-introuvable-vente",
+    "title": "Attestation décennale introuvable avant la vente : que faire",
+    "h1": "Attestation décennale introuvable avant la vente, artisan fermé : que faire ?",
+    "description": "Attestation décennale introuvable avant la vente : où la retrouver, que faire si l'entreprise a fermé et ce que le notaire écrira dans l'acte.",
+    "chapo": "Toiture refaite il y a six ans, extension il y a huit : le notaire vous demande l'attestation décennale de l'entreprise. Vous ne l'avez jamais eue, ou l'artisan a fermé. Voici comment la retrouver, et ce qui se passe si elle n'existe pas.",
+    "reponse": "L'attestation décennale se redemande à l'entreprise ou directement à son assureur, en indiquant l'adresse et la date du chantier. Si l'entreprise a fermé, l'assureur qui la couvrait au moment des travaux reste engagé pendant dix ans. Si aucune assurance n'existait, la vente reste possible : l'acte le mentionne, et vous restez responsable des dommages graves jusqu'à dix ans après les travaux.",
+    "sections": [
+      {
+        "h": "Pourquoi le notaire la demande",
+        "p": [
+          "Pour toute vente dans les dix ans qui suivent des travaux de construction, l'acte doit dire si ces travaux sont couverts par une assurance. Le notaire vous demande donc l'attestation dommages-ouvrage si vous en aviez pris une, et les attestations décennales des entreprises.",
+          "Cela concerne les travaux qui touchent la solidité de la maison ou ce qui la rend habitable : construction, extension, surélévation, charpente, toiture, murs porteurs, véranda. Pas la peinture ni la cuisine.",
+          "Pour l'acheteur, ce papier a une vraie valeur : si un dommage grave apparaît, il peut s'adresser à l'assureur de l'entreprise sans avoir à courir après elle. Sans lui, c'est vers vous qu'il se tournera."
+        ]
+      },
+      {
+        "h": "Où la retrouver",
+        "p": [
+          "L'attestation utile est celle qui était valable à l'ouverture de votre chantier, pas celle de cette année."
+        ],
+        "table": {
+          "head": [
+            "Où chercher",
+            "Ce que vous y trouvez"
+          ],
+          "rows": [
+            [
+              "Le devis et la facture",
+              "Le nom de l'assureur et le numéro de contrat doivent y figurer ; sur les chantiers récents, l'attestation y est jointe"
+            ],
+            [
+              "L'entreprise elle-même",
+              "Une copie de l'attestation de l'année du chantier, sur simple demande"
+            ],
+            [
+              "L'assureur de l'entreprise",
+              "Une confirmation écrite que l'entreprise était assurée pour ce type de travaux à cette date"
+            ],
+            [
+              "Votre architecte ou maître d'œuvre",
+              "Les attestations de toutes les entreprises, qu'il a dû vérifier avant le chantier"
+            ]
+          ]
+        },
+        "after": [
+          "Vérifiez deux points sur l'attestation retrouvée : la période de validité couvre bien le début du chantier, et l'activité assurée correspond aux travaux faits. Un couvreur assuré pour la couverture ne l'est pas forcément pour une extension."
+        ]
+      },
+      {
+        "h": "L'entreprise a fermé",
+        "p": [
+          "La fermeture de l'entreprise ne fait pas disparaître l'assurance. L'assureur qui couvrait le chantier reste tenu pendant les dix ans qui suivent la réception des travaux, et la loi permet de s'adresser à lui directement.",
+          "Reste à trouver son nom. Regardez le devis et la facture. Si rien n'y figure et que l'entreprise a été mise en liquidation, écrivez au liquidateur nommé par le tribunal de commerce : il a accès aux contrats de l'entreprise. Son nom apparaît dans les annonces légales de la liquidation.",
+          "Demandez ensuite à l'assureur une attestation pour l'année du chantier, en joignant la facture. C'est ce document que le notaire annexera à l'acte."
+        ]
+      },
+      {
+        "h": "Il n'y avait pas d'assurance, ou vous avez fait les travaux vous-même",
+        "p": [
+          "La vente reste possible. Le notaire écrit dans l'acte que les travaux ne sont pas couverts, et l'acheteur signe en le sachant. Ce qu'il faut éviter, c'est qu'il le découvre le jour de la signature.",
+          "Vous restez responsable envers l'acheteur des dommages graves pendant dix ans à compter de la fin des travaux, comme le serait un constructeur. Sans assureur derrière vous, c'est votre argent qui est en jeu : dites-le tôt, et attendez-vous à une discussion sur le prix.",
+          "Pour aller plus loin : <a href=\"/guides/vendre-maison-sans-dommages-ouvrage/\">vendre sans dommages-ouvrage ni décennale</a> et <a href=\"/guides/vendre-maison-construite-soi-meme/\">vendre une maison construite soi-même</a>."
+        ]
+      },
+      {
+        "h": "Passé dix ans, la question ne se pose plus",
+        "p": [
+          "La garantie décennale dure dix ans à partir de la réception des travaux, c'est-à-dire du jour où vous avez accepté le chantier. Au-delà, le notaire ne demande plus les attestations. Gardez de quoi prouver la date : procès-verbal de réception, facture finale, dernier paiement."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "L'attestation décennale est-elle obligatoire pour vendre ?",
+        "a": "Elle n'empêche pas de vendre si elle manque. Mais pour des travaux de moins de dix ans, l'acte doit dire s'il existe une assurance ou non : le notaire vous la demandera donc."
+      },
+      {
+        "q": "L'artisan refuse de me donner son attestation, que faire ?",
+        "a": "Écrivez-lui en recommandé en rappelant qu'il doit justifier de son assurance. Sans réponse, adressez-vous à l'assureur indiqué sur le devis ou la facture."
+      },
+      {
+        "q": "L'attestation d'aujourd'hui suffit-elle ?",
+        "a": "Non. Il faut celle qui était valable à l'ouverture du chantier : c'est le contrat en cours à cette date qui couvre les travaux."
+      },
+      {
+        "q": "L'entreprise a fermé, l'assurance joue-t-elle encore ?",
+        "a": "Oui. L'assureur qui couvrait le chantier reste engagé pendant dix ans après la réception, et l'acheteur peut s'adresser à lui directement."
+      },
+      {
+        "q": "Les travaux ont été payés sans facture, que dire au notaire ?",
+        "a": "La vérité : sans facture ni entreprise identifiée, aucune assurance ne peut être invoquée. L'acte le mentionnera et vous restez responsable des dommages graves pendant dix ans."
+      },
+      {
+        "q": "Qui est couvert par la décennale après la vente ?",
+        "a": "L'acheteur. La garantie suit la maison : elle profite aux propriétaires successifs jusqu'à la fin des dix ans."
+      }
+    ],
+    "sources": [
+      "Code des assurances, art. L241-1 et L243-2 (assurance obligatoire, justification, mention dans l'acte de vente)",
+      "Code des assurances, art. L124-3 (action directe contre l'assureur)",
+      "Code civil, art. 1792, 1792-1 et 1792-4-1 (responsabilité décennale, vendeur réputé constructeur, dix ans à compter de la réception)"
+    ],
+    "liens": [
+      [
+        "Service-Public — Garantie décennale des constructeurs",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2034"
+      ],
+      [
+        "Service-Public — Assurance dommages-ouvrage",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2032"
+      ],
+      [
+        "Institut national de la consommation — Demander son attestation d'assurance décennale à une entreprise",
+        "https://www.inc-conso.fr/content/logement/vous-demandez-une-entreprise-son-attestation-dassurance-decennale"
+      ]
+    ],
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
     "lies": [
       "vendre-maison-sans-dommages-ouvrage",
-      "declaration-achevement-daact-non-deposee",
-      "vendre-maison-extension-sans-permis"
+      "factures-travaux-vente-maison",
+      "vendre-maison-construite-soi-meme"
     ]
   }
 ]

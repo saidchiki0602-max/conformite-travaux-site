@@ -28,6 +28,9 @@
 - /guides/prescription-travaux-sans-permis-vente/ : Travaux sans permis : prescription de 6 ou 10 ans et vente
 - /guides/vendre-maison-sans-dommages-ouvrage/ : Vendre sa maison sans dommages-ouvrage ni décennale
 - /guides/factures-travaux-vente-maison/ : Factures de travaux et vente de maison : quoi réunir
+- /guides/compromis-signe-notaire-demande-papier-travaux/ : Compromis signé : le notaire réclame un papier de travaux
+- /guides/certificat-de-conformite-maison-vente/ : Certificat de conformité et vente de maison : quel papier ?
+- /guides/attestation-decennale-introuvable-vente/ : Attestation décennale introuvable avant la vente : que faire
 - /guides/regulariser-construction-sans-permis/ : Régulariser une construction sans permis
 - /guides/acheter-maison-travaux-non-declares/ : Acheter une maison avec des travaux non déclarés
 - /guides/surface-non-declaree-taxe-fonciere/ : Surface non déclarée : taxe foncière et vente

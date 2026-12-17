@@ -201,5 +201,35 @@
   ],
   "intention": "Le vendeur veut savoir quels papiers de travaux réunir et quoi faire s'il les a perdus.",
   "pourquoi": "Question pratique de tout vendeur après travaux ; mène au test."
+ },
+ "guides/compromis-signe-notaire-demande-papier-travaux": {
+  "requete": "compromis signé papier travaux notaire",
+  "variantes": [
+   "notaire demande déclaration d'achèvement après compromis",
+   "acheteur se rétracte travaux non déclarés",
+   "compromis signé travaux non déclarés"
+  ],
+  "intention": "Le vendeur a signé un compromis, le notaire réclame une pièce de travaux, il veut savoir si la vente est en danger et quoi faire.",
+  "pourquoi": "Vendeur en cours de vente, besoin urgent : le plus proche d'un client."
+ },
+ "guides/certificat-de-conformite-maison-vente": {
+  "requete": "certificat de conformité vente maison",
+  "variantes": [
+   "vendre maison sans certificat de conformité",
+   "notaire demande certificat de conformité",
+   "certificat de conformité maison où le trouver"
+  ],
+  "intention": "Le vendeur doit fournir un certificat de conformité et ne sait pas ce que c'est ni où le trouver.",
+  "pourquoi": "Mot que les notaires et acheteurs emploient encore ; renvoie vers DAACT et attestation."
+ },
+ "guides/attestation-decennale-introuvable-vente": {
+  "requete": "attestation décennale introuvable vente",
+  "variantes": [
+   "retrouver attestation décennale artisan",
+   "décennale entreprise fermée vente maison",
+   "notaire demande attestation décennale"
+  ],
+  "intention": "Le vendeur doit fournir une attestation décennale qu'il n'a pas ou dont l'entreprise a fermé.",
+  "pourquoi": "Pièce demandée à presque toutes les ventes après travaux récents."
  }
 }

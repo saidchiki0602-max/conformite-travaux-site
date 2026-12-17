@@ -39,7 +39,7 @@ const ld = [
     <a class="btn p" href={L('/#outil')}>Faire le test gratuit</a>
   </div>}
   <div class="art">
-    {g.sections.map((s: any) => <><h2>{s.h}</h2>{s.p.map((x: string) => <p set:html={x} />)}{s.table && <div class="tbl"><table><thead><tr>{s.table.head.map((h: string) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r: string[]) => <tr>{r.map((c: string, i: number) => i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>)}</tr>)}</tbody></table></div>}{s.after && s.after.map((x: string) => <p set:html={x} />)}</>)}
+    {g.sections.map((s: any) => <><h2>{s.h}</h2>{s.p.map((x: string) => <p set:html={x} />)}{s.table && <div class="tbl"><table><thead><tr>{s.table.head.map((h: string) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r: string[]) => <tr>{r.map((c: string, i: number) => i === 0 ? <th scope="row">{c}</th> : <td data-label={s.table.head[i]}>{c}</td>)}</tr>)}</tbody></table></div>}{s.after && s.after.map((x: string) => <p set:html={x} />)}</>)}
   </div>
   <div class="src">
     <b>Textes de référence</b>
