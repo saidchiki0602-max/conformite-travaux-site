@@ -2,6 +2,9 @@
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
 - Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
+- « Recevoir ma liste » envoie la liste en PDF au visiteur, automatiquement. La demande d'adresse passe juste sous le résultat (environ cinq écrans plus haut sur téléphone).
+- Page de résultat : score de nouveau visible dans le rond. Dommages-ouvrage absente : « à déclarer », plus comptée comme bloquante. Autorisation introuvable : le texte dit quoi faire si rien n'existe.
+- Page confidentialité : l'envoi de la liste par Brevo est indiqué.
 - Test gratuit : le message affiché après « Recevoir ma liste » ne dit plus que la liste est envoyée. Pourquoi : aucun envoi au visiteur n'existait. L'envoi automatique suit.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Nouveaux grands titres (H1) sur l'accueil, la page Guides et le guide taxe foncière, pour porter la recherche visée ; liens « En savoir plus » remplacés par un texte précis ; chiffres des étapes plus lisibles ; listes déroulantes nommées pour les lecteurs d'écran ; Bing autorisé nommément.
