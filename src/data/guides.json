@@ -1909,12 +1909,20 @@
         "a": "La liste des autorisations d'urbanisme est publiée en données ouvertes : on y retrouve la référence et la date d'un permis. Pour le dossier et les plans, il faut le demander à la mairie."
       },
       {
+        "q": "Comment retrouver un vieux permis de construire ?",
+        "a": "En le demandant à la mairie, qui garde ses registres ou vous indique les archives communales ou départementales où le dossier a été versé."
+      },
+      {
         "q": "Peut-on retrouver un permis de construire avec son numéro ?",
         "a": "Oui, c'est le plus rapide. Le numéro figure souvent dans votre acte d'achat. Donnez-le à la mairie avec l'adresse de la maison."
       },
       {
         "q": "Peut-on demander le permis d'un ancien propriétaire ?",
         "a": "Oui. Un permis accordé est communicable à toute personne qui le demande, sans avoir à justifier d'un motif."
+      },
+      {
+        "q": "Combien de temps la mairie met-elle à répondre ?",
+        "a": "Elle a un mois. Sans réponse à cette date, la demande est considérée comme refusée et vous pouvez saisir la CADA dans les deux mois."
       },
       {
         "q": "Peut-on vendre si le permis reste introuvable ?",
