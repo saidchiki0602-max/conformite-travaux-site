@@ -111,6 +111,226 @@
         "q": "Conformité Travaux remplace-t-il Urbassist ?",
         "a": "Non. Conformité Travaux ne dessine pas de plans. Il vous dit quelles pièces manquent et prépare les demandes ; pour un dossier avec plans, un service comme Urbassist ou un dessinateur reste nécessaire."
       }
+    ],
+    "col": "Urbassist",
+    "by": "Prix relevés le 30 décembre 2026 sur le site d'Urbassist",
+    "tableH": "Urbassist ou Conformité Travaux : le tableau",
+    "faqTitre": "Questions fréquentes sur Urbassist"
+  },
+  {
+    "slug": "questionnaire-vendeur-notaire",
+    "nom": "Le questionnaire du notaire",
+    "col": "Seul, avec le questionnaire",
+    "title": "Questionnaire vendeur du notaire : la partie travaux",
+    "h1": "Questionnaire vendeur du notaire",
+    "description": "Questionnaire vendeur du notaire : ce qu'il demande sur vos travaux, ce qu'il ne dit pas, et comment retrouver chaque pièce avant le compromis.",
+    "chapo": "Le notaire vous a envoyé son questionnaire, et la partie travaux vous arrête. Voici ce qu'il attend, et comment répondre sans bloquer la vente.",
+    "releve": "2026-12-30",
+    "by": "Liste des notaires relue le 30 décembre 2026",
+    "source": [
+      "Check-list vente immobilière, Conseil supérieur du notariat (septembre 2022)",
+      "https://www.notaires.fr/sites/default/files/2022-09/Check-list%20vente%20immobilie%CC%80re%202022.09.06.pdf"
+    ],
+    "verdict": "Le questionnaire du notaire est gratuit et officiel : il vous dit quelles pièces de travaux fournir. Il ne dit pas lesquelles s'appliquent à votre maison, ni où retrouver celles qui manquent : pour cela, il renvoie vers votre notaire. Conformité Travaux part de vos travaux, donne la liste exacte et le chemin pour chaque pièce. Si vous avez tous vos papiers, le questionnaire suffit.",
+    "tableH": "Remplir le questionnaire seul, ou avec Conformité Travaux",
+    "lignes": [
+      [
+        "Prix",
+        "Gratuit",
+        "Test gratuit. Dossier du bien : 149 €, pas encore ouvert"
+      ],
+      [
+        "Ce qu'il vous dit",
+        "Les pièces de travaux à fournir, en général",
+        "Les pièces attendues pour vos travaux à vous"
+      ],
+      [
+        "Autorisations d'urbanisme",
+        "Demandées : permis, déclaration préalable, achèvement, non-contestation",
+        "Listées selon vos travaux et leur date"
+      ],
+      [
+        "Travaux de moins de dix ans",
+        "Demande les factures et l'assurance des entreprises",
+        "Idem, avec où les redemander"
+      ],
+      [
+        "Une pièce manque",
+        "Voir avec votre notaire",
+        "Où la retrouver, ou comment la remplacer"
+      ],
+      [
+        "Délai et effet sur la vente",
+        "Non indiqués",
+        "Indiqués pour chaque pièce"
+      ],
+      [
+        "Demandes à la mairie et aux assureurs",
+        "À écrire vous-même",
+        "Préparées et envoyées à l'ouverture"
+      ],
+      [
+        "Reste de la vente (identité, diagnostics, copropriété)",
+        "Oui",
+        "Non : seulement les travaux"
+      ]
+    ],
+    "mieux": {
+      "h": "Ce que le questionnaire du notaire fait mieux",
+      "items": [
+        "Il est officiel : c'est le document que votre notaire utilise.",
+        "Il est gratuit et couvre toute la vente, pas seulement les travaux.",
+        "Si tous vos papiers sont rangés, vous n'avez besoin de rien d'autre."
+      ]
+    },
+    "pourqui": "Le questionnaire seul reste le bon choix si vos travaux sont anciens ou bien documentés. Dans tous les cas, c'est lui que vous rendez au notaire.",
+    "raisons": {
+      "h": "Ce que Conformité Travaux ajoute au questionnaire",
+      "items": [
+        [
+          "Vous savez quoi répondre",
+          "Cinq questions sur vos travaux, et vous avez la liste des pièces qui vous concernent, pas toutes les cases du formulaire."
+        ],
+        [
+          "Vous savez où chercher",
+          "Pour chaque pièce absente : la mairie, l'assureur ou l'entreprise à qui la redemander."
+        ],
+        [
+          "Vous gagnez du temps avant le compromis",
+          "Chaque pièce vient avec son délai : vous lancez d'abord celles qui prennent des semaines."
+        ]
+      ]
+    },
+    "faqTitre": "Questions fréquentes sur le questionnaire vendeur du notaire",
+    "faq": [
+      {
+        "q": "Que demande le questionnaire vendeur sur les travaux ?",
+        "a": "Les autorisations d'urbanisme (permis, déclaration préalable, déclaration d'achèvement, attestation de non-contestation) et, pour des travaux de moins de dix ans, leur description, les factures et l'assurance des entreprises."
+      },
+      {
+        "q": "Faut-il déclarer des travaux faits sans autorisation ?",
+        "a": "Oui. Vous devez informer l'acheteur, et ce qui est écrit dans l'acte vous protège. Dites-le à votre notaire avant le compromis."
+      },
+      {
+        "q": "Que répondre si une pièce est introuvable ?",
+        "a": "Indiquez-le, et lancez la demande de copie tout de suite : mairie pour les autorisations, assureur ou entreprise pour les attestations."
+      },
+      {
+        "q": "Le questionnaire est-il obligatoire ?",
+        "a": "C'est l'outil de travail du notaire, établi par le Conseil supérieur du notariat. Sans vos réponses, il ne peut pas préparer l'avant-contrat."
+      },
+      {
+        "q": "Conformité Travaux remplace-t-il le questionnaire ?",
+        "a": "Non. Il vous aide à remplir la partie travaux et à réunir les pièces. Le questionnaire reste à rendre à votre notaire."
+      }
+    ]
+  },
+  {
+    "slug": "audit-conformite-avant-vente",
+    "nom": "L'audit par un bureau d'études",
+    "col": "Audit par un bureau d'études",
+    "title": "Audit de conformité avant vente : bureau d'études ou outil",
+    "h1": "Audit de conformité avant vente",
+    "description": "Audit de conformité avant vente : ce que vérifie un bureau d'études, ce que fait un outil en ligne, et lequel choisir selon le bien à vendre.",
+    "chapo": "Vous voulez savoir, avant le mandat ou le compromis, si les travaux d'un bien sont en règle. Deux façons de le faire : confier le bien à un bureau d'études, ou commencer par un test en ligne.",
+    "releve": "2026-12-30",
+    "by": "Offre d'un bureau d'études relevée le 30 décembre 2026",
+    "source": [
+      "Audit de conformité avant vente, Construisez (page Professionnels)",
+      "https://www.construisez.fr/professionnels/"
+    ],
+    "verdict": "Un audit par un bureau d'études compare ce qui est construit aux autorisations et aux règles locales, et dit si c'est régularisable : une personne regarde le bien. Conformité Travaux ne lit pas le plan local d'urbanisme ; il liste toutes les pièces que le notaire attendra, assurances comprises, et les fait réunir. Pour un bien à risque, l'audit ; pour savoir d'abord ce qui manque, le test gratuit.",
+    "tableH": "Audit par un bureau d'études ou Conformité Travaux",
+    "lignes": [
+      [
+        "Qui fait le travail",
+        "Une personne du bureau d'études",
+        "L'outil, à partir de vos réponses"
+      ],
+      [
+        "Prix",
+        "Forfait par bien, non affiché, confirmé avant intervention",
+        "Test gratuit. Dossier du bien : 149 €, pas encore ouvert"
+      ],
+      [
+        "Délai",
+        "Note sous 48 h après réception des éléments",
+        "Résultat du test en 2 minutes"
+      ],
+      [
+        "Compare le bien aux autorisations",
+        "Oui, sur photos et documents",
+        "Non : il part de ce que vous déclarez"
+      ],
+      [
+        "Lit les règles locales d'urbanisme",
+        "Oui",
+        "Non"
+      ],
+      [
+        "Dit si c'est régularisable",
+        "Oui, avec la démarche et le délai",
+        "Indique le chemin habituel, sans avis sur votre commune"
+      ],
+      [
+        "Assurances, factures, Consuel",
+        "Non mentionnés dans l'offre",
+        "Oui : listés par le test"
+      ],
+      [
+        "À qui il s'adresse",
+        "Agences et notaires",
+        "Vendeurs ; agences et études à l'ouverture"
+      ]
+    ],
+    "mieux": {
+      "h": "Ce qu'un audit par un bureau d'études fait mieux",
+      "items": [
+        "Une personne compare le bien réel aux autorisations.",
+        "Il lit les règles de la commune et signale les contraintes (monument historique, zone inondable).",
+        "Il dit si la régularisation a des chances d'aboutir."
+      ]
+    },
+    "pourqui": "L'audit reste le bon choix pour un bien très modifié, en secteur protégé, ou quand la vente dépend d'une régularisation incertaine.",
+    "raisons": {
+      "h": "Ce que Conformité Travaux apporte avant un audit",
+      "items": [
+        [
+          "Vous savez s'il en faut un",
+          "Le test gratuit montre en deux minutes si le dossier est simple ou s'il y a un vrai sujet d'urbanisme."
+        ],
+        [
+          "Il couvre ce que l'audit ne regarde pas",
+          "Décennale, dommages-ouvrage, factures, Consuel : le notaire les demandera aussi."
+        ],
+        [
+          "Il fait réunir les pièces",
+          "À l'ouverture, les demandes partent à la mairie et aux assureurs depuis le dossier."
+        ]
+      ]
+    },
+    "faqTitre": "Questions fréquentes sur l'audit de conformité avant vente",
+    "faq": [
+      {
+        "q": "Un audit de conformité est-il obligatoire pour vendre ?",
+        "a": "Non. Il ne fait pas partie des diagnostics obligatoires. Il sert à connaître la situation du bien avant que le notaire ou l'acheteur ne la découvre."
+      },
+      {
+        "q": "Combien coûte un audit de conformité avant vente ?",
+        "a": "Les bureaux d'études annoncent un forfait par bien, souvent sans l'afficher. Demandez le prix avant toute intervention."
+      },
+      {
+        "q": "L'audit remplace-t-il le notaire ?",
+        "a": "Non. Il donne un avis technique sur l'urbanisme. Le notaire reste seul à apprécier ce qui s'écrit dans l'acte."
+      },
+      {
+        "q": "Qui commande l'audit ?",
+        "a": "Le plus souvent l'agence ou le notaire, pour un bien dont les travaux posent question. Un vendeur peut aussi en demander un."
+      },
+      {
+        "q": "Conformité Travaux fait-il un audit ?",
+        "a": "Non. Il ne compare pas le bien au plan local d'urbanisme. Il liste les pièces attendues pour la vente et aide à les réunir."
+      }
     ]
   }
 ]

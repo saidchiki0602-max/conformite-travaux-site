@@ -22,16 +22,16 @@ const ld = [
   <nav class="crumb" aria-label="Fil d'Ariane"><a href={L('/')}>Accueil</a> › Comparatif</nav>
   <h1>{c.h1}</h1>
   <p class="sub" style="margin-top:16px">{c.chapo}</p>
-  <p class="by">Prix relevés le <time datetime={c.releve}>{fr(c.releve)}</time> sur le site de {c.nom}</p>
+  <p class="by">{c.by}</p>
   <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
 </div></header>
 <section style="padding-top:clamp(24px,3vw,36px)"><div class="wrap" style="max-width:860px">
   <div class="rep"><div class="lbl">Le verdict</div><p>{c.verdict}</p></div>
   <div class="art">
-    <h2>{c.nom} ou Conformité Travaux : le tableau</h2>
-    <div class="tbl"><table><thead><tr><th scope="col">Point comparé</th><th scope="col">{c.nom}</th><th scope="col">Conformité Travaux</th></tr></thead>
-      <tbody>{c.lignes.map(([a, b, d]) => <tr><th scope="row">{a}</th><td data-label={c.nom}>{b}</td><td data-label="Conformité Travaux">{d}</td></tr>)}</tbody></table></div>
-    <p>Source : <a href={c.source[1]} rel="noopener nofollow" target="_blank">{c.source[0]}</a>, relevé du {fr(c.releve)}. Les prix d'un concurrent changent : vérifiez-les sur son site.</p>
+    <h2>{c.tableH}</h2>
+    <div class="tbl"><table><thead><tr><th scope="col">Point comparé</th><th scope="col">{c.col}</th><th scope="col">Conformité Travaux</th></tr></thead>
+      <tbody>{c.lignes.map(([a, b, d]) => <tr><th scope="row">{a}</th><td data-label={c.col}>{b}</td><td data-label="Conformité Travaux">{d}</td></tr>)}</tbody></table></div>
+    <p>Source : <a href={c.source[1]} rel="noopener nofollow" target="_blank">{c.source[0]}</a>, relevé du {fr(c.releve)}. Une offre peut changer : vérifiez à la source.</p>
     <h2>{c.mieux.h}</h2>
     <ul class="ck">{c.mieux.items.map(i => <li>{i}</li>)}</ul>
     <p>{c.pourqui}</p>
@@ -43,7 +43,7 @@ const ld = [
     <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
   </div>
 </div></section>
-<Faq title={'Questions fréquentes sur ' + c.nom} items={c.faq} />
+<Faq title={c.faqTitre} items={c.faq} />
 {autres.length > 0 && <section style="padding-block:clamp(36px,5vw,60px)"><div class="wrap">
   <div class="lbl">Autres comparatifs</div>
   <div class="glist" style="margin-top:14px">{autres.map(a => <a class="gcard" href={L('/comparatif/' + a.slug + '/')}><b>{a.title}</b><p>{a.chapo}</p><span>Lire le comparatif →</span></a>)}</div>

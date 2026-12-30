@@ -252,5 +252,23 @@
   ],
   "intention": "Un propriétaire qui hésite à payer Urbassist pour régulariser des travaux, souvent avant une vente.",
   "pourquoi": "« urbassist » : 1 000 à 10 000 recherches par mois, « urbassist avis » : 10 à 100 (Google Ads, 30 déc. 2026). Seule famille de recherches où le visiteur cherche déjà une solution payante."
+ },
+ "comparatif/questionnaire-vendeur-notaire": {
+  "requete": "questionnaire vendeur notaire",
+  "variantes": [
+   "questionnaire vendeur maison",
+   "questionnaire notaire vente maison"
+  ],
+  "intention": "Un vendeur qui vient de recevoir le questionnaire du notaire et bute sur la partie travaux.",
+  "pourquoi": "10 à 100 recherches par mois chacune (Google Ads, 30 déc. 2026). C'est l'alternative gratuite à l'appli : page de comparaison honnête."
+ },
+ "comparatif/audit-conformite-avant-vente": {
+  "requete": "audit de conformité avant vente",
+  "variantes": [
+   "audit conformité urbanisme",
+   "audit avant vente immobilier"
+  ],
+  "intention": "Un agent, un notaire ou un vendeur qui hésite à faire auditer un bien par un bureau d'études.",
+  "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre."
  }
 }

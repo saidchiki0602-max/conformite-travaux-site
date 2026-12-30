@@ -42,6 +42,8 @@
 - /guides/vendre-maison-construite-soi-meme/ : Vendre une maison construite soi-même
 - /guides/retrouver-permis-de-construire/ : Retrouver un permis de construire : mairie, en ligne, ancien
 - /comparatif/urbassist-avis/ : Urbassist : avis, prix relevés et différence avec Conformité Travaux
+- /comparatif/questionnaire-vendeur-notaire/ : Questionnaire vendeur du notaire : la partie travaux
+- /comparatif/audit-conformite-avant-vente/ : Audit de conformité avant vente : bureau d'études ou outil
 - /lexique/ : lexique de 22 termes (DAACT, décennale, dommages-ouvrage, PLU…)
 - /mentions-legales/ et /confidentialite/
 
