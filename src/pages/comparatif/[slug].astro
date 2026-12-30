@@ -1,0 +1,59 @@
+---
+import Page from '../../layouts/Page.astro';
+import WaitForm from '../../components/WaitForm.astro';
+import Faq from '../../components/Faq.astro';
+import comparatifs from '../../data/comparatifs.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return comparatifs.map(c => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const site = Astro.site?.href.replace(/\/$/, '') ?? '';
+const url = site + '/comparatif/' + c.slug + '/';
+const fr = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const autres = comparatifs.filter(x => x.slug !== c.slug);
+const ld = [
+  { '@type': 'Article', headline: c.h1, description: c.description, inLanguage: 'fr-FR', mainEntityOfPage: url, datePublished: c.releve, dateModified: c.releve,
+    citation: [{ '@type': 'WebPage', name: c.source[0], url: c.source[1] }], author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, image: site + '/conformite-travaux-pieces-notaire-vente-maison.png' },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site + '/' }, { '@type': 'ListItem', position: 2, name: c.title, item: url }] },
+  { '@type': 'FAQPage', mainEntity: c.faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
+];
+---
+<Page title={c.title} description={c.description} path={'/comparatif/' + c.slug + '/'} ld={ld} type="article">
+<header class="ph2"><div class="wrap" style="max-width:860px">
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href={L('/')}>Accueil</a> › Comparatif</nav>
+  <h1>{c.h1}</h1>
+  <p class="sub" style="margin-top:16px">{c.chapo}</p>
+  <p class="by">Prix relevés le <time datetime={c.releve}>{fr(c.releve)}</time> sur le site de {c.nom}</p>
+  <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
+</div></header>
+<section style="padding-top:clamp(24px,3vw,36px)"><div class="wrap" style="max-width:860px">
+  <div class="rep"><div class="lbl">Le verdict</div><p>{c.verdict}</p></div>
+  <div class="art">
+    <h2>{c.nom} ou Conformité Travaux : le tableau</h2>
+    <div class="tbl"><table><thead><tr><th scope="col">Point comparé</th><th scope="col">{c.nom}</th><th scope="col">Conformité Travaux</th></tr></thead>
+      <tbody>{c.lignes.map(([a, b, d]) => <tr><th scope="row">{a}</th><td data-label={c.nom}>{b}</td><td data-label="Conformité Travaux">{d}</td></tr>)}</tbody></table></div>
+    <p>Source : <a href={c.source[1]} rel="noopener nofollow" target="_blank">{c.source[0]}</a>, relevé du {fr(c.releve)}. Les prix d'un concurrent changent : vérifiez-les sur son site.</p>
+    <h2>{c.mieux.h}</h2>
+    <ul class="ck">{c.mieux.items.map(i => <li>{i}</li>)}</ul>
+    <p>{c.pourqui}</p>
+    <h2>{c.raisons.h}</h2>
+  </div>
+  <div class="tl2" style="grid-template-columns:repeat(3,1fr)">{c.raisons.items.map(([t, x]) => <div><h3 class="h3c">{t}</h3><p>{x}</p></div>)}</div>
+  <div class="next" style="margin-top:34px">
+    <div><h3>Votre cas en deux minutes</h3><p>Cinq questions sur vos travaux, et la liste des pièces que le notaire attendra. <a href={L('/tarifs/')}>Voir les tarifs →</a></p></div>
+    <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
+  </div>
+</div></section>
+<Faq title={'Questions fréquentes sur ' + c.nom} items={c.faq} />
+{autres.length > 0 && <section style="padding-block:clamp(36px,5vw,60px)"><div class="wrap">
+  <div class="lbl">Autres comparatifs</div>
+  <div class="glist" style="margin-top:14px">{autres.map(a => <a class="gcard" href={L('/comparatif/' + a.slug + '/')}><b>{a.title}</b><p>{a.chapo}</p><span>Lire le comparatif →</span></a>)}</div>
+</div></section>}
+<section class="final" id="commencer"><div class="wrap">
+  <div>
+    <div class="lbl" style="color:var(--acc2)">Ouverture</div>
+    <h2 style="margin-top:12px">Le dossier complet du bien arrive.</h2>
+    <p>Le test est ouvert. Laissez un e-mail pour être prévenu à l'ouverture du dossier complet. Un seul message.</p>
+  </div>
+  <WaitForm />
+</div></section>
+</Page>

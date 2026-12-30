@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "urbassist-avis",
+    "nom": "Urbassist",
+    "title": "Urbassist : avis, prix et différence avec Conformité Travaux",
+    "h1": "Urbassist : avis et prix",
+    "description": "Urbassist : avis, prix relevés le 30 décembre 2026 et ce qu'il fait pour un vendeur. Ce qu'il ne couvre pas avant une vente, et ce que notre test ajoute.",
+    "chapo": "Urbassist, avis d'un point de vue précis : celui du vendeur qui a des travaux à régulariser. Voici ce que vous obtenez pour 89 €, et ce qu'il restera à réunir pour le notaire.",
+    "releve": "2026-12-30",
+    "source": [
+      "Tarifs Urbassist",
+      "https://www.urbassist.fr/tarifs"
+    ],
+    "verdict": "Urbassist et Conformité Travaux ne font pas le même travail. Urbassist fabrique le dossier d'une autorisation d'urbanisme, plans compris, pour 89 € TTC : c'est le bon outil si vous savez déjà qu'il vous manque une déclaration préalable ou un permis. Conformité Travaux vous dit d'abord quelles pièces le notaire attendra pour vos travaux, autorisation mais aussi achèvement, assurances et électricité. Beaucoup de vendeurs auront besoin des deux.",
+    "lignes": [
+      [
+        "À quoi il sert",
+        "Monter le dossier d'une déclaration préalable ou d'un permis",
+        "Savoir quelles pièces le notaire attendra, et les réunir"
+      ],
+      [
+        "Premier prix",
+        "89 € TTC le dossier (un projet de travaux)",
+        "Test gratuit. Dossier du bien : 149 €, pas encore ouvert"
+      ],
+      [
+        "Plusieurs travaux",
+        "139 € TTC, jusqu'à 3 projets par dossier",
+        "349 €, pas encore ouvert"
+      ],
+      [
+        "Plans (situation, masse, coupe, façades)",
+        "Oui, inclus",
+        "Non"
+      ],
+      [
+        "Formulaire Cerfa",
+        "Prérempli",
+        "Prérempli, à l'ouverture"
+      ],
+      [
+        "Dépôt en mairie",
+        "Par vous",
+        "Par vous"
+      ],
+      [
+        "Assurances (décennale, dommages-ouvrage), Consuel",
+        "Non",
+        "Oui : le test les liste ; les demandes seront envoyées à l'ouverture"
+      ],
+      [
+        "Dossier remis au notaire",
+        "Non",
+        "À l'ouverture"
+      ],
+      [
+        "Aide d'une personne",
+        "En option : 39 € (conseiller), 199 € (vérification des règles d'urbanisme)",
+        "Non : l'outil travaille seul"
+      ],
+      [
+        "Disponible aujourd'hui",
+        "Oui",
+        "Le test seulement"
+      ]
+    ],
+    "mieux": {
+      "h": "Ce qu'Urbassist fait mieux",
+      "items": [
+        "Il dessine les plans que la mairie exige : Conformité Travaux ne le fait pas.",
+        "Il est ouvert aujourd'hui, à un prix affiché.",
+        "Une personne peut relire votre dossier, en option."
+      ]
+    },
+    "raisons": {
+      "h": "Ce que Conformité Travaux ajoute pour un vendeur",
+      "items": [
+        [
+          "Vous savez tout ce qui manque, pas seulement l'autorisation",
+          "Le notaire demande aussi la déclaration d'achèvement, les attestations décennales, la dommages-ouvrage, parfois le Consuel. Le test les liste pour vos travaux."
+        ],
+        [
+          "C'est pensé pour la date de la vente",
+          "Chaque pièce absente vient avec son délai et son effet sur l'acte, pour décider quoi lancer avant le compromis."
+        ],
+        [
+          "Vous commencez sans payer",
+          "Le test est gratuit, sans compte. Vous saurez s'il vous faut vraiment un dossier de régularisation avant d'en acheter un."
+        ]
+      ]
+    },
+    "pourqui": "Urbassist reste le bon choix si la seule chose qui vous manque est l'autorisation elle-même, et que vous êtes prêt à déposer le dossier en mairie.",
+    "faq": [
+      {
+        "q": "Combien coûte Urbassist ?",
+        "a": "89 € TTC pour un dossier de déclaration préalable ou de permis de construire portant sur un projet, 139 € pour un dossier regroupant jusqu'à trois projets. Prix relevés sur le site d'Urbassist le 30 décembre 2026."
+      },
+      {
+        "q": "Urbassist dépose-t-il le dossier en mairie ?",
+        "a": "Non pour la formule en ligne : vous recevez le dossier complet et vous le déposez vous-même."
+      },
+      {
+        "q": "Peut-on régulariser des travaux déjà faits avec Urbassist ?",
+        "a": "Oui : une régularisation se fait avec une déclaration préalable ou un permis déposé après coup, et Urbassist présente ce cas sur son site."
+      },
+      {
+        "q": "Urbassist suffit-il pour vendre ?",
+        "a": "Seulement si l'autorisation est la seule pièce manquante. Pour des travaux de moins de dix ans, le notaire demandera aussi les assurances, et la déclaration d'achèvement dans tous les cas."
+      },
+      {
+        "q": "Conformité Travaux remplace-t-il Urbassist ?",
+        "a": "Non. Conformité Travaux ne dessine pas de plans. Il vous dit quelles pièces manquent et prépare les demandes ; pour un dossier avec plans, un service comme Urbassist ou un dessinateur reste nécessaire."
+      }
+    ]
+  }
+]

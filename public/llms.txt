@@ -41,6 +41,7 @@
 - /guides/fenetres-facade-modifiees-sans-declaration/ : Fenêtres ou façade modifiées sans déclaration
 - /guides/vendre-maison-construite-soi-meme/ : Vendre une maison construite soi-même
 - /guides/retrouver-permis-de-construire/ : Retrouver un permis de construire : mairie, en ligne, ancien
+- /comparatif/urbassist-avis/ : Urbassist : avis, prix relevés et différence avec Conformité Travaux
 - /lexique/ : lexique de 22 termes (DAACT, décennale, dommages-ouvrage, PLU…)
 - /mentions-legales/ et /confidentialite/
 
