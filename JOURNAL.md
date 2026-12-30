@@ -1,6 +1,8 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
+- Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.
 - Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
 - « Recevoir ma liste » envoie la liste en PDF au visiteur, automatiquement. La demande d'adresse passe juste sous le résultat (environ cinq écrans plus haut sur téléphone).
 - Page de résultat : score de nouveau visible dans le rond. Dommages-ouvrage absente : « à déclarer », plus comptée comme bloquante. Autorisation introuvable : le texte dit quoi faire si rien n'existe.
