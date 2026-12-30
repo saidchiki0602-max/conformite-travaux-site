@@ -41,6 +41,9 @@
 - /guides/fenetres-facade-modifiees-sans-declaration/ : Fenêtres ou façade modifiées sans déclaration
 - /guides/vendre-maison-construite-soi-meme/ : Vendre une maison construite soi-même
 - /guides/retrouver-permis-de-construire/ : Retrouver un permis de construire : mairie, en ligne, ancien
+- /guides/sous-sol-amenage-non-declare/ : Sous-sol aménagé non déclaré : vente et régularisation
+- /guides/permis-de-construire-de-regularisation/ : Permis de construire de régularisation : la demande
+- /guides/declaration-prealable-de-regularisation/ : Déclaration préalable de régularisation : comment la déposer
 - /comparatif/urbassist-avis/ : Urbassist : avis, prix relevés et différence avec Conformité Travaux
 - /comparatif/questionnaire-vendeur-notaire/ : Questionnaire vendeur du notaire : la partie travaux
 - /comparatif/audit-conformite-avant-vente/ : Audit de conformité avant vente : bureau d'études ou outil

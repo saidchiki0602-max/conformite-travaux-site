@@ -1951,5 +1951,399 @@
       "declaration-achevement-daact-non-deposee",
       "compromis-signe-notaire-demande-papier-travaux"
     ]
+  },
+  {
+    "slug": "sous-sol-amenage-non-declare",
+    "faqTitre": "Questions fréquentes sur le sous-sol aménagé non déclaré",
+    "title": "Sous-sol aménagé non déclaré : vente et régularisation",
+    "h1": "Sous-sol aménagé non déclaré",
+    "description": "Sous-sol aménagé non déclaré : quand une déclaration était due, ce que le notaire verra à la vente, et comment régulariser avant le compromis.",
+    "chapo": "Une chambre, un bureau ou un studio au sous-sol, jamais déclaré, et vous vendez. Voici ce qui était dû, ce qui se verra à la vente, et comment le régler avant le compromis.",
+    "reponse": "Un sous-sol aménagé n'empêche pas de vendre, mais il doit être signalé. Une déclaration préalable était due si l'aménagement a créé plus de 5 m² de surface de plancher (un garage en sous-sol devenu pièce, par exemple) ou modifié l'extérieur, comme une fenêtre percée. Dans tous les cas, la surface devait être déclarée aux impôts. La régularisation prend un à trois mois.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Faut-il une autorisation pour aménager un sous-sol ?",
+        "p": [
+          "Tout dépend de ce qu'était le sous-sol avant les travaux."
+        ],
+        "table": {
+          "head": [
+            "Situation",
+            "Formalité"
+          ],
+          "rows": [
+            [
+              "Garage ou local non compté dans la surface de plancher, transformé sur plus de 5 m²",
+              "Déclaration préalable"
+            ],
+            [
+              "Fenêtre, porte ou cour anglaise créée en façade",
+              "Déclaration préalable, quelle que soit la surface"
+            ],
+            [
+              "Pièce de plus de 1,80 m de haut déjà comptée dans la surface de plancher, sans changement extérieur",
+              "Aucune formalité d'urbanisme"
+            ]
+          ]
+        },
+        "after": [
+          "Seule compte la surface dont la hauteur sous plafond atteint 1,80 m."
+        ]
+      },
+      {
+        "h": "Un sous-sol aménagé compte-t-il dans la surface habitable ?",
+        "p": [
+          "C'est souvent là que le problème apparaît. L'annonce et le diagnostic énergétique comptent la pièce du sous-sol ; le cadastre et les impôts ne la connaissent pas. L'acheteur, sa banque ou le notaire voient l'écart, et la discussion sur le prix commence."
+        ]
+      },
+      {
+        "h": "Que risque-t-on à vendre avec un sous-sol aménagé non déclaré ?",
+        "p": [
+          "La vente reste possible : le notaire l'écrit dans l'acte et l'acheteur signe en le sachant. Ce qui se retourne contre le vendeur, c'est de l'avoir caché.",
+          "Côté impôts, la surface devait être déclarée dans les 90 jours suivant la fin des travaux. Le rattrapage de taxe foncière tombe sur le propriétaire du moment. Les délais de poursuite sont détaillés dans le guide sur la <a href=\"/guides/prescription-travaux-sans-permis-vente/\">prescription</a>."
+        ]
+      },
+      {
+        "h": "Comment régulariser un sous-sol aménagé avant la vente ?",
+        "p": [
+          "Déposez une <a href=\"/guides/declaration-prealable-de-regularisation/\">déclaration préalable de régularisation</a> portant sur l'existant, puis la déclaration d'achèvement, puis la déclaration de surface aux impôts. Gardez les factures : elles datent les travaux.",
+          "Comptez un mois d'instruction pour une déclaration préalable. Lancez-la avant le compromis."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait pour un sous-sol aménagé",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit dès maintenant quelles pièces le notaire attendra pour cet aménagement. À l'ouverture du dossier complet, l'outil préparera le formulaire de régularisation. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'il faut une autorisation pour aménager un sous-sol ?",
+        "a": "Oui si l'aménagement crée plus de 5 m² de surface de plancher ou modifie l'extérieur : une déclaration préalable est alors due. Non si la pièce était déjà comptée dans la surface de plancher et que rien ne change dehors."
+      },
+      {
+        "q": "Est-ce qu'un sous-sol aménagé est une surface habitable ?",
+        "a": "Il peut l'être s'il atteint 1,80 m de hauteur et respecte les règles de salubrité. Mais tant qu'il n'est pas déclaré, le cadastre et les impôts ne le comptent pas."
+      },
+      {
+        "q": "Peut-on vendre une maison avec un sous-sol aménagé non déclaré ?",
+        "a": "Oui, à condition d'en informer l'acheteur. Le notaire le mentionne dans l'acte."
+      },
+      {
+        "q": "Faut-il déclarer un sous-sol aménagé aux impôts ?",
+        "a": "Oui, dans les 90 jours suivant la fin des travaux. La taxe foncière est recalculée."
+      },
+      {
+        "q": "L'acheteur peut-il se retourner contre moi après la vente ?",
+        "a": "Oui s'il prouve que vous lui avez caché l'irrégularité. Ce qui est écrit dans l'acte vous protège."
+      },
+      {
+        "q": "Combien de temps prend la régularisation ?",
+        "a": "Un mois d'instruction pour une déclaration préalable, deux à trois pour un permis, à compter d'un dossier complet."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. R421-17 (transformation de plus de 5 m² en surface de plancher, modification de l'aspect extérieur)",
+      "Code de l'urbanisme, art. R111-22 (surface de plancher, hauteur de 1,80 m)",
+      "Code général des impôts, art. 1406 (déclaration dans les 90 jours)"
+    ],
+    "liens": [
+      [
+        "Service-Public : déclaration préalable de travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F17578"
+      ],
+      [
+        "Service-Public : sous-sol ou combles, peut-on en faire un logement ?",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F24611"
+      ],
+      [
+        "Service-Public : quels travaux déclarer aux impôts ?",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F35742"
+      ]
+    ],
+    "publie": "2026-12-30",
+    "maj": "2026-12-30",
+    "lies": [
+      "garage-transforme-en-chambre-sans-declaration",
+      "combles-amenages-sans-declaration",
+      "surface-non-declaree-taxe-fonciere"
+    ]
+  },
+  {
+    "slug": "permis-de-construire-de-regularisation",
+    "faqTitre": "Questions fréquentes sur le permis de construire de régularisation",
+    "title": "Permis de construire de régularisation : la demande",
+    "h1": "Permis de construire de régularisation",
+    "description": "Permis de construire de régularisation : quel formulaire remplir, quoi écrire, le délai de réponse et ce qu'il faut vérifier avant de déposer.",
+    "chapo": "Une extension ou une construction de plus de 20 m² faite sans permis, et une vente qui approche. Voici le formulaire à remplir, ce qu'il faut y écrire et le délai à prévoir.",
+    "reponse": "Il n'existe pas de formulaire spécial : un permis de construire de régularisation se demande avec le formulaire habituel, en décrivant la construction telle qu'elle existe et en indiquant qu'il s'agit d'une régularisation. La mairie l'instruit selon les règles d'urbanisme d'aujourd'hui, en deux mois pour une maison. Le dépôt est gratuit ; la taxe d'aménagement devient due.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Quel formulaire pour un permis de construire de régularisation ?",
+        "p": [
+          "Pour une maison et ses annexes, c'est le formulaire de permis de construire pour une maison individuelle (cerfa n° 13406). Dans la description du projet, écrivez qu'il s'agit d'une régularisation et donnez la date de fin des travaux.",
+          "Le dossier est le même que pour un projet neuf : plan de situation, plan de masse, coupe, façades, photos. Les plans montrent la construction réelle, pas celle que vous auriez dû faire."
+        ]
+      },
+      {
+        "h": "Permis de construire ou déclaration préalable de régularisation ?",
+        "p": [
+          "C'est la surface créée qui décide."
+        ],
+        "table": {
+          "head": [
+            "Surface créée",
+            "Demande à déposer"
+          ],
+          "rows": [
+            [
+              "De 5 à 20 m²",
+              "Déclaration préalable"
+            ],
+            [
+              "De 20 à 40 m², en zone urbaine d'un plan local d'urbanisme",
+              "Déclaration préalable"
+            ],
+            [
+              "Au-delà",
+              "Permis de construire"
+            ],
+            [
+              "Maison de plus de 150 m² après travaux",
+              "Permis établi par un architecte"
+            ]
+          ]
+        },
+        "after": [
+          "Pour le premier cas, voyez la <a href=\"/guides/declaration-prealable-de-regularisation/\">déclaration préalable de régularisation</a>."
+        ]
+      },
+      {
+        "h": "Quel délai pour une demande de permis de construire à titre de régularisation ?",
+        "p": [
+          "Deux mois pour une maison individuelle, trois dans les autres cas, à compter d'un dossier complet. En secteur protégé, le délai s'allonge. Pour une vente, déposez avant le compromis."
+        ]
+      },
+      {
+        "h": "Que vérifier avant de déposer ?",
+        "p": [
+          "La mairie juge la construction selon les règles actuelles : hauteur, distance aux limites, emprise au sol, aspect. Si elle ne les respecte pas, le permis est refusé, et ce refus est écrit. Lisez le règlement de votre zone avant de déposer ; le guide <a href=\"/guides/regulariser-construction-sans-permis/\">régulariser une construction sans permis</a> détaille ce choix."
+        ]
+      },
+      {
+        "h": "Et après le permis ?",
+        "p": [
+          "Déposez la <a href=\"/guides/declaration-achevement-daact-non-deposee/\">déclaration d'achèvement</a>, puis déclarez la surface aux impôts. C'est l'ensemble que le notaire attend, pas le permis seul."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait pour une régularisation",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit dès maintenant si vos travaux relèvent d'un permis ou d'une déclaration, et quelles autres pièces manquent. Il ne dessine pas les plans. À l'ouverture du dossier complet, il préparera le formulaire. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Existe-t-il un cerfa de permis de construire de régularisation ?",
+        "a": "Non. On utilise le formulaire habituel de permis de construire, en précisant dans la description qu'il s'agit de régulariser une construction existante."
+      },
+      {
+        "q": "Qu'est-ce qu'un permis de construire modificatif de régularisation ?",
+        "a": "C'est la demande à déposer quand un permis a bien été accordé mais que la construction ne lui correspond pas : le modificatif aligne l'autorisation sur ce qui a été bâti, si les règles le permettent."
+      },
+      {
+        "q": "Comment régulariser une construction de plus de 10 ans ?",
+        "a": "De la même façon. Passé dix ans, la commune ne peut plus exiger la démolition, mais l'irrégularité demeure tant qu'aucune autorisation n'est obtenue, surtout si un permis était requis."
+      },
+      {
+        "q": "Peut-on vendre pendant l'instruction du permis ?",
+        "a": "Oui. Le notaire peut prévoir dans le compromis que la vente dépend de l'obtention du permis."
+      },
+      {
+        "q": "Combien coûte un permis de régularisation ?",
+        "a": "Le dépôt est gratuit. La taxe d'aménagement devient due sur la surface créée, et les plans ont un coût si vous les faites établir."
+      },
+      {
+        "q": "Que se passe-t-il si le permis est refusé ?",
+        "a": "La construction reste irrégulière et la mairie en est informée par écrit. D'où l'intérêt de vérifier les règles de la zone avant de déposer."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. R421-1, R421-14 et R421-17 (permis et déclaration préalable)",
+      "Code de l'urbanisme, art. R423-23 (délais d'instruction)",
+      "Code de l'urbanisme, art. L421-9 (travaux de plus de dix ans)",
+      "Code de l'urbanisme, art. R431-2 (recours à l'architecte au-delà de 150 m²)"
+    ],
+    "liens": [
+      [
+        "Service-Public : permis de construire",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1986"
+      ],
+      [
+        "Service-Public : infractions aux règles d'urbanisme, sanctions et prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ]
+    ],
+    "publie": "2026-12-30",
+    "maj": "2026-12-30",
+    "lies": [
+      "regulariser-construction-sans-permis",
+      "vendre-maison-extension-sans-permis",
+      "prescription-travaux-sans-permis-vente"
+    ]
+  },
+  {
+    "slug": "declaration-prealable-de-regularisation",
+    "faqTitre": "Questions fréquentes sur la déclaration préalable de régularisation",
+    "title": "Déclaration préalable de régularisation : comment la déposer",
+    "h1": "Déclaration préalable de régularisation",
+    "description": "Déclaration préalable de régularisation : pour quels travaux déjà faits, quel formulaire, quoi écrire et le délai de réponse de la mairie avant une vente.",
+    "chapo": "Véranda, abri, fenêtre de toit ou garage transformé sans déclaration, et vous vendez. Voici comment déposer la déclaration après coup, et en combien de temps la mairie répond.",
+    "reponse": "Une déclaration préalable de régularisation est une déclaration préalable ordinaire, déposée après les travaux. On utilise le même formulaire, en précisant qu'il s'agit de régulariser l'existant et la date de fin des travaux. La mairie répond en un mois ; sans réponse, la déclaration est acceptée. Le dépôt est gratuit.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Quels travaux se régularisent par une déclaration préalable ?",
+        "p": [
+          "Ceux qui relevaient d'une déclaration préalable au départ."
+        ],
+        "table": {
+          "head": [
+            "Travaux déjà faits",
+            "Déclaration préalable ?"
+          ],
+          "rows": [
+            [
+              "Extension, véranda, abri de 5 à 20 m²",
+              "Oui"
+            ],
+            [
+              "Extension jusqu'à 40 m² en zone urbaine d'un plan local d'urbanisme",
+              "Oui"
+            ],
+            [
+              "Fenêtre de toit, façade, toiture modifiées",
+              "Oui"
+            ],
+            [
+              "Garage transformé en pièce sur plus de 5 m²",
+              "Oui"
+            ],
+            [
+              "Au-delà de ces surfaces",
+              "Non : permis de construire"
+            ]
+          ]
+        },
+        "after": [
+          "Au-delà, voyez le <a href=\"/guides/permis-de-construire-de-regularisation/\">permis de construire de régularisation</a>."
+        ]
+      },
+      {
+        "h": "Comment remplir une déclaration préalable à posteriori ?",
+        "p": [
+          "Pour une maison, c'est le formulaire de déclaration préalable pour une maison individuelle et ses annexes (cerfa n° 13703). Dans la description du projet, écrivez qu'il s'agit d'une régularisation et donnez la date de fin des travaux.",
+          "Joignez un plan de situation, un plan de masse, les façades et des photos de l'existant."
+        ]
+      },
+      {
+        "h": "Combien de temps pour une régularisation par déclaration préalable ?",
+        "p": [
+          "Un mois à compter d'un dossier complet, davantage en secteur protégé. Sans réponse à cette date, la déclaration est acceptée : demandez alors à la mairie un certificat de non-opposition, que le notaire voudra voir."
+        ]
+      },
+      {
+        "h": "La mairie peut-elle refuser ?",
+        "p": [
+          "Oui, si les travaux ne respectent pas les règles d'aujourd'hui. Vérifiez le règlement de votre zone avant de déposer : un refus est écrit, et la mairie sait alors que l'ouvrage est irrégulier."
+        ]
+      },
+      {
+        "h": "Est-il obligatoire de régulariser des travaux de plus de 10 ans ?",
+        "p": [
+          "Rien ne vous y oblige, et les poursuites sont prescrites. Mais l'irrégularité reste et ressort à la vente. Le guide sur la <a href=\"/guides/prescription-travaux-sans-permis-vente/\">prescription</a> explique ce qu'elle protège et ce qu'elle ne protège pas."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait pour cette déclaration",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit dès maintenant si vos travaux relèvent d'une déclaration préalable et quelles autres pièces manquent. À l'ouverture du dossier complet, il préparera le formulaire prérempli. Il ne dessine pas les plans. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment faire une déclaration préalable de travaux déjà réalisés ?",
+        "a": "Avec le formulaire habituel de déclaration préalable, en indiquant dans la description qu'il s'agit d'une régularisation et la date de fin des travaux."
+      },
+      {
+        "q": "Y a-t-il une amende quand on régularise soi-même ?",
+        "a": "Le dépôt ne déclenche pas d'amende par lui-même. L'infraction peut toutefois encore être poursuivie pendant six ans après la fin des travaux, et la taxe d'aménagement devient due si elle n'a jamais été payée."
+      },
+      {
+        "q": "Faut-il déposer une déclaration d'achèvement ensuite ?",
+        "a": "Oui. C'est elle qui fait courir le délai pendant lequel la mairie peut contester la conformité."
+      },
+      {
+        "q": "Peut-on signer le compromis avant la réponse de la mairie ?",
+        "a": "Oui, si le notaire prévoit que la vente dépend de l'absence d'opposition de la mairie."
+      },
+      {
+        "q": "Qui dépose la déclaration, le vendeur ou l'acheteur ?",
+        "a": "Le propriétaire au moment du dépôt, donc le vendeur avant la vente. Les parties peuvent en convenir autrement dans le compromis."
+      },
+      {
+        "q": "Faut-il un architecte ?",
+        "a": "Non pour une déclaration préalable. Vous pouvez faire les plans vous-même ou les confier à un dessinateur."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. R421-9 et R421-17 (travaux soumis à déclaration préalable)",
+      "Code de l'urbanisme, art. R423-23 et R424-1 (délai d'un mois, décision tacite)",
+      "Code de l'urbanisme, art. R424-13 (certificat de non-opposition)",
+      "Code de l'urbanisme, art. L421-9 (travaux de plus de dix ans)"
+    ],
+    "liens": [
+      [
+        "Service-Public : déclaration préalable de travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F17578"
+      ],
+      [
+        "Service-Public : infractions aux règles d'urbanisme, sanctions et prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ]
+    ],
+    "publie": "2026-12-30",
+    "maj": "2026-12-30",
+    "lies": [
+      "veranda-piscine-non-declaree-vente",
+      "regulariser-construction-sans-permis",
+      "declaration-achevement-daact-non-deposee"
+    ]
   }
 ]

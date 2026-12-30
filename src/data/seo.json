@@ -270,5 +270,33 @@
   ],
   "intention": "Un agent, un notaire ou un vendeur qui hésite à faire auditer un bien par un bureau d'études.",
   "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre."
+ },
+ "guides/sous-sol-amenage-non-declare": {
+  "requete": "sous-sol aménagé non déclaré",
+  "variantes": [
+   "achat maison avec sous-sol aménagé non déclaré",
+   "surface habitable non déclarée"
+  ],
+  "intention": "Un vendeur dont le sous-sol a été aménagé sans déclaration.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 30 déc. 2026). Google montre des guides."
+ },
+ "guides/permis-de-construire-de-regularisation": {
+  "requete": "permis de construire de régularisation",
+  "variantes": [
+   "permis de construire de régularisation cerfa",
+   "demande de permis de construire à titre de régularisation",
+   "permis de construire modificatif de régularisation"
+  ],
+  "intention": "Un propriétaire décidé à régulariser, qui cherche le formulaire et la marche à suivre.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 30 déc. 2026). Angle formulaire et demande, distinct du guide « régulariser une construction sans permis » (attendre ou déposer)."
+ },
+ "guides/declaration-prealable-de-regularisation": {
+  "requete": "déclaration préalable de régularisation",
+  "variantes": [
+   "déclaration préalable de travaux à posteriori",
+   "régularisation déclaration préalable"
+  ],
+  "intention": "Un vendeur avec une véranda, un abri ou une fenêtre de toit jamais déclarés.",
+  "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026)."
  }
 }
