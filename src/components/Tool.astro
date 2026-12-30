@@ -35,16 +35,10 @@ const script = engine.replace(/^export function/gm, 'function') + '\n' + client;
   <div class="res" id="res">
     <div class="pronote" id="pronote" hidden></div>
     <div class="score" id="score"><div class="ring" id="ring"><b id="ringv">0/0</b></div><div><h3 id="rtitle"></h3><p id="rsub"></p></div></div>
-    <div class="sec"><h3 class="h4like">Pièces attendues pour ce bien</h3><span id="rcount"></span></div>
-    <div id="pieces"></div>
-    <div class="law" id="law"></div>
-    <div class="acts" id="acts"><div class="h">Par quoi commencer</div><ol id="actl"></ol></div>
-    <p class="fine" style="margin-top:14px">Hors périmètre de ce test : les diagnostics obligatoires (DPE, amiante, plomb, électricité, gaz, termites, ERP, assainissement), qui s'ajoutent quoi qu'il arrive ; et, en lotissement ou en copropriété, l'accord de l'assemblée ou le respect du cahier des charges, que le notaire vérifiera aussi. Ce résultat est une information sur les pièces usuellement exigées ; l'appréciation finale appartient au notaire.</p>
-
     <div class="mail noprint" id="mailbox">
-      <div class="lbl">L'étape suivante</div>
-      <b>Recevez cette liste, et gardez-la sous la main</b>
-      <p class="fine" style="margin-top:6px">Le détail de chaque pièce et son chemin de régularisation, en PDF. C'est ce que vous montrerez à votre notaire ou à votre agent. Rien d'autre, pas de relance commerciale.</p>
+      <div class="lbl">À garder pour votre notaire</div>
+      <b>Recevez cette liste en PDF, tout de suite</b>
+      <p class="fine" style="margin-top:6px">Chaque pièce et comment l'obtenir, à cocher au fur et à mesure et à montrer à votre notaire ou à votre agent. Gratuit, sans relance commerciale.</p>
       <form id="mailf" novalidate>
         <div class="row">
           <select name="role" aria-label="Vous êtes"><option>Je vends ma maison</option><option>Je suis agent immobilier</option><option>Je suis notaire ou clerc</option><option>Autre</option></select>
@@ -52,11 +46,17 @@ const script = engine.replace(/^export function/gm, 'function') + '\n' + client;
           <button class="btn p" type="submit" style="padding:14px 22px">Recevoir ma liste</button>
         </div>
         <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-        <div class="ok" data-ok hidden>C'est noté, nous revenons vers vous par e-mail.</div>
+        <div class="ok" data-ok hidden>C'est envoyé. Regardez vos indésirables si rien n'arrive dans cinq minutes.</div>
         <div class="err" data-err hidden></div>
       </form>
-      <p class="after">Vous préférez que les démarches soient faites pour vous — mairie, Consuel, assureurs — et recevoir le dossier classé&nbsp;? L'outil envoie les demandes en votre nom et relance. <a href="#commencer" data-role="Vendeur">Le dossier complet du bien, dès 149 €, à l'ouverture →</a></p>
     </div>
+    <div class="sec"><h3 class="h4like">Pièces attendues pour ce bien</h3><span id="rcount"></span></div>
+    <div id="pieces"></div>
+    <div class="law" id="law"></div>
+    <div class="acts" id="acts"><div class="h">Par quoi commencer</div><ol id="actl"></ol></div>
+    <p class="fine" style="margin-top:14px">Hors périmètre de ce test : les diagnostics obligatoires (DPE, amiante, plomb, électricité, gaz, termites, ERP, assainissement), qui s'ajoutent quoi qu'il arrive ; et, en lotissement ou en copropriété, l'accord de l'assemblée ou le respect du cahier des charges, que le notaire vérifiera aussi. Ce résultat est une information sur les pièces usuellement exigées ; l'appréciation finale appartient au notaire.</p>
+
+    <div class="mail noprint"><p class="after" style="margin-top:0">Vous préférez que les démarches soient faites pour vous — mairie, Consuel, assureurs — et recevoir le dossier classé&nbsp;? L'outil envoie les demandes en votre nom et relance. <a href="#commencer" data-role="Vendeur">Le dossier complet du bien, dès 149 €, à l'ouverture →</a></p></div>
 
     <div class="qnav noprint" style="justify-content:center;gap:18px"><button class="lnk" id="again">↺ Refaire le test pour d'autres travaux</button><button class="lnk" id="print">⎙ Imprimer / PDF</button></div>
   </div>
