@@ -1,6 +1,7 @@
 # Journal des modifications — conformitetravaux.com
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Nouveaux grands titres (H1) sur l'accueil, la page Guides et le guide taxe foncière, pour porter la recherche visée ; liens « En savoir plus » remplacés par un texte précis ; chiffres des étapes plus lisibles ; listes déroulantes nommées pour les lecteurs d'écran ; Bing autorisé nommément.
 - Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
