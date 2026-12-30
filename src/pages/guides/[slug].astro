@@ -52,7 +52,7 @@ const ld = [
     <a class="btn p" href={L('/#outil')}>Faire le test</a>
   </div>
 </div></section>
-<Faq title={'Questions fréquentes'} items={g.faq} />
+<Faq title={g.faqTitre || 'Questions fréquentes'} items={g.faq} />
 <section style="padding-block:clamp(36px,5vw,60px)"><div class="wrap">
   <div class="lbl">À lire aussi</div>
   <div class="glist" style="margin-top:14px">{autres.map(a => <a class="gcard" href={L('/guides/' + a.slug + '/')}><b>{a.title}</b><p>{a.reponse.split('. ')[0]}.</p><span>Lire le guide →</span></a>)}</div>

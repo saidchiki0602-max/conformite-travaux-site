@@ -231,5 +231,16 @@
   ],
   "intention": "Le vendeur doit fournir une attestation décennale qu'il n'a pas ou dont l'entreprise a fermé.",
   "pourquoi": "Pièce demandée à presque toutes les ventes après travaux récents."
+ },
+ "guides/retrouver-permis-de-construire": {
+  "requete": "retrouver permis de construire",
+  "variantes": [
+   "consulter permis de construire en ligne",
+   "retrouver permis de construire ancien",
+   "copie permis de construire",
+   "permis de construire perdu"
+  ],
+  "intention": "Un vendeur à qui le notaire demande un permis qu'il n'a plus, ou qui date de l'ancien propriétaire.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 30 déc. 2026) ; « consulter en ligne » fait 1 000 à 10 000 mais vient en partie de curieux. Google montre des guides et des sites publics : format guide."
  }
 }

@@ -1819,5 +1819,141 @@
       "factures-travaux-vente-maison",
       "vendre-maison-construite-soi-meme"
     ]
+  },
+  {
+    "slug": "retrouver-permis-de-construire",
+    "faqTitre": "Questions fréquentes pour retrouver un permis de construire",
+    "title": "Retrouver un permis de construire : mairie, en ligne, ancien",
+    "h1": "Retrouver un permis de construire",
+    "description": "Retrouver un permis de construire avant de vendre : la demande à la mairie, ce qu'on trouve en ligne, les permis anciens et le délai de réponse.",
+    "chapo": "Vous vendez, et le notaire demande le permis de l'extension ou de la maison. Vous ne l'avez plus, ou il date du propriétaire d'avant. Vous repartez d'ici avec la demande à envoyer et le délai à prévoir.",
+    "reponse": "Un permis de construire se redemande à la mairie de la commune où se trouve la maison : elle garde le dossier et doit le communiquer à toute personne qui le demande, y compris pour un permis accordé à un ancien propriétaire. La demande se fait par écrit, sans avoir à la justifier. La mairie a un mois pour répondre. En ligne, on trouve la référence d'un permis, rarement le dossier lui-même.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le permis n'est souvent qu'une des pièces que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Où retrouver un permis de construire ?",
+        "p": [
+          "Commencez par ce que vous avez déjà : le permis est souvent cité, avec son numéro et sa date, dans des papiers que vous possédez."
+        ],
+        "table": {
+          "head": [
+            "Où chercher",
+            "Ce que vous y trouvez"
+          ],
+          "rows": [
+            [
+              "Votre acte d'achat",
+              "Le numéro et la date des permis que le vendeur d'avant a déclarés au notaire"
+            ],
+            [
+              "La mairie, service urbanisme",
+              "Le dossier complet : la demande, les plans, l'arrêté, la déclaration d'achèvement si elle a été déposée"
+            ],
+            [
+              "L'architecte ou le constructeur",
+              "Une copie du dossier qu'il a monté, s'il exerce encore"
+            ],
+            [
+              "Les archives de la commune ou du département",
+              "Les permis anciens que la mairie ne garde plus dans ses bureaux"
+            ]
+          ]
+        },
+        "after": [
+          "Le numéro d'un permis commence par PC, suivi du numéro du département, de celui de la commune et de l'année du dépôt. Avec ce numéro, la mairie retrouve le dossier en quelques minutes. Sans lui, donnez l'adresse, la référence cadastrale et l'année approximative des travaux."
+        ]
+      },
+      {
+        "h": "Comment demander la copie d'un permis de construire à la mairie ?",
+        "p": [
+          "Écrivez au service urbanisme, par courrier ou par e-mail : l'écrit vous donne une preuve datée. Vous n'avez pas à expliquer pourquoi vous le demandez, ni à prouver que vous êtes propriétaire.",
+          "Soyez précis : l'adresse, la parcelle, le numéro du permis si vous l'avez, et les pièces voulues (l'arrêté, les plans, la déclaration d'achèvement, l'attestation de non-contestation). Dites si vous voulez une copie par e-mail ou une consultation sur place.",
+          "La consultation sur place et l'envoi par e-mail sont gratuits. Une copie papier est facturée au plus 0,18 € la page A4 en noir et blanc."
+        ]
+      },
+      {
+        "h": "Peut-on consulter un permis de construire en ligne ?",
+        "p": [
+          "En partie. L'État publie en données ouvertes la liste des autorisations d'urbanisme : vous pouvez y retrouver la référence, la date et la nature d'un permis. Le dossier lui-même, avec ses plans, n'y figure pas.",
+          "Quelques communes ont mis leurs dossiers en ligne, mais c'est l'exception. Pour une vente, c'est la copie du dossier remise par la mairie que le notaire attend."
+        ]
+      },
+      {
+        "h": "Comment retrouver un permis de construire ancien ?",
+        "p": [
+          "Demandez d'abord à la mairie, même pour une maison de plusieurs dizaines d'années : beaucoup gardent leurs registres. Si le dossier a été versé aux archives, la mairie vous dit lesquelles, communales ou départementales, et vous leur adressez la même demande.",
+          "Si la mairie répond qu'aucun permis n'existe pour votre parcelle, demandez-le par écrit. Cette réponse est une pièce pour le notaire : elle montre que vous avez cherché, et elle ouvre la question suivante, celle de la <a href=\"/guides/regulariser-construction-sans-permis/\">régularisation</a> ou de la <a href=\"/guides/prescription-travaux-sans-permis-vente/\">prescription</a>."
+        ]
+      },
+      {
+        "h": "Que faire si la mairie ne répond pas ?",
+        "p": [
+          "La mairie a un mois pour répondre. Passé ce délai, son silence vaut refus. Vous avez alors deux mois pour saisir la Commission d'accès aux documents administratifs (CADA). C'est gratuit et cela se fait en ligne ; la commission rend son avis en un mois.",
+          "Comptez donc large : si la vente est proche, envoyez la demande dès maintenant, avant le compromis. C'est le délai qui manque le plus souvent, pas le document."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait pour retrouver votre permis",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit, pour vos travaux, quelles pièces le notaire attendra en plus du permis. Il est disponible maintenant.",
+          "À l'ouverture du dossier complet, l'outil prépare la demande à la mairie avec les bonnes références et l'envoie en votre nom ; la réponse vous revient et la pièce est classée dans le dossier remis à votre notaire. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment retrouver un permis de construire en ligne ?",
+        "a": "La liste des autorisations d'urbanisme est publiée en données ouvertes : on y retrouve la référence et la date d'un permis. Pour le dossier et les plans, il faut le demander à la mairie."
+      },
+      {
+        "q": "Comment retrouver un vieux permis de construire ?",
+        "a": "En le demandant à la mairie, qui garde ses registres ou vous oriente vers les archives communales ou départementales où le dossier a été versé."
+      },
+      {
+        "q": "Peut-on retrouver un permis de construire avec son numéro ?",
+        "a": "Oui, c'est le plus rapide. Le numéro figure souvent dans votre acte d'achat. Donnez-le à la mairie avec l'adresse de la maison."
+      },
+      {
+        "q": "Peut-on demander le permis d'un ancien propriétaire ?",
+        "a": "Oui. Un permis accordé est communicable à toute personne qui le demande, sans avoir à justifier d'un motif."
+      },
+      {
+        "q": "Combien de temps la mairie met-elle à répondre ?",
+        "a": "Elle a un mois. Sans réponse à cette date, la demande est considérée comme refusée et vous pouvez saisir la CADA dans les deux mois."
+      },
+      {
+        "q": "Peut-on vendre si le permis reste introuvable ?",
+        "a": "La vente reste possible, mais le notaire l'écrit dans l'acte et l'acheteur peut discuter le prix. Gardez la réponse écrite de la mairie."
+      }
+    ],
+    "sources": [
+      "Code des relations entre le public et l'administration, art. L311-1 (communication des documents administratifs)",
+      "Code général des collectivités territoriales, art. L2121-26 (communication des arrêtés du maire)",
+      "Code des relations entre le public et l'administration, art. R311-12 et R311-13 (délai d'un mois, silence valant refus)"
+    ],
+    "liens": [
+      [
+        "Service-Public : accès aux documents administratifs",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2467"
+      ],
+      [
+        "CADA : permis de construire et autorisations d'urbanisme",
+        "https://www.cada.fr/administration/permis-de-construire"
+      ]
+    ],
+    "publie": "2026-12-30",
+    "maj": "2026-12-30",
+    "lies": [
+      "certificat-de-conformite-maison-vente",
+      "declaration-achevement-daact-non-deposee",
+      "compromis-signe-notaire-demande-papier-travaux"
+    ]
   }
 ]
