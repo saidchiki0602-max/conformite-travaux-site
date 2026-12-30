@@ -47,7 +47,7 @@ const script = engine.replace(/^export function/gm, 'function') + '\n' + client;
       <p class="fine" style="margin-top:6px">Le détail de chaque pièce et son chemin de régularisation, en PDF. C'est ce que vous montrerez à votre notaire ou à votre agent. Rien d'autre, pas de relance commerciale.</p>
       <form id="mailf" novalidate>
         <div class="row">
-          <select name="role"><option>Je vends ma maison</option><option>Je suis agent immobilier</option><option>Je suis notaire ou clerc</option><option>Autre</option></select>
+          <select name="role" aria-label="Vous êtes"><option>Je vends ma maison</option><option>Je suis agent immobilier</option><option>Je suis notaire ou clerc</option><option>Autre</option></select>
           <input name="contact" type="email" placeholder="vous@exemple.fr" required autocomplete="email">
           <button class="btn p" type="submit" style="padding:14px 22px">Recevoir ma liste</button>
         </div>

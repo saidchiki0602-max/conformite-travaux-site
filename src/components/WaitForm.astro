@@ -5,7 +5,7 @@ const script = await import('./forms.client.js?raw').then(m => m.default);
 ---
 <form id="waitf" novalidate>
   <label>Vous êtes</label>
-  <select name="role"><option>Vendeur</option><option>Agent immobilier</option><option>Notaire ou clerc</option><option>Autre</option></select>
+  <select name="role" aria-label="Vous êtes"><option>Vendeur</option><option>Agent immobilier</option><option>Notaire ou clerc</option><option>Autre</option></select>
   <label>E-mail</label>
   <input name="contact" type="email" placeholder="vous@exemple.fr" required autocomplete="email">
   <label>Commune du bien <span style="text-transform:none;letter-spacing:0;font-weight:500">(facultatif)</span></label>

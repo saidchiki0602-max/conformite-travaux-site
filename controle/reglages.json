@@ -1,0 +1,36 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {},
+  "anciennesMarques": [],
+  "redirections": {},
+  "site": "https://conformitetravaux.com",
+  "nom": "Conformité Travaux",
+  "marque": "Conformité Travaux",
+  "liensAction": [
+    "/verifier-travaux-avant-vente/",
+    "/test/",
+    "https://app.conformitetravaux.com"
+  ],
+  "pagesLegales": [
+    "404",
+    "mentions-legales",
+    "confidentialite",
+    "conditions"
+  ],
+  "pagesSansRecherche": [],
+  "domaineEmail": "",
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd|Kaërt"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:|mailto:"
+    ]
+  ],
+  "recherches": "src/data/seo.json",
+  "mesure": "evenements_sites"
+}

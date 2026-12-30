@@ -13,4 +13,7 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://conformitetravaux.com/sitemap.xml

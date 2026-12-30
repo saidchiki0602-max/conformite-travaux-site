@@ -29,6 +29,12 @@ jobs:
           PUBLIC_CF_ANALYTICS_TOKEN: ${{ secrets.PUBLIC_CF_ANALYTICS_TOKEN }}
       - name: Audit SEO / GEO (bloque la mise en ligne sur erreur)
         run: node scripts/audit.mjs dist
+      - name: Contrôle des fichiers (82 critères)
+        run: node controle/fichiers.mjs dist
+        env:
+          PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
+      - name: Contrôle à l'écran (téléphone, tablette, ordinateur)
+        run: node controle/ecran.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -51,3 +57,15 @@ jobs:
           node-version: 22
       - name: Prévenir Bing / IndexNow
         run: node scripts/indexnow.mjs
+  en-ligne:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Contrôle du site publié
+        run: sleep 60 && node controle/en-ligne.mjs

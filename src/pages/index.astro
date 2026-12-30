@@ -58,7 +58,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: d.faq.items.map(i => ({ '@type':
         <ul>{o.items.slice(0, 3).map(i => <li><i>§</i><span>{i}</span></li>)}</ul>
         <a class={'btn ' + (o.feat ? 'p' : 's')} href={L('/#commencer')} data-role={o.role}>{o.cta}</a>
         <div class="note">{o.note}</div>
-        <div class="note"><a href={L(o.page)} style="color:var(--acc);font-weight:700">En savoir plus →</a></div>
+        <div class="note"><a href={L(o.page)} style="color:var(--acc);font-weight:700">{o.who} : voir le détail →</a></div>
       </div>
     ))}
   </div>

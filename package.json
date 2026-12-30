@@ -7,14 +7,21 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/typo-fr.mjs dist",
     "preview": "PUBLIC_PREVIEW=1 astro build --outDir dist-preview && node scripts/flatten-preview.mjs dist-preview && node scripts/typo-fr.mjs dist-preview",
+    "fichiers": "node controle/fichiers.mjs dist",
+    "ecran": "node controle/ecran.mjs dist",
+    "en-ligne": "node controle/en-ligne.mjs",
     "audit": "node scripts/audit.mjs dist",
     "audit:preview": "node scripts/audit.mjs dist-preview",
-    "check": "npm run build && npm run audit",
+    "check": "npm run build && npm run audit && npm run fichiers && npm run ecran",
     "veille": "python3 -I scripts/audit-live.py"
   },
   "dependencies": {
     "@fontsource/fraunces": "^5.3.0",
     "@fontsource/inter": "^5.3.0",
     "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1"
   }
 }

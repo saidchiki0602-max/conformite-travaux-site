@@ -1,5 +1,10 @@
 # Journal des modifications — conformitetravaux.com
 
+## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
+- Nouveaux grands titres (H1) sur l'accueil, la page Guides et le guide taxe foncière, pour porter la recherche visée ; liens « En savoir plus » remplacés par un texte précis ; chiffres des étapes plus lisibles ; listes déroulantes nommées pour les lecteurs d'écran ; Bing autorisé nommément.
+- Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
+
 ## 17/12/2026
 - 3 nouveaux guides pour le vendeur déjà en cours de vente : « Compromis signé : le notaire réclame un papier de travaux », « Certificat de conformité et vente de maison : quel papier ? », « Attestation décennale introuvable avant la vente : que faire ». Pourquoi : attirer des vendeurs qui ont un besoin urgent (futurs clients), pas des curieux. Faits vérifiés sur Légifrance, Service-Public, notaires.fr, réponse ministérielle du 28/05/2020.
 - Ajoutés au sitemap, à llms.txt et à seo.json ; liés depuis la page Vendeur et depuis 4 guides (déclaration d'achèvement, attestation de non-contestation, factures, dommages-ouvrage).
