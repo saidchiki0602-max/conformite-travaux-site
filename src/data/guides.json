@@ -2345,5 +2345,260 @@
       "regulariser-construction-sans-permis",
       "declaration-achevement-daact-non-deposee"
     ]
+  },
+  {
+    "slug": "vendre-maison-sans-permis-de-construire",
+    "faqTitre": "Questions fréquentes sur la vente d'une maison sans permis de construire",
+    "title": "Vente d'une maison sans permis de construire : que faire",
+    "h1": "Vente d'une maison sans permis de construire",
+    "description": "Vente d'une maison sans permis de construire : ce qui est permis, ce que le notaire écrira, le cas des maisons d'avant 1943 et comment régulariser.",
+    "chapo": "La mairie n'a aucun permis pour votre maison, ou il est introuvable, et vous vendez. Voici ce que cela change pour la vente, et ce que vous pouvez faire avant le compromis.",
+    "reponse": "La vente d'une maison sans permis de construire n'est pas interdite, mais l'acheteur doit en être informé et le notaire l'écrit dans l'acte. Une maison bâtie avant le 15 juin 1943 est considérée comme régulière : aucun permis n'était exigé. Pour une maison plus récente, il faut soit retrouver le permis, soit régulariser, soit vendre en l'annonçant, avec un prix souvent discuté.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour vos travaux, et lesquelles manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Peut-on vendre une maison construite sans permis ?",
+        "p": [
+          "Oui. Aucun texte n'interdit la vente. Ce qui engage le vendeur, c'est de se taire : un acheteur qui découvre après coup que la maison n'a jamais été autorisée peut demander une baisse du prix ou l'annulation de la vente."
+        ]
+      },
+      {
+        "h": "Votre maison est-elle vraiment sans permis ?",
+        "p": [
+          "Avant de conclure, vérifiez dans quel cas vous êtes."
+        ],
+        "table": {
+          "head": [
+            "Votre cas",
+            "Ce que cela veut dire"
+          ],
+          "rows": [
+            [
+              "Maison bâtie avant le 15 juin 1943",
+              "Régulière : le permis n'existait pas. À prouver par un acte ancien, un plan, une photo datée"
+            ],
+            [
+              "Permis accordé, mais perdu",
+              "La mairie ou les archives en gardent la trace"
+            ],
+            [
+              "Aucun permis, alors qu'il en fallait un",
+              "La maison est irrégulière, quel que soit son âge"
+            ]
+          ]
+        },
+        "after": [
+          "Dans le deuxième cas, voyez comment <a href=\"/guides/retrouver-permis-de-construire/\">retrouver un permis de construire</a>."
+        ]
+      },
+      {
+        "h": "Que risque le vendeur, et que risque l'acheteur ?",
+        "p": [
+          "Après six ans, plus de poursuite pénale ; après dix ans, plus de démolition demandée par la commune. Mais l'irrégularité reste : une maison construite sans le permis qu'il fallait ne profite pas de la règle des dix ans pour de futurs travaux, et sa reconstruction après un sinistre n'est pas garantie.",
+          "C'est l'acheteur qui en hérite, et c'est pour cela que sa banque ou son notaire peuvent bloquer. Les délais sont détaillés dans le guide sur la <a href=\"/guides/prescription-travaux-sans-permis-vente/\">prescription</a>."
+        ]
+      },
+      {
+        "h": "Comment régulariser une maison sans permis de construire ?",
+        "p": [
+          "En déposant un <a href=\"/guides/permis-de-construire-de-regularisation/\">permis de construire de régularisation</a> portant sur toute la maison. La mairie l'instruit selon les règles d'aujourd'hui : si le terrain n'est plus constructible, le permis sera refusé. Vérifiez ce point avant de déposer."
+        ]
+      },
+      {
+        "h": "Que mettre dans le compromis ?",
+        "p": [
+          "Le notaire décrit la situation et l'acheteur déclare en avoir connaissance. La vente peut aussi dépendre de l'obtention du permis de régularisation. Parlez-en à votre notaire avant de signer, pas après."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait dans ce cas",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit dès maintenant quelles pièces le notaire attendra. À l'ouverture du dossier complet, l'outil préparera la demande de copie à la mairie. Il ne dit pas si votre terrain est constructible. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment régulariser une maison sans permis de construire ?",
+        "a": "En déposant un permis de construire portant sur l'existant, instruit selon les règles actuelles. S'il est accordé, la maison devient régulière."
+      },
+      {
+        "q": "Une maison ancienne a-t-elle besoin d'un permis ?",
+        "a": "Pas si elle a été bâtie avant le 15 juin 1943, date à laquelle le permis de construire est devenu obligatoire partout. Il faut pouvoir prouver cette date."
+      },
+      {
+        "q": "Le notaire peut-il refuser de vendre ?",
+        "a": "Il ne refuse pas la vente, mais il doit informer l'acheteur. C'est l'acheteur ou sa banque qui peuvent renoncer."
+      },
+      {
+        "q": "L'acheteur peut-il annuler la vente ensuite ?",
+        "a": "Oui s'il prouve que l'absence de permis lui a été cachée. Ce qui est écrit dans l'acte protège le vendeur."
+      },
+      {
+        "q": "Une maison sans permis de plus de 10 ans est-elle régularisée ?",
+        "a": "Non. La démolition ne peut plus être demandée par la commune, mais la maison reste irrégulière tant qu'aucun permis n'est obtenu."
+      },
+      {
+        "q": "Peut-on assurer une maison sans permis ?",
+        "a": "Oui en général, mais sa reconstruction à l'identique après un sinistre suppose qu'elle ait été régulièrement édifiée."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. L421-9 (travaux de plus de dix ans, exception en l'absence de permis)",
+      "Code de l'urbanisme, art. L480-4 et L480-13 (sanctions, action en démolition)",
+      "Code de l'urbanisme, art. L111-15 (reconstruction à l'identique d'un bâtiment régulièrement édifié)",
+      "Réponses ministérielles n° 17745 du 23 avril 2013 et n° 17435 du 2 juillet 2019 (constructions antérieures au 15 juin 1943)"
+    ],
+    "liens": [
+      [
+        "Service-Public : infractions aux règles d'urbanisme, sanctions et prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ],
+      [
+        "Assemblée nationale : réponse ministérielle n° 17435 (constructions d'avant 1943)",
+        "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE17435"
+      ]
+    ],
+    "publie": "2026-12-31",
+    "maj": "2026-12-31",
+    "lies": [
+      "retrouver-permis-de-construire",
+      "regulariser-construction-sans-permis",
+      "vendre-maison-extension-sans-permis"
+    ]
+  },
+  {
+    "slug": "maison-non-conforme-au-permis-de-construire",
+    "faqTitre": "Questions fréquentes sur la maison non conforme au permis de construire",
+    "title": "Maison non conforme au permis de construire : vendre",
+    "h1": "Maison non conforme au permis de construire",
+    "description": "Maison non conforme au permis de construire : ce que cela change pour la vente, comment la mairie contrôle, et comment remettre le dossier en règle.",
+    "chapo": "Le permis existe, mais la maison ne lui correspond pas : une fenêtre en plus, un garage déplacé, quelques mètres carrés de trop. Voici ce que cela change pour la vente, et comment le régler.",
+    "reponse": "Une maison non conforme au permis de construire peut se vendre, à condition de le dire. L'écart se règle par un permis modificatif tant que les travaux ne sont pas déclarés achevés, ou par une nouvelle demande portant sur l'existant ensuite. La mairie ne peut plus contester la conformité trois mois après la déclaration d'achèvement, cinq dans certains secteurs.",
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour vos travaux, et lesquelles manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    },
+    "sections": [
+      {
+        "h": "Qu'est-ce qu'une maison non conforme au permis ?",
+        "p": [
+          "C'est une maison autorisée, mais construite autrement que sur les plans du permis : emplacement, hauteur, surface, ouvertures, aspect des façades. Un écart de quelques centimètres ne compte pas ; une pièce en plus ou une fenêtre sur le voisin, si."
+        ]
+      },
+      {
+        "h": "Comment la mairie contrôle-t-elle la conformité ?",
+        "p": [
+          "À partir de la <a href=\"/guides/declaration-achevement-daact-non-deposee/\">déclaration d'achèvement</a> que vous déposez. Elle a alors trois mois pour venir vérifier, cinq mois dans les secteurs où la visite est obligatoire. Passé ce délai, elle ne peut plus contester.",
+          "Si la déclaration n'a jamais été déposée, ce délai n'a jamais commencé."
+        ]
+      },
+      {
+        "h": "Que faire si les travaux ne sont pas conformes au permis ?",
+        "p": [
+          "Tout dépend du moment."
+        ],
+        "table": {
+          "head": [
+            "Situation",
+            "Démarche"
+          ],
+          "rows": [
+            [
+              "Achèvement pas encore déclaré, permis en cours de validité",
+              "Permis modificatif"
+            ],
+            [
+              "Achèvement déclaré, ou permis ancien",
+              "Nouvelle déclaration préalable ou nouveau permis sur l'existant"
+            ],
+            [
+              "Écart contraire aux règles d'urbanisme",
+              "Travaux de mise en conformité, ou vente en l'annonçant"
+            ]
+          ]
+        },
+        "after": [
+          "Pour la demande elle-même, voyez le <a href=\"/guides/permis-de-construire-de-regularisation/\">permis de construire de régularisation</a>."
+        ]
+      },
+      {
+        "h": "Peut-on vendre une maison non conforme au permis ?",
+        "p": [
+          "Oui. Le notaire décrit l'écart dans l'acte et l'acheteur signe en le sachant. Le vendeur qui le cache s'expose à une demande de baisse du prix ou d'annulation."
+        ]
+      },
+      {
+        "h": "Quelle pièce rassure l'acheteur ?",
+        "p": [
+          "L'<a href=\"/guides/attestation-non-contestation-conformite-vente/\">attestation de non-contestation de la conformité</a> : elle prouve que la mairie n'a rien contesté dans le délai. Elle se demande par courrier, après la déclaration d'achèvement."
+        ]
+      },
+      {
+        "h": "Ce que Conformité Travaux fait dans ce cas",
+        "p": [
+          "Le <a href=\"/verifier-travaux-avant-vente/\">test gratuit</a> vous dit dès maintenant quelles pièces manquent : achèvement, non-contestation, assurances. Il ne compare pas votre maison à ses plans. À l'ouverture du dossier complet, il préparera les demandes à la mairie. Ce service n'est pas encore ouvert."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelles sont les conséquences d'une non-conformité au permis de construire ?",
+        "a": "La mairie peut exiger une mise en conformité tant que les délais ne sont pas écoulés, et l'écart doit être signalé à l'acheteur lors d'une vente."
+      },
+      {
+        "q": "Comment se passe un contrôle de conformité d'une maison ?",
+        "a": "Après la déclaration d'achèvement, la mairie peut venir vérifier sur place pendant trois mois, cinq dans certains secteurs. Elle compare la construction aux plans du permis."
+      },
+      {
+        "q": "Que faire si les travaux ne sont pas conformes au permis de construire ?",
+        "a": "Déposer un permis modificatif si l'achèvement n'est pas encore déclaré, sinon une nouvelle demande portant sur l'existant."
+      },
+      {
+        "q": "Est-ce que la conformité d'une maison est obligatoire pour vendre ?",
+        "a": "Non. Aucun certificat n'est exigé par la loi pour vendre, mais le notaire demande les pièces et informe l'acheteur de ce qui manque."
+      },
+      {
+        "q": "Au bout de combien de temps la mairie ne peut-elle plus rien dire ?",
+        "a": "Elle ne peut plus contester la conformité trois ou cinq mois après la déclaration d'achèvement. Les poursuites, elles, s'éteignent six ans après la fin des travaux."
+      },
+      {
+        "q": "L'acheteur peut-il régulariser lui-même après la vente ?",
+        "a": "Oui, s'il l'accepte en connaissance de cause. C'est alors écrit dans le compromis."
+      }
+    ],
+    "sources": [
+      "Code de l'urbanisme, art. L462-1 et L462-2 (déclaration d'achèvement, contrôle de la conformité)",
+      "Code de l'urbanisme, art. R462-6 à R462-10 (délais de trois et cinq mois, attestation de non-contestation)",
+      "Code de l'urbanisme, art. L480-4 et L480-13 (sanctions, action en démolition)"
+    ],
+    "liens": [
+      [
+        "Service-Public : déclaration attestant l'achèvement et la conformité des travaux",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1997"
+      ],
+      [
+        "Service-Public : infractions aux règles d'urbanisme, sanctions et prescription",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F642"
+      ]
+    ],
+    "publie": "2026-12-31",
+    "maj": "2026-12-31",
+    "lies": [
+      "attestation-non-contestation-conformite-vente",
+      "declaration-achevement-daact-non-deposee",
+      "certificat-de-conformite-maison-vente"
+    ]
   }
 ]

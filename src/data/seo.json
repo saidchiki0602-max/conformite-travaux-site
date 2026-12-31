@@ -298,5 +298,24 @@
   ],
   "intention": "Un vendeur avec une véranda, un abri ou une fenêtre de toit jamais déclarés.",
   "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026)."
+ },
+ "guides/vendre-maison-sans-permis-de-construire": {
+  "requete": "vente maison sans permis de construire",
+  "variantes": [
+   "vendre maison sans permis de construire",
+   "maison sans permis de construire",
+   "vente maison ancienne sans permis de construire"
+  ],
+  "intention": "Un vendeur dont la maison entière n'a pas de permis, ou dont le permis est introuvable.",
+  "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026). Distinct du guide « extension sans permis » : ici c'est toute la maison."
+ },
+ "guides/maison-non-conforme-au-permis-de-construire": {
+  "requete": "maison non conforme au permis de construire",
+  "variantes": [
+   "non conformité permis de construire vente",
+   "travaux non conformes au permis de construire"
+  ],
+  "intention": "Un vendeur dont la maison a un permis, mais n'a pas été construite comme sur les plans.",
+  "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026)."
  }
 }

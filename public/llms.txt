@@ -41,6 +41,8 @@
 - /guides/fenetres-facade-modifiees-sans-declaration/ : Fenêtres ou façade modifiées sans déclaration
 - /guides/vendre-maison-construite-soi-meme/ : Vendre une maison construite soi-même
 - /guides/retrouver-permis-de-construire/ : Retrouver un permis de construire : mairie, en ligne, ancien
+- /guides/vendre-maison-sans-permis-de-construire/ : Vente d'une maison sans permis de construire : que faire
+- /guides/maison-non-conforme-au-permis-de-construire/ : Maison non conforme au permis de construire : vendre
 - /guides/sous-sol-amenage-non-declare/ : Sous-sol aménagé non déclaré : vente et régularisation
 - /guides/permis-de-construire-de-regularisation/ : Permis de construire de régularisation : la demande
 - /guides/declaration-prealable-de-regularisation/ : Déclaration préalable de régularisation : comment la déposer
