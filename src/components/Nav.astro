@@ -1,25 +1,55 @@
 ---
 import { L } from '../lib/links';
-const links: [string, string][] = [['Le test', '/verifier-travaux-avant-vente/'], ['Vendeur', '/vendre-maison-travaux-non-declares/'], ['Agences', '/agent-immobilier-travaux-non-declares/'], ['Notaires', '/notaire-pieces-travaux-vente/'], ['Guides', '/guides/'], ['Tarifs', '/tarifs/']];
+type Lien = [string, string];
+const G = '/guides/';
+const qui: Lien[] = [['Vendeur', '/vendre-maison-travaux-non-declares/'], ['Agences immobilières', '/agent-immobilier-travaux-non-declares/'], ['Études notariales', '/notaire-pieces-travaux-vente/']];
+const fonctions: Lien[] = [['Toutes les fonctionnalités', '/fonctionnalites/'], ['Liste des pièces', '/fonctionnalites/liste-des-pieces/'], ['Demandes et relances', '/fonctionnalites/demandes-mairie-assureurs/'], ['Lecture des documents', '/fonctionnalites/lecture-des-documents/'], ['Dossier pour le notaire', '/fonctionnalites/dossier-partage-notaire/'], ['Comment ça marche', '/comment-ca-marche/']];
+const guides: [string, Lien[]][] = [
+  ['Les pièces', [['Documents à fournir pour vendre', '/pieces/'], ['Retrouver un permis de construire', G + 'retrouver-permis-de-construire/'], ["Déclaration d'achèvement", G + 'declaration-achevement-daact-non-deposee/'], ['Certificat de conformité', G + 'certificat-de-conformite-maison-vente/'], ['Attestation de non-contestation', G + 'attestation-non-contestation-conformite-vente/'], ['Attestation décennale', G + 'attestation-decennale-introuvable-vente/'], ['Dommages-ouvrage', G + 'vendre-maison-sans-dommages-ouvrage/'], ['Factures de travaux', G + 'factures-travaux-vente-maison/']]],
+  ['Régulariser', [['Régulariser sans permis', G + 'regulariser-construction-sans-permis/'], ['Permis de régularisation', G + 'permis-de-construire-de-regularisation/'], ['Déclaration préalable de régularisation', G + 'declaration-prealable-de-regularisation/'], ['Prescription : 6 et 10 ans', G + 'prescription-travaux-sans-permis-vente/'], ['Surface et taxe foncière', G + 'surface-non-declaree-taxe-fonciere/']]],
+  ['Votre cas', [['Compromis signé, papier réclamé', G + 'compromis-signe-notaire-demande-papier-travaux/'], ['Extension sans permis', G + 'vendre-maison-extension-sans-permis/'], ['Maison sans permis de construire', G + 'vendre-maison-sans-permis-de-construire/'], ['Maison non conforme au permis', G + 'maison-non-conforme-au-permis-de-construire/'], ['Véranda ou piscine', G + 'veranda-piscine-non-declaree-vente/'], ['Combles aménagés', G + 'combles-amenages-sans-declaration/'], ['Garage transformé', G + 'garage-transforme-en-chambre-sans-declaration/'], ['Sous-sol aménagé', G + 'sous-sol-amenage-non-declare/'], ['Maison construite soi-même', G + 'vendre-maison-construite-soi-meme/']]],
+  ['Comparer', [['Questionnaire du notaire', '/comparatif/questionnaire-vendeur-notaire/'], ["Audit par un bureau d'études", '/comparatif/audit-conformite-avant-vente/'], ['Urbassist : avis et prix', '/comparatif/urbassist-avis/'], ['Tous les guides', G], ['Lexique', '/lexique/']]],
+];
 ---
-<nav class="nav"><div class="wrap">
+<nav class="nav" aria-label="Menu principal"><div class="wrap">
   <a class="logo" href={L('/')}><i>§</i>Conformité Travaux</a>
-  <ul>{links.map(([n, h]) => <li><a href={L(h)}>{n}</a></li>)}</ul>
+  <ul class="menu">
+    <li><a href={L('/verifier-travaux-avant-vente/')}>Le test</a></li>
+    <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-qui">Pour qui <span aria-hidden="true">▾</span></button>
+      <div class="pan" id="dd-qui">{qui.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div></li>
+    <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-fn">Fonctionnalités <span aria-hidden="true">▾</span></button>
+      <div class="pan" id="dd-fn">{fonctions.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div></li>
+    <li class="dd wide"><button type="button" aria-expanded="false" aria-controls="dd-guides">Guides <span aria-hidden="true">▾</span></button>
+      <div class="pan mega" id="dd-guides">{guides.map(([t, l]) => <div><b>{t}</b>{l.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div>)}</div></li>
+    <li><a href={L('/tarifs/')}>Tarifs</a></li>
+  </ul>
   <a class="kaert" href="https://kaertgroupe.com/">Un produit Kaërt</a>
   <a class="btn p dsk" href={L('/verifier-travaux-avant-vente/')} style="padding:11px 18px;font-size:14.5px">Tester en 2 min</a>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
 </div>
 <div class="mob" id="mob" hidden>
-  {links.map(([n, h]) => <a href={L(h)}>{n}</a>)}
+  <a href={L('/verifier-travaux-avant-vente/')}>Le test</a>
+  <button type="button" class="acc" aria-expanded="false">Pour qui</button><div class="sous" hidden>{qui.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div>
+  <button type="button" class="acc" aria-expanded="false">Fonctionnalités</button><div class="sous" hidden>{fonctions.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div>
+  {guides.map(([t, l]) => <><button type="button" class="acc" aria-expanded="false">{t === 'Comparer' ? 'Comparer' : 'Guides : ' + t.toLowerCase()}</button><div class="sous" hidden>{l.map(([n, h]) => <a href={L(h)}>{n}</a>)}</div></>)}
+  <a href={L('/tarifs/')}>Tarifs</a>
   <a class="btn p" href={L('/verifier-travaux-avant-vente/')} style="margin-top:12px;justify-content:center">Tester en 2 min</a>
 </div></nav>
 <script is:inline>
   (function () {
     var b = document.querySelector('.burger'), m = document.getElementById('mob');
-    if (!b || !m) return;
-    b.addEventListener('click', function () {
-      var open = m.hidden; m.hidden = !open; b.setAttribute('aria-expanded', String(open));
+    if (b && m) {
+      b.addEventListener('click', function () { var open = m.hidden; m.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+      [].forEach.call(m.querySelectorAll('.acc'), function (a) { a.addEventListener('click', function () { var s = a.nextElementSibling, o = s.hidden; s.hidden = !o; a.setAttribute('aria-expanded', String(o)); }); });
+      m.addEventListener('click', function (e) { if (e.target.tagName === 'A') { m.hidden = true; b.setAttribute('aria-expanded', 'false'); } });
+    }
+    var dds = [].slice.call(document.querySelectorAll('.nav .dd'));
+    function fermer(sauf) { dds.forEach(function (d) { if (d !== sauf) { d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
+    dds.forEach(function (d) {
+      var bt = d.querySelector('button');
+      bt.addEventListener('click', function (e) { e.stopPropagation(); var o = !d.classList.contains('open'); fermer(d); d.classList.toggle('open', o); bt.setAttribute('aria-expanded', String(o)); });
     });
-    m.addEventListener('click', function (e) { if (e.target.tagName === 'A') { m.hidden = true; b.setAttribute('aria-expanded', 'false'); } });
+    document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.nav .dd')) fermer(null); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var o = document.querySelector('.nav .dd.open button'); fermer(null); if (o) o.focus(); } });
   })();
 </script>
