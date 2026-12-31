@@ -199,6 +199,22 @@
       {
         "q": "Est-ce un conseil juridique ?",
         "a": "Non. L'outil informe sur les pièces usuellement exigées et sur ce que prévoient les textes pour régulariser. L'appréciation de votre situation et la rédaction de l'acte relèvent du notaire."
+      },
+      {
+        "q": "Pourquoi payer 149 € pour des papiers ?",
+        "a": "Le test et la liste sont gratuits. Les 149 € paient ce que l'outil fait à votre place : écrire à la mairie et aux assureurs, relancer, lire et ranger vos documents, remettre le dossier au notaire. Une pièce découverte trop tard coûte souvent bien plus sur le prix de vente."
+      },
+      {
+        "q": "Mon notaire ne s'occupe-t-il pas de tout ça ?",
+        "a": "Il vérifie les pièces et rédige l'acte, mais c'est à vous de les lui fournir. Son questionnaire dit quoi donner, pas où retrouver ce qui manque."
+      },
+      {
+        "q": "Et si la mairie n'a aucun dossier pour mes travaux ?",
+        "a": "Vous le savez tôt, par écrit, et vous choisissez : régulariser avant la vente ou le déclarer dans l'acte. Dans les deux cas, mieux vaut l'apprendre avant le compromis."
+      },
+      {
+        "q": "Qui voit mes documents ?",
+        "a": "Vous, et les personnes à qui vous envoyez un lien : notaire, agent ou acquéreur. Les documents sont lus par un programme, pas par une personne, et supprimés sur simple demande."
       }
     ]
   },
@@ -253,7 +269,7 @@
       },
       {
         "t": "Sous un mois",
-        "p": "Le délai légal de réponse d'une mairie. Les relances se font toutes seules à J+15 et J+30 : vous n'avez personne à rappeler."
+        "p": "Le délai légal de réponse d'une mairie. Les relances se font toutes seules après dix puis vingt jours : vous n'avez personne à rappeler."
       },
       {
         "t": "Au fur et à mesure",

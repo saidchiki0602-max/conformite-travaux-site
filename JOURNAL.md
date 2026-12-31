@@ -1,5 +1,23 @@
 # Journal des modifications — conformitetravaux.com
 
+## 31 décembre 2026 — référencement : 15 pages ajoutées, menu dépliant (Méthode SaaS)
+Chantier mené avec la Méthode SaaS · Site et architecture, sur un site déjà en ligne : aucune adresse existante modifiée, aucun grand titre (H1) existant touché, design et composants conservés. Le site passe de 30 à 45 pages.
+- Cible confirmée (étape 0) : le vendeur déjà en vente, à qui le notaire ou l'agence réclame un papier. Le compteur de visites le confirme : les 8 visites venues de Google sur un guide sont arrivées sur une page « pièce demandée par le notaire », aucune sur l'abri de jardin.
+- Mots-clés mesurés dans Google Ads les 30 et 31 décembre (environ 200 recherches) ; volumes et raisons notés page par page dans `src/data/seo.json`.
+- Les pièces : page sommaire `/pieces/` et guide « Retrouver un permis de construire ».
+- Régulariser : « Permis de construire de régularisation », « Déclaration préalable de régularisation ».
+- Guides par cas : « Sous-sol aménagé non déclaré », « Vente d'une maison sans permis de construire », « Maison non conforme au permis de construire ».
+- Comparatifs (nouveau type de page, `/comparatif/`) : questionnaire vendeur du notaire, audit par un bureau d'études, Urbassist (prix relevés le 30 décembre 2026 sur urbassist.fr/tarifs). Chaque page dit ce que l'autre solution fait mieux.
+- Fonctionnalités (nouveau type de page, `/fonctionnalites/`) : sommaire et 4 pages, écrites d'après le code de l'appli (liste des pièces, demandes et relances, lecture des documents, dossier pour le notaire). Chaque page dit ce que la fonction ne fait pas et que le dossier complet n'est pas encore ouvert.
+- Menu dépliant : Pour qui, Fonctionnalités, Guides en 4 groupes (Les pièces, Régulariser, Votre cas, Comparer), sur ordinateur et téléphone.
+- Accueil : bloc « Trouver votre cas » (4 liens vers les groupes) et 4 questions qui répondent aux objections du vendeur (prix, notaire, mairie sans dossier, documents).
+- Encadré « Faire le test gratuit » ajouté sous la réponse courte de 13 guides qui ne l'avaient pas.
+- Accroches Google des nouvelles pages écrites avec les neuf règles (situation du client, réponse promise, chiffre). Deux titres existants qui recopiaient le grand titre corrigés : extension sans permis, acheter avec travaux non déclarés.
+- Correction : les relances partent après dix puis vingt jours (comme dans l'appli), et non à quinze et trente jours comme l'écrivaient la page Comment ça marche et une ligne de l'accueil.
+- Le bloc de questions des nouveaux guides porte le sujet dans son titre (« Questions fréquentes sur… ») ; les anciens guides gardent « Questions fréquentes ».
+- Non fait, volontairement : page « Attestation Consuel perdue ». Le site du Consuel donne deux règles contradictoires sur le duplicata (3 mois et installateur seulement, ou 10 ans) ; à vérifier, car le site et l'appli disent aujourd'hui qu'une copie se redemande au Consuel.
+- À faire relire par un notaire : les 6 nouveaux guides et les 3 comparatifs.
+
 ## 31 décembre 2026 — accroches Google de deux guides
 - Guide déclaration d'achèvement : titre Google « DAACT jamais déposée : que faire avant de vendre ? » (avant : « Déclaration d'achèvement de travaux non déposée ») et nouvelle description. Pourquoi : 172 affichages en 7 jours autour de la 10e place et aucun clic ; « daact jamais déposée » est la recherche visible dans la Search Console. Le grand titre de la page ne change pas.
 - Guide certificat de conformité : titre Google « Certificat de conformité maison : supprimé. Que donner ? » (avant : « Certificat de conformité et vente de maison : quel papier ? ») et nouvelle description. À savoir : 94 de ses affichages sur 28 jours viennent d'une recherche sans rapport (« meusetravaux.be conformité domicile ») ; sur ses vraies recherches la page est encore entre la 40e et la 87e place.

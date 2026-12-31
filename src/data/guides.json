@@ -1,7 +1,7 @@
 [
   {
     "slug": "vendre-maison-extension-sans-permis",
-    "title": "Vendre une maison avec une extension sans permis",
+    "title": "Vendre une maison avec extension sans permis : possible ?",
     "description": "Vendre une maison avec une extension sans permis, dite illégale : ce que dit la loi, les délais de 6 et 10 ans, la régularisation, l'effet sur le prix.",
     "h1": "Vendre une maison avec une extension sans permis",
     "chapo": "C'est la situation la plus fréquente, et la plus mal comprise. Non, la vente n'est pas interdite. Oui, elle se prépare — et le coût dépend presque entièrement du moment où vous vous en occupez.",
@@ -85,7 +85,15 @@
       "regulariser-construction-sans-permis",
       "declaration-achevement-daact-non-deposee",
       "acheter-maison-travaux-non-declares"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "declaration-achevement-daact-non-deposee",
@@ -164,7 +172,15 @@
       "attestation-non-contestation-conformite-vente",
       "compromis-signe-notaire-demande-papier-travaux",
       "certificat-de-conformite-maison-vente"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "veranda-piscine-non-declaree-vente",
@@ -244,7 +260,15 @@
       "surface-non-declaree-taxe-fonciere",
       "regulariser-construction-sans-permis",
       "piscine-non-declaree-vente-maison"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "regulariser-construction-sans-permis",
@@ -333,11 +357,19 @@
       "vendre-maison-extension-sans-permis",
       "abri-de-jardin-sans-autorisation",
       "prescription-travaux-sans-permis-vente"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "acheter-maison-travaux-non-declares",
-    "title": "Acheter une maison avec des travaux non déclarés",
+    "title": "Acheter une maison avec travaux non déclarés : les risques",
     "description": "Acheter une maison avec des travaux non déclarés : ce que vous risquez, ce qu'il faut exiger avant de signer, et les clauses qui protègent.",
     "h1": "Acheter une maison avec des travaux non déclarés",
     "chapo": "Le vendeur est de bonne foi, le notaire vous informe, et c'est vous qui héritez du problème. Voici ce que vous risquez réellement, et les trois clauses qui vous protègent.",
@@ -924,7 +956,15 @@
       "veranda-piscine-non-declaree-vente",
       "abri-de-jardin-sans-autorisation",
       "surface-non-declaree-taxe-fonciere"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "fenetres-facade-modifiees-sans-declaration",
@@ -1095,7 +1135,15 @@
       "vendre-maison-sans-dommages-ouvrage",
       "declaration-achevement-daact-non-deposee",
       "acheter-maison-travaux-non-declares"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "attestation-non-contestation-conformite-vente",
@@ -1161,7 +1209,15 @@
       "declaration-achevement-daact-non-deposee",
       "certificat-de-conformite-maison-vente",
       "compromis-signe-notaire-demande-papier-travaux"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "prescription-travaux-sans-permis-vente",
@@ -1230,7 +1286,15 @@
       "regulariser-construction-sans-permis",
       "vendre-maison-extension-sans-permis",
       "acheter-maison-travaux-non-declares"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "vendre-maison-sans-dommages-ouvrage",
@@ -1322,7 +1386,15 @@
       "vendre-maison-construite-soi-meme",
       "factures-travaux-vente-maison",
       "attestation-decennale-introuvable-vente"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "factures-travaux-vente-maison",
@@ -1439,7 +1511,15 @@
       "attestation-decennale-introuvable-vente",
       "vendre-maison-sans-dommages-ouvrage",
       "compromis-signe-notaire-demande-papier-travaux"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "compromis-signe-notaire-demande-papier-travaux",
@@ -1577,7 +1657,15 @@
       "declaration-achevement-daact-non-deposee",
       "attestation-non-contestation-conformite-vente",
       "factures-travaux-vente-maison"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Le test gratuit vous dit en deux minutes quelles pièces le notaire attendra pour ces travaux, et lesquelles vous manquent.",
+      "lien": [
+        "/vendre-maison-travaux-non-declares/",
+        "Ce que le dossier fait pour un vendeur"
+      ]
+    }
   },
   {
     "slug": "certificat-de-conformite-maison-vente",
@@ -1693,7 +1781,15 @@
       "attestation-non-contestation-conformite-vente",
       "declaration-achevement-daact-non-deposee",
       "prescription-travaux-sans-permis-vente"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "attestation-decennale-introuvable-vente",
@@ -1818,7 +1914,15 @@
       "vendre-maison-sans-dommages-ouvrage",
       "factures-travaux-vente-maison",
       "vendre-maison-construite-soi-meme"
-    ]
+    ],
+    "pont": {
+      "h": "Vous vendez la maison ?",
+      "p": "Cette pièce n'est souvent qu'une de celles que le notaire attend. Le test gratuit donne la liste complète pour vos travaux, en deux minutes.",
+      "lien": [
+        "/pieces/",
+        "Tous les documents à fournir"
+      ]
+    }
   },
   {
     "slug": "retrouver-permis-de-construire",
