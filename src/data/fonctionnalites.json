@@ -1,5 +1,123 @@
 [
   {
+    "slug": "liste-des-pieces",
+    "nom": "Liste des pièces",
+    "etiquette": "Savoir exactement ce que le notaire va demander",
+    "title": "Liste des pièces de travaux pour la vente d'une maison",
+    "h1": "Liste des pièces de travaux pour la vente",
+    "description": "Liste des pièces de travaux pour la vente d'une maison : cinq questions, et vous savez ce que le notaire demandera, ce qui manque et dans quel délai.",
+    "sub": "Vous arrêtez de deviner. En cinq questions sur vos travaux, vous avez la liste des pièces que le notaire attendra, celles qui manquent, et le temps qu'il faut pour chacune.",
+    "apercu": {
+      "titre": "Extension de 2019, avec permis",
+      "lignes": [
+        [
+          "Autorisation d'urbanisme",
+          "Arrêté de permis de construire",
+          "Jointe",
+          "ok"
+        ],
+        [
+          "Déclaration de fin de travaux",
+          "Jamais déposée : 3 mois de délai",
+          "À obtenir",
+          "warn"
+        ],
+        [
+          "Attestations décennales",
+          "Travaux de moins de dix ans",
+          "À retrouver",
+          "warn"
+        ],
+        [
+          "Assurance dommages-ouvrage",
+          "Jamais souscrite",
+          "À déclarer",
+          "info"
+        ]
+      ]
+    },
+    "etapesH": "Comment obtenir la liste des pièces pour votre vente ?",
+    "etapes": [
+      [
+        "Vous décrivez les travaux",
+        "Type de travaux, année, autorisation obtenue ou non, entreprise ou fait vous-même."
+      ],
+      [
+        "L'outil applique les règles",
+        "Les mêmes pour tous : code de l'urbanisme, assurances, délais de dix ans."
+      ],
+      [
+        "Vous avez la liste",
+        "Chaque pièce avec son état : exigible, utile, à déclarer, non concerné."
+      ],
+      [
+        "Vous la recevez en PDF",
+        "Par e-mail si vous le souhaitez, pour la montrer à votre notaire ou à votre agent."
+      ]
+    ],
+    "vuesH": "Ce que vous voyez dans la liste",
+    "vues": [
+      [
+        "Ce qui bloque et ce qui ne bloque pas",
+        "Une dommages-ouvrage absente se déclare dans l'acte ; une déclaration d'achèvement manquante prend trois mois."
+      ],
+      [
+        "Le chemin pour chaque pièce",
+        "À qui la demander, ou par quoi la remplacer si elle n'existe plus."
+      ],
+      [
+        "Le délai",
+        "Pour lancer d'abord ce qui prend des semaines."
+      ]
+    ],
+    "gain": [
+      "Ce que vous y gagnez",
+      "Vous découvrez ce qui manque aujourd'hui, pas trois semaines avant la signature, quand il n'y a plus le temps de rien."
+    ],
+    "limites": [
+      "La liste dépend de vos réponses : si vous ne savez pas si un permis existe, l'outil vous dit comment le vérifier.",
+      "Elle ne remplace pas l'avis du notaire, qui reste seul à décider de ce qui s'écrit dans l'acte.",
+      "La liste est gratuite et disponible maintenant. Les démarches qui suivent font partie du dossier complet, pas encore ouvert."
+    ],
+    "faqTitre": "Questions fréquentes sur la liste des pièces",
+    "faq": [
+      {
+        "q": "Le test est-il vraiment gratuit ?",
+        "a": "Oui, sans compte ni carte. Vous ne laissez votre e-mail que si vous voulez recevoir la liste en PDF."
+      },
+      {
+        "q": "Combien de temps prend-il ?",
+        "a": "Environ deux minutes : cinq questions par chantier."
+      },
+      {
+        "q": "Et si j'ai plusieurs travaux ?",
+        "a": "Vous faites le test pour chacun. Le dossier complet les réunira dans un seul dossier."
+      },
+      {
+        "q": "D'où viennent les règles ?",
+        "a": "Du code de l'urbanisme, du code des assurances et de la liste des pièces publiée par les notaires. Les sources sont citées dans les guides."
+      },
+      {
+        "q": "Puis-je montrer la liste à mon notaire ?",
+        "a": "Oui, c'est fait pour. Elle lui fait gagner un aller-retour avec vous."
+      }
+    ],
+    "lies": [
+      [
+        "/comparatif/questionnaire-vendeur-notaire/",
+        "Questionnaire vendeur du notaire"
+      ],
+      [
+        "/pieces/",
+        "Documents à fournir pour vendre une maison"
+      ],
+      [
+        "/comment-ca-marche/",
+        "Comment ça marche, étape par étape"
+      ]
+    ]
+  },
+  {
     "slug": "demandes-mairie-assureurs",
     "nom": "Demandes et relances",
     "etiquette": "Ne plus écrire ni relancer soi-même",
@@ -10,35 +128,343 @@
     "apercu": {
       "titre": "Demandes du dossier",
       "lignes": [
-        ["Mairie", "Copie du permis et de la déclaration d'achèvement", "Relancée", "warn"],
-        ["Assureur", "Attestation de dommages-ouvrage", "Reçue", "ok"],
-        ["Entreprise de maçonnerie", "Attestation décennale", "Envoyée", "info"],
-        ["Entreprise de couverture", "Facture des travaux", "Adresse à compléter", "mute"]
+        [
+          "Mairie",
+          "Copie du permis et de la déclaration d'achèvement",
+          "Relancée",
+          "warn"
+        ],
+        [
+          "Assureur",
+          "Attestation de dommages-ouvrage",
+          "Reçue",
+          "ok"
+        ],
+        [
+          "Entreprise de maçonnerie",
+          "Attestation décennale",
+          "Envoyée",
+          "info"
+        ],
+        [
+          "Entreprise de couverture",
+          "Facture des travaux",
+          "Adresse à compléter",
+          "mute"
+        ]
       ]
     },
     "etapesH": "Comment partent les demandes de pièces ?",
     "etapes": [
-      ["L'outil rédige", "Une lettre par pièce manquante, avec l'adresse du bien, la parcelle, l'année des travaux et ce qui est demandé."],
-      ["Vous relisez", "Vous pouvez modifier chaque lettre. Rien ne part sans votre accord, donné une fois pour le dossier."],
-      ["L'outil envoie", "En votre nom, à la mairie trouvée dans l'annuaire officiel, à l'assureur et aux entreprises. Vous recevez une copie de chaque envoi."],
-      ["L'outil relance", "Sans réponse après dix jours, une relance part. Une seconde dix jours plus tard. Tout s'arrête dès que la pièce arrive."]
+      [
+        "L'outil rédige",
+        "Une lettre par pièce manquante, avec l'adresse du bien, la parcelle, l'année des travaux et ce qui est demandé."
+      ],
+      [
+        "Vous relisez",
+        "Vous pouvez modifier chaque lettre. Rien ne part sans votre accord, donné une fois pour le dossier."
+      ],
+      [
+        "L'outil envoie",
+        "En votre nom, à la mairie trouvée dans l'annuaire officiel, à l'assureur et aux entreprises. Vous recevez une copie de chaque envoi."
+      ],
+      [
+        "L'outil relance",
+        "Sans réponse après dix jours, une relance part. Une seconde dix jours plus tard. Tout s'arrête dès que la pièce arrive."
+      ]
     ],
     "vuesH": "Ce que vous voyez dans votre dossier",
     "vues": [
-      ["Où en est chaque demande", "Brouillon, envoyée, relancée, reçue ou restée sans réponse : un mot par pièce."],
-      ["Ce qui attend une adresse", "Si l'e-mail d'une entreprise manque, la lettre reste prête et l'outil vous le signale."],
-      ["Ce qui est arrivé", "La pièce reçue est rangée à sa place dans le dossier remis au notaire."]
+      [
+        "Où en est chaque demande",
+        "Brouillon, envoyée, relancée, reçue ou restée sans réponse : un mot par pièce."
+      ],
+      [
+        "Ce qui attend une adresse",
+        "Si l'e-mail d'une entreprise manque, la lettre reste prête et l'outil vous le signale."
+      ],
+      [
+        "Ce qui est arrivé",
+        "La pièce reçue est rangée à sa place dans le dossier remis au notaire."
+      ]
     ],
-    "gain": ["Ce que vous y gagnez", "Les lettres partent le jour même, pas quand vous trouvez le temps. Et personne n'oublie de relancer la mairie pendant que le compromis approche."],
-    "limites": ["L'outil ne peut pas forcer une mairie ou une entreprise à répondre : après deux relances, il vous le dit.", "Il ne remplace pas une pièce qui n'a jamais existé : dans ce cas, il vous indique la démarche.", "Ce service fait partie du dossier complet, qui n'est pas encore ouvert. Le test gratuit, lui, l'est."],
+    "gain": [
+      "Ce que vous y gagnez",
+      "Les lettres partent le jour même, pas quand vous trouvez le temps. Et personne n'oublie de relancer la mairie pendant que le compromis approche."
+    ],
+    "limites": [
+      "L'outil ne peut pas forcer une mairie ou une entreprise à répondre : après deux relances, il vous le dit.",
+      "Il ne remplace pas une pièce qui n'a jamais existé : dans ce cas, il vous indique la démarche.",
+      "Ce service fait partie du dossier complet, qui n'est pas encore ouvert. Le test gratuit, lui, l'est."
+    ],
     "faqTitre": "Questions fréquentes sur les demandes de pièces",
     "faq": [
-      {"q": "Qui envoie les demandes à la mairie ?", "a": "L'outil, en votre nom, après votre accord. Vous recevez une copie de chaque envoi. Personne chez l'éditeur n'intervient."},
-      {"q": "Puis-je modifier une lettre avant l'envoi ?", "a": "Oui. Chaque lettre peut être relue et corrigée tant qu'elle n'est pas partie."},
-      {"q": "Combien de fois l'outil relance-t-il ?", "a": "Deux fois, à dix jours d'intervalle. Ensuite la demande est marquée sans réponse et vous décidez de la suite."},
-      {"q": "Et si l'entreprise n'existe plus ?", "a": "La demande ne peut pas aboutir. L'outil vous indique alors l'autre chemin : l'assureur de l'époque, ou la mention à faire dans l'acte."},
-      {"q": "La mairie est-elle obligée de répondre ?", "a": "Oui pour une autorisation d'urbanisme : c'est un document que toute personne peut demander, et elle a un mois pour répondre."}
+      {
+        "q": "Qui envoie les demandes à la mairie ?",
+        "a": "L'outil, en votre nom, après votre accord. Vous recevez une copie de chaque envoi. Personne chez l'éditeur n'intervient."
+      },
+      {
+        "q": "Puis-je modifier une lettre avant l'envoi ?",
+        "a": "Oui. Chaque lettre peut être relue et corrigée tant qu'elle n'est pas partie."
+      },
+      {
+        "q": "Combien de fois l'outil relance-t-il ?",
+        "a": "Deux fois, à dix jours d'intervalle. Ensuite la demande est marquée sans réponse et vous décidez de la suite."
+      },
+      {
+        "q": "Et si l'entreprise n'existe plus ?",
+        "a": "La demande ne peut pas aboutir. L'outil vous indique alors l'autre chemin : l'assureur de l'époque, ou la mention à faire dans l'acte."
+      },
+      {
+        "q": "La mairie est-elle obligée de répondre ?",
+        "a": "Oui pour une autorisation d'urbanisme : c'est un document que toute personne peut demander, et elle a un mois pour répondre."
+      }
     ],
-    "lies": [["/guides/retrouver-permis-de-construire/", "Retrouver un permis de construire"], ["/guides/attestation-decennale-introuvable-vente/", "Attestation décennale introuvable"], ["/comment-ca-marche/", "Comment ça marche, étape par étape"]]
+    "lies": [
+      [
+        "/guides/retrouver-permis-de-construire/",
+        "Retrouver un permis de construire"
+      ],
+      [
+        "/guides/attestation-decennale-introuvable-vente/",
+        "Attestation décennale introuvable"
+      ],
+      [
+        "/comment-ca-marche/",
+        "Comment ça marche, étape par étape"
+      ]
+    ]
+  },
+  {
+    "slug": "lecture-des-documents",
+    "nom": "Lecture des documents",
+    "etiquette": "Ne plus trier ses papiers soi-même",
+    "title": "Lecture et classement des documents de travaux",
+    "h1": "Lecture et classement des documents de travaux",
+    "description": "Lecture et classement des documents de travaux : vous photographiez vos papiers, l'outil reconnaît chaque pièce, relève dates et références et la range.",
+    "sub": "Vous photographiez le carton de papiers, dans le désordre. L'outil reconnaît chaque document, relève sa date et sa référence, et le range à la bonne place du dossier.",
+    "apercu": {
+      "titre": "Documents déposés",
+      "lignes": [
+        [
+          "Arrêté de permis de construire",
+          "Mairie, 14 mars 2019, référence relevée",
+          "Rangé",
+          "ok"
+        ],
+        [
+          "Attestation décennale",
+          "Valable du 1er janvier au 31 décembre 2019, maçonnerie",
+          "Rangé",
+          "ok"
+        ],
+        [
+          "Facture",
+          "Entreprise de couverture, 2019",
+          "Rangé",
+          "ok"
+        ],
+        [
+          "Photo floue",
+          "Document illisible",
+          "À reprendre",
+          "warn"
+        ]
+      ]
+    },
+    "etapesH": "Comment l'outil lit-il vos documents de travaux ?",
+    "etapes": [
+      [
+        "Vous déposez",
+        "Une photo ou un PDF par document, depuis le téléphone ou l'ordinateur."
+      ],
+      [
+        "L'outil reconnaît",
+        "Permis, déclaration d'achèvement, attestation d'assurance, facture, procès-verbal de réception, et une dizaine d'autres."
+      ],
+      [
+        "Il relève l'essentiel",
+        "La date, le numéro, qui l'a émis, l'adresse du bien. Pour une assurance : la période et les activités couvertes."
+      ],
+      [
+        "Vous vérifiez",
+        "Vous corrigez ce qu'il a mal compris. La pièce passe alors à « jointe » dans le dossier."
+      ]
+    ],
+    "vuesH": "Ce que vous voyez après le dépôt",
+    "vues": [
+      [
+        "Chaque papier à sa place",
+        "Rangé sous la pièce qu'il justifie, pour le bon chantier."
+      ],
+      [
+        "Ce que dit le document",
+        "Une phrase de résumé et les dates relevées, sans interprétation."
+      ],
+      [
+        "Ce qui pose question",
+        "Une attestation d'assurance qui ne couvre pas l'année des travaux se voit tout de suite."
+      ]
+    ],
+    "gain": [
+      "Ce que vous y gagnez",
+      "Une soirée de tri en moins, et un dossier que le notaire peut lire sans vous appeler pour savoir quel papier est lequel."
+    ],
+    "limites": [
+      "La lecture est faite par un programme d'intelligence artificielle, pas par une personne. Il peut se tromper : vous relisez.",
+      "Il relève ce qui est écrit. Il ne dit pas si le document est authentique ni s'il suffit juridiquement.",
+      "Un document illisible n'est pas deviné : l'outil vous demande de le reprendre.",
+      "Ce service fait partie du dossier complet, qui n'est pas encore ouvert. Le test gratuit, lui, l'est."
+    ],
+    "faqTitre": "Questions fréquentes sur la lecture des documents",
+    "faq": [
+      {
+        "q": "Qui lit mes documents ?",
+        "a": "Un programme d'intelligence artificielle. Personne chez l'éditeur ne les ouvre."
+      },
+      {
+        "q": "Quels formats sont acceptés ?",
+        "a": "Les photos et les PDF, jusqu'à 12 Mo par document."
+      },
+      {
+        "q": "Que se passe-t-il si l'outil se trompe ?",
+        "a": "Vous corrigez le type du document ou les dates relevées. C'est votre version qui est gardée."
+      },
+      {
+        "q": "Mes documents sont-ils partagés ?",
+        "a": "Seulement avec les personnes à qui vous envoyez un lien : notaire, agent ou acquéreur."
+      },
+      {
+        "q": "Faut-il des originaux ?",
+        "a": "Non pour constituer le dossier. Le notaire vous dira s'il veut voir un original."
+      }
+    ],
+    "lies": [
+      [
+        "/guides/factures-travaux-vente-maison/",
+        "Factures de travaux perdues"
+      ],
+      [
+        "/guides/attestation-decennale-introuvable-vente/",
+        "Attestation décennale introuvable"
+      ],
+      [
+        "/confidentialite/",
+        "Ce que nous faisons de vos données"
+      ]
+    ]
+  },
+  {
+    "slug": "dossier-partage-notaire",
+    "nom": "Dossier partagé",
+    "etiquette": "Un seul envoi au notaire, pas dix e-mails",
+    "title": "Dossier travaux pour le notaire : un lien et un PDF",
+    "h1": "Dossier travaux pour le notaire",
+    "description": "Dossier travaux pour le notaire : toutes les pièces dans l'ordre, en un seul PDF ou par un lien, à partager avec le notaire, l'agent ou l'acquéreur.",
+    "sub": "Votre notaire reçoit tout en une fois : une page de synthèse, puis chaque pièce dans l'ordre. Plus de pièces jointes éparpillées ni de « vous avez bien reçu mon dernier mail ? ».",
+    "apercu": {
+      "titre": "Partages du dossier",
+      "lignes": [
+        [
+          "Votre notaire",
+          "Lien envoyé, ouvert hier",
+          "Actif",
+          "ok"
+        ],
+        [
+          "Votre agent immobilier",
+          "Lien envoyé, pas encore ouvert",
+          "Actif",
+          "info"
+        ],
+        [
+          "L'acquéreur",
+          "Lien retiré après la vente",
+          "Retiré",
+          "mute"
+        ]
+      ]
+    },
+    "etapesH": "Comment remettre le dossier travaux au notaire ?",
+    "etapes": [
+      [
+        "Le dossier se remplit",
+        "Chaque pièce reçue ou déposée prend sa place, chantier par chantier."
+      ],
+      [
+        "Vous choisissez à qui",
+        "Notaire, agent immobilier ou acquéreur : un lien par personne."
+      ],
+      [
+        "Il ouvre sans compte",
+        "Il voit le bien, les travaux, l'état de chaque pièce et les documents."
+      ],
+      [
+        "Vous téléchargez le PDF",
+        "Une page de synthèse, puis tous les documents, dans l'ordre des pièces."
+      ]
+    ],
+    "vuesH": "Ce que voit la personne à qui vous partagez",
+    "vues": [
+      [
+        "La synthèse",
+        "Pour chaque pièce : jointe, demandée, à obtenir ou non concernée."
+      ],
+      [
+        "Les documents",
+        "Consultables et téléchargeables, rangés par chantier."
+      ],
+      [
+        "Rien d'autre",
+        "Ni vos échanges, ni vos autres dossiers. Vous retirez le lien quand vous voulez."
+      ]
+    ],
+    "gain": [
+      "Ce que vous y gagnez",
+      "Le notaire prépare le compromis plus vite, et l'acheteur voit un dossier tenu, ce qui laisse moins de prise à la discussion sur le prix."
+    ],
+    "limites": [
+      "Le dossier montre ce qui manque autant que ce qui est là : il ne maquille rien.",
+      "Il ne remplace ni les diagnostics obligatoires ni les pièces de copropriété.",
+      "Le notaire reste libre de demander un original ou une pièce de plus.",
+      "Ce service fait partie du dossier complet, qui n'est pas encore ouvert. Le test gratuit, lui, l'est."
+    ],
+    "faqTitre": "Questions fréquentes sur le dossier remis au notaire",
+    "faq": [
+      {
+        "q": "Le notaire doit-il créer un compte ?",
+        "a": "Non. Il ouvre le lien que vous lui envoyez."
+      },
+      {
+        "q": "Puis-je retirer l'accès ?",
+        "a": "Oui, à tout moment. Le lien ne fonctionne plus."
+      },
+      {
+        "q": "Que contient le PDF ?",
+        "a": "Une page de synthèse avec l'état de chaque pièce, puis les documents eux-mêmes, dans l'ordre."
+      },
+      {
+        "q": "L'acquéreur peut-il le voir ?",
+        "a": "Seulement si vous lui envoyez un lien. Vous décidez."
+      },
+      {
+        "q": "Le dossier sert-il après la vente ?",
+        "a": "Oui : il donne à l'acquéreur l'historique des travaux et les garanties encore en cours."
+      }
+    ],
+    "lies": [
+      [
+        "/notaire-pieces-travaux-vente/",
+        "Pour les études notariales"
+      ],
+      [
+        "/agent-immobilier-travaux-non-declares/",
+        "Pour les agences immobilières"
+      ],
+      [
+        "/guides/compromis-signe-notaire-demande-papier-travaux/",
+        "Compromis signé : le notaire réclame un papier"
+      ]
+    ]
   }
 ]

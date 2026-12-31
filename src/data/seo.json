@@ -326,5 +326,49 @@
   ],
   "intention": "Un vendeur qui veut savoir ce que l'outil fait à sa place avant de payer.",
   "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre. Contenu repris du code de l'appli (lettres, relances à 10 jours, deux au plus)."
+ },
+ "fonctionnalites": {
+  "requete": "fonctionnalités de Conformité Travaux",
+  "variantes": [
+   "conformité travaux outil"
+  ],
+  "intention": "Un visiteur qui veut voir d'un coup ce que fait l'outil.",
+  "pourquoi": "Page sommaire du groupe Fonctionnalités. Je n'y vise pas « conformité urbanisme » : l'outil ne vérifie pas le plan local d'urbanisme, ce serait trompeur."
+ },
+ "fonctionnalites/liste-des-pieces": {
+  "requete": "liste des pièces de travaux pour la vente",
+  "variantes": [
+   "liste documents vente maison",
+   "pièces à fournir vente maison"
+  ],
+  "intention": "Un vendeur qui veut savoir ce que donne le test.",
+  "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre. Contenu repris du code de l'appli."
+ },
+ "fonctionnalites/lecture-des-documents": {
+  "requete": "lecture et classement des documents de travaux",
+  "variantes": [
+   "classer documents travaux maison"
+  ],
+  "intention": "Un vendeur qui a un carton de papiers en désordre.",
+  "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre. Contenu repris du code de l'appli."
+ },
+ "fonctionnalites/dossier-partage-notaire": {
+  "requete": "dossier travaux pour le notaire",
+  "variantes": [
+   "dossier vente maison notaire",
+   "dossier travaux maison"
+  ],
+  "intention": "Un vendeur, un agent ou un notaire qui veut voir à quoi ressemble le dossier remis.",
+  "pourquoi": "« dossier travaux maison » : 10 à 100 recherches par mois (Google Ads, 30 déc. 2026). Contenu repris du code de l'appli."
+ },
+ "pieces": {
+  "requete": "documents à fournir pour vendre une maison",
+  "variantes": [
+   "dossier de vente immobilier",
+   "documents vente maison notaire",
+   "pièces à fournir notaire vente maison"
+  ],
+  "intention": "Un vendeur dont la maison a eu des travaux et qui prépare son dossier.",
+  "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026). Page sommaire du groupe Les pièces : elle renvoie vers chaque guide. Recherche tapée aussi par des vendeurs sans travaux : traitée depuis le cas « après travaux »."
  }
 }

@@ -1,0 +1,65 @@
+---
+import Page from '../layouts/Page.astro';
+import WaitForm from '../components/WaitForm.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+const pieces = [
+  ["Permis de construire ou déclaration préalable", "Pour toute extension, annexe ou modification de l'extérieur", "/guides/retrouver-permis-de-construire/", "Retrouver un permis de construire"],
+  ["Déclaration d'achèvement des travaux", "Dès qu'une autorisation a été accordée", "/guides/declaration-achevement-daact-non-deposee/", "Déclaration d'achèvement jamais déposée"],
+  ["Attestation de non-contestation de la conformité", "Pour prouver que la mairie n'a rien contesté", "/guides/attestation-non-contestation-conformite-vente/", "L'obtenir avant la vente"],
+  ["Certificat de conformité", "Pour les permis d'avant octobre 2007", "/guides/certificat-de-conformite-maison-vente/", "Quel papier le notaire attend"],
+  ["Attestations décennales des entreprises", "Travaux de moins de dix ans", "/guides/attestation-decennale-introuvable-vente/", "Attestation décennale introuvable"],
+  ["Assurance dommages-ouvrage", "Construction ou gros travaux de moins de dix ans", "/guides/vendre-maison-sans-dommages-ouvrage/", "Vendre sans dommages-ouvrage"],
+  ["Factures des travaux", "Travaux de moins de dix ans", "/guides/factures-travaux-vente-maison/", "Factures de travaux et vente"],
+];
+const faq = [
+  { q: "Quels documents sont nécessaires pour la vente d'une maison ?", a: "Le titre de propriété, les diagnostics, les pièces d'identité et, si la maison a eu des travaux, les autorisations d'urbanisme, la déclaration d'achèvement, les factures et les assurances des entreprises pour les travaux de moins de dix ans." },
+  { q: "Quels documents dois-je fournir au notaire pour la vente de ma maison ?", a: "Ceux de son questionnaire vendeur. Pour la partie travaux : permis ou déclaration préalable, déclaration d'achèvement, attestation de non-contestation, factures et attestations d'assurance." },
+  { q: "À quel moment faut-il réunir ces documents ?", a: "Avant le compromis. Une copie de permis demande jusqu'à un mois, une déclaration d'achèvement tardive environ quatre." },
+  { q: "Que se passe-t-il s'il manque un document de travaux ?", a: "La vente reste possible, mais le notaire l'écrit dans l'acte et l'acheteur peut discuter le prix ou renoncer." },
+  { q: "Faut-il fournir les documents des travaux faits par l'ancien propriétaire ?", a: "Oui, s'ils ont moins de dix ans ou s'ils ont modifié la maison. Ils figurent souvent dans votre acte d'achat." },
+];
+const title = "Documents à fournir pour vendre une maison après travaux";
+const description = "Documents à fournir pour vendre une maison qui a eu des travaux : la liste des pièces que le notaire demande, quand chacune est due et où la retrouver.";
+const ld = [
+  { '@type': 'FAQPage', mainEntity: faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
+  { '@type': 'ItemList', itemListElement: pieces.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p[0], url: p[2] })) },
+];
+---
+<Page title={title} description={description} path="/pieces/" ld={ld}>
+<header class="ph2"><div class="wrap" style="max-width:860px">
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href={L('/')}>Accueil</a> › Les pièces</nav>
+  <h1>Documents à fournir pour vendre une maison</h1>
+  <p class="sub" style="margin-top:16px">Votre maison a eu des travaux : voici les pièces que le notaire vous demandera en plus des diagnostics, et où retrouver chacune avant le compromis.</p>
+  <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
+</div></header>
+<section style="padding-top:clamp(24px,3vw,36px)"><div class="wrap" style="max-width:860px">
+  <div class="rep"><div class="lbl">La réponse courte</div><p>Pour vendre une maison qui a eu des travaux, le notaire demande, en plus du titre de propriété et des diagnostics : l'autorisation d'urbanisme, la déclaration d'achèvement et, pour des travaux de moins de dix ans, les factures et les assurances des entreprises. Chaque pièce manquante a un chemin pour être retrouvée ou remplacée.</p></div>
+  <div class="art">
+    <h2>Quels documents de travaux le notaire demande-t-il ?</h2>
+    <div class="tbl"><table><thead><tr><th scope="col">Document</th><th scope="col">Quand il est demandé</th><th scope="col">S'il vous manque</th></tr></thead>
+      <tbody>{pieces.map(([n, q, h, t]) => <tr><th scope="row">{n}</th><td data-label="Quand il est demandé">{q}</td><td data-label="S'il vous manque"><a href={L(h)}>{t}</a></td></tr>)}</tbody></table></div>
+    <p>Cette liste suit celle que le Conseil supérieur du notariat publie pour préparer l'avant-contrat. <a href="https://www.notaires.fr/sites/default/files/2022-09/Check-list%20vente%20immobilie%CC%80re%202022.09.06.pdf" rel="noopener nofollow" target="_blank">Check-list des notaires (septembre 2022)</a>.</p>
+    <h2>Comment constituer le dossier de vente immobilier ?</h2>
+    <p>Commencez par ce qui prend du temps : une copie de permis demande jusqu'à un mois, une déclaration d'achèvement tardive environ quatre. Les factures et les attestations d'assurance se redemandent aux entreprises en quelques jours, si elles existent encore.</p>
+    <p>Le <a href={L('/comparatif/questionnaire-vendeur-notaire/')}>questionnaire vendeur du notaire</a> reprend ces pièces. Remplissez-le avec votre liste sous les yeux.</p>
+    <h2>Et si les travaux n'ont jamais été déclarés ?</h2>
+    <p>Il n'y a alors pas de pièce à retrouver, mais une démarche à faire : voyez la <a href={L('/guides/declaration-prealable-de-regularisation/')}>déclaration préalable de régularisation</a> ou le <a href={L('/guides/permis-de-construire-de-regularisation/')}>permis de construire de régularisation</a>.</p>
+    <h2>Ce que Conformité Travaux fait pour ces documents</h2>
+    <p>Le test gratuit vous donne la liste qui s'applique à vos travaux. À l'ouverture du dossier complet, l'outil <a href={L('/fonctionnalites/demandes-mairie-assureurs/')}>enverra les demandes</a> à la mairie et aux assureurs et <a href={L('/fonctionnalites/dossier-partage-notaire/')}>remettra le dossier au notaire</a>. Ce service n'est pas encore ouvert.</p>
+  </div>
+  <div class="next" style="margin:34px 0 0">
+    <div><h3>Lesquelles vous concernent ?</h3><p>Toutes ne s'appliquent pas à vos travaux. Le test gratuit donne votre liste en deux minutes.</p></div>
+    <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
+  </div>
+</div></section>
+<Faq title="Questions fréquentes sur les documents à fournir pour vendre" items={faq} />
+<section class="final" id="commencer"><div class="wrap">
+  <div>
+    <div class="lbl" style="color:var(--acc2)">Ouverture</div>
+    <h2 style="margin-top:12px">Le dossier complet du bien arrive.</h2>
+    <p>Le test est ouvert. Laissez un e-mail pour être prévenu à l'ouverture du dossier complet. Un seul message.</p>
+  </div>
+  <WaitForm />
+</div></section>
+</Page>

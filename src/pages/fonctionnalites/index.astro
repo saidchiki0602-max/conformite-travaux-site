@@ -1,0 +1,45 @@
+---
+import Page from '../../layouts/Page.astro';
+import WaitForm from '../../components/WaitForm.astro';
+import Faq from '../../components/Faq.astro';
+import fonctions from '../../data/fonctionnalites.json';
+import { L } from '../../lib/links';
+const faq = [
+  { q: "Que peut-on utiliser dès aujourd'hui ?", a: "Le test gratuit : cinq questions, et la liste des pièces que le notaire attendra pour vos travaux. Le dossier complet, avec les demandes, la lecture des documents et le partage, n'est pas encore ouvert." },
+  { q: "Faut-il installer quelque chose ?", a: "Non. Tout se fait dans le navigateur, sur téléphone ou ordinateur." },
+  { q: "L'outil vérifie-t-il les règles d'urbanisme de ma commune ?", a: "Non. Il ne lit pas le plan local d'urbanisme. Il liste les pièces attendues pour la vente et aide à les réunir." },
+  { q: "Une personne intervient-elle sur mon dossier ?", a: "Non. C'est un logiciel : personne chez l'éditeur ne lit vos pièces ni n'écrit à votre place." },
+];
+const title = "Fonctionnalités de Conformité Travaux : ce que fait l'outil";
+const description = "Fonctionnalités de Conformité Travaux : la liste des pièces, les demandes envoyées et relancées, la lecture des documents et le dossier remis au notaire.";
+const ld = [
+  { '@type': 'FAQPage', mainEntity: faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
+  { '@type': 'ItemList', itemListElement: fonctions.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.h1, url: '/fonctionnalites/' + f.slug + '/' })) },
+];
+---
+<Page title={title} description={description} path="/fonctionnalites/" ld={ld}>
+<header class="ph2"><div class="wrap" style="max-width:860px">
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href={L('/')}>Accueil</a> › Fonctionnalités</nav>
+  <div class="lbl">Ce que l'outil fait à votre place</div>
+  <h1 style="margin-top:10px">Fonctionnalités de Conformité Travaux</h1>
+  <p class="sub" style="margin-top:16px">Quatre choses que vous n'avez plus à faire seul avant de vendre : trouver ce qui manque, écrire et relancer, trier vos papiers, tout envoyer au notaire.</p>
+  <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
+</div></header>
+<section style="padding-block:clamp(28px,4vw,44px)"><div class="wrap">
+  <h2>Les quatre fonctions de l'outil</h2>
+  <div class="glist" style="margin-top:22px">{fonctions.map((f, i) => <a class="gcard" href={L('/fonctionnalites/' + f.slug + '/')}><b>{f.etiquette}</b><p>{f.sub}</p><span>{f.nom} →</span></a>)}</div>
+  <div class="next" style="margin-top:34px">
+    <div><h3>Ce qui est ouvert aujourd'hui</h3><p>Le test gratuit, sans compte. Le reste fait partie du dossier complet, pas encore ouvert : 149 € pour un chantier, 349 € pour plusieurs. <a href={L('/tarifs/')}>Voir les tarifs →</a></p></div>
+    <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
+  </div>
+</div></section>
+<Faq title="Questions fréquentes sur les fonctionnalités" items={faq} />
+<section class="final" id="commencer"><div class="wrap">
+  <div>
+    <div class="lbl" style="color:var(--acc2)">Ouverture</div>
+    <h2 style="margin-top:12px">Le dossier complet du bien arrive.</h2>
+    <p>Le test est ouvert. Laissez un e-mail pour être prévenu à l'ouverture du dossier complet. Un seul message.</p>
+  </div>
+  <WaitForm />
+</div></section>
+</Page>

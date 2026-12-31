@@ -50,6 +50,11 @@
 - /comparatif/questionnaire-vendeur-notaire/ : Questionnaire vendeur du notaire : la partie travaux
 - /comparatif/audit-conformite-avant-vente/ : Audit de conformité avant vente : bureau d'études ou outil
 - /fonctionnalites/demandes-mairie-assureurs/ : Demandes de pièces à la mairie et aux assureurs, relancées
+- /fonctionnalites/ : Fonctionnalités de Conformité Travaux
+- /fonctionnalites/liste-des-pieces/ : Liste des pièces de travaux pour la vente d'une maison
+- /fonctionnalites/lecture-des-documents/ : Lecture et classement des documents de travaux
+- /fonctionnalites/dossier-partage-notaire/ : Dossier travaux pour le notaire : un lien et un PDF
+- /pieces/ : Documents à fournir pour vendre une maison après travaux
 - /lexique/ : lexique de 22 termes (DAACT, décennale, dommages-ouvrage, PLU…)
 - /mentions-legales/ et /confidentialite/
 
