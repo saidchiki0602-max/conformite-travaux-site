@@ -1823,9 +1823,9 @@
   {
     "slug": "retrouver-permis-de-construire",
     "faqTitre": "Questions fréquentes pour retrouver un permis de construire",
-    "title": "Retrouver un permis de construire : mairie, en ligne, ancien",
+    "title": "Retrouver un permis de construire : la mairie a 1 mois",
     "h1": "Retrouver un permis de construire",
-    "description": "Retrouver un permis de construire avant de vendre : la demande à la mairie, ce qu'on trouve en ligne, les permis anciens et le délai de réponse.",
+    "description": "Permis perdu, ou accordé à l'ancien propriétaire ? Retrouver un permis de construire se demande par écrit à la mairie, qui a un mois pour répondre.",
     "chapo": "Le notaire demande le permis de l'extension ou de la maison, et vous ne l'avez plus. Voici la demande à envoyer et le délai à prévoir.",
     "reponse": "Un permis de construire se redemande par écrit à la mairie de la commune : elle garde le dossier et doit le communiquer à toute personne qui le demande, même s'il a été accordé à un ancien propriétaire. Elle a un mois pour répondre. En ligne, on trouve la référence d'un permis, rarement le dossier.",
     "pont": {
@@ -1955,9 +1955,9 @@
   {
     "slug": "sous-sol-amenage-non-declare",
     "faqTitre": "Questions fréquentes sur le sous-sol aménagé non déclaré",
-    "title": "Sous-sol aménagé non déclaré : vente et régularisation",
+    "title": "Sous-sol aménagé non déclaré : peut-on vendre la maison ?",
     "h1": "Sous-sol aménagé non déclaré",
-    "description": "Sous-sol aménagé non déclaré : quand une déclaration était due, ce que le notaire verra à la vente, et comment régulariser avant le compromis.",
+    "description": "Sous-sol aménagé non déclaré : oui, la vente reste possible. Quand une déclaration était due, ce que le notaire verra et comment régulariser en un mois.",
     "chapo": "Une chambre, un bureau ou un studio au sous-sol, jamais déclaré, et vous vendez. Voici ce qui était dû, ce qui se verra à la vente, et comment le régler avant le compromis.",
     "reponse": "Un sous-sol aménagé n'empêche pas de vendre, mais il doit être signalé. Une déclaration préalable était due si l'aménagement a créé plus de 5 m² de surface de plancher (un garage en sous-sol devenu pièce, par exemple) ou modifié l'extérieur, comme une fenêtre percée. Dans tous les cas, la surface devait être déclarée aux impôts. La régularisation prend un à trois mois.",
     "pont": {
@@ -2081,9 +2081,9 @@
   {
     "slug": "permis-de-construire-de-regularisation",
     "faqTitre": "Questions fréquentes sur le permis de construire de régularisation",
-    "title": "Permis de construire de régularisation : la demande",
+    "title": "Permis de construire de régularisation : réponse en 2 mois",
     "h1": "Permis de construire de régularisation",
-    "description": "Permis de construire de régularisation : quel formulaire remplir, quoi écrire, le délai de réponse et ce qu'il faut vérifier avant de déposer.",
+    "description": "Permis de construire de régularisation : pas de formulaire spécial, deux mois d'instruction pour une maison. Quoi écrire, et quoi vérifier avant de déposer.",
     "chapo": "Une extension ou une construction de plus de 20 m² faite sans permis, et une vente qui approche. Voici le formulaire à remplir, ce qu'il faut y écrire et le délai à prévoir.",
     "reponse": "Il n'existe pas de formulaire spécial : un permis de construire de régularisation se demande avec le formulaire habituel, en décrivant la construction telle qu'elle existe et en indiquant qu'il s'agit d'une régularisation. La mairie l'instruit selon les règles d'urbanisme d'aujourd'hui, en deux mois pour une maison. Le dépôt est gratuit ; la taxe d'aménagement devient due.",
     "pont": {
@@ -2213,9 +2213,9 @@
   {
     "slug": "declaration-prealable-de-regularisation",
     "faqTitre": "Questions fréquentes sur la déclaration préalable de régularisation",
-    "title": "Déclaration préalable de régularisation : comment la déposer",
+    "title": "Déclaration préalable de régularisation : réponse en 1 mois",
     "h1": "Déclaration préalable de régularisation",
-    "description": "Déclaration préalable de régularisation : pour quels travaux déjà faits, quel formulaire, quoi écrire et le délai de réponse de la mairie avant une vente.",
+    "description": "Véranda, abri ou fenêtre de toit jamais déclarés ? La déclaration préalable de régularisation se dépose après coup : même formulaire, réponse en un mois.",
     "chapo": "Véranda, abri, fenêtre de toit ou garage transformé sans déclaration, et vous vendez. Voici comment déposer la déclaration après coup, et en combien de temps la mairie répond.",
     "reponse": "Une déclaration préalable de régularisation est une déclaration préalable ordinaire, déposée après les travaux. On utilise le même formulaire, en précisant qu'il s'agit de régulariser l'existant et la date de fin des travaux. La mairie répond en un mois ; sans réponse, la déclaration est acceptée. Le dépôt est gratuit.",
     "pont": {
@@ -2349,9 +2349,9 @@
   {
     "slug": "vendre-maison-sans-permis-de-construire",
     "faqTitre": "Questions fréquentes sur la vente d'une maison sans permis de construire",
-    "title": "Vente d'une maison sans permis de construire : que faire",
+    "title": "Vente d'une maison sans permis de construire : possible ?",
     "h1": "Vente d'une maison sans permis de construire",
-    "description": "Vente d'une maison sans permis de construire : ce qui est permis, ce que le notaire écrira, le cas des maisons d'avant 1943 et comment régulariser.",
+    "description": "Vente d'une maison sans permis de construire : oui, si l'acheteur le sait. Le cas des maisons d'avant 1943, ce que le notaire écrit, comment régulariser.",
     "chapo": "La mairie n'a aucun permis pour votre maison, ou il est introuvable, et vous vendez. Voici ce que cela change pour la vente, et ce que vous pouvez faire avant le compromis.",
     "reponse": "La vente d'une maison sans permis de construire n'est pas interdite, mais l'acheteur doit en être informé et le notaire l'écrit dans l'acte. Une maison bâtie avant le 15 juin 1943 est considérée comme régulière : aucun permis n'était exigé. Pour une maison plus récente, il faut soit retrouver le permis, soit régulariser, soit vendre en l'annonçant, avec un prix souvent discuté.",
     "pont": {
@@ -2477,9 +2477,9 @@
   {
     "slug": "maison-non-conforme-au-permis-de-construire",
     "faqTitre": "Questions fréquentes sur la maison non conforme au permis de construire",
-    "title": "Maison non conforme au permis de construire : vendre",
+    "title": "Maison non conforme au permis de construire : la vendre ?",
     "h1": "Maison non conforme au permis de construire",
-    "description": "Maison non conforme au permis de construire : ce que cela change pour la vente, comment la mairie contrôle, et comment remettre le dossier en règle.",
+    "description": "Maison non conforme au permis de construire : elle peut se vendre. La mairie n'a que 3 mois pour contester ; voici comment remettre le dossier en règle.",
     "chapo": "Le permis existe, mais la maison ne lui correspond pas : une fenêtre en plus, un garage déplacé, quelques mètres carrés de trop. Voici ce que cela change pour la vente, et comment le régler.",
     "reponse": "Une maison non conforme au permis de construire peut se vendre, à condition de le dire. L'écart se règle par un permis modificatif tant que les travaux ne sont pas déclarés achevés, ou par une nouvelle demande portant sur l'existant ensuite. La mairie ne peut plus contester la conformité trois mois après la déclaration d'achèvement, cinq dans certains secteurs.",
     "pont": {

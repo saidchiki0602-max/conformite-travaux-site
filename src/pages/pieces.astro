@@ -20,7 +20,7 @@ const faq = [
   { q: "Faut-il fournir les documents des travaux faits par l'ancien propriétaire ?", a: "Oui, s'ils ont moins de dix ans ou s'ils ont modifié la maison. Ils figurent souvent dans votre acte d'achat." },
 ];
 const title = "Documents à fournir pour vendre une maison après travaux";
-const description = "Documents à fournir pour vendre une maison qui a eu des travaux : la liste des pièces que le notaire demande, quand chacune est due et où la retrouver.";
+const description = "Documents à fournir pour vendre une maison qui a eu des travaux : les 7 pièces que le notaire demande, quand chacune est due et où la retrouver.";
 const ld = [
   { '@type': 'FAQPage', mainEntity: faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
   { '@type': 'ItemList', itemListElement: pieces.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p[0], url: p[2] })) },
