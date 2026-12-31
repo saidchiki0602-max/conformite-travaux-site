@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "demandes-mairie-assureurs",
+    "nom": "Demandes et relances",
+    "etiquette": "Ne plus écrire ni relancer soi-même",
+    "title": "Demandes de pièces à la mairie et aux assureurs, relancées",
+    "h1": "Demandes de pièces à la mairie et aux assureurs",
+    "description": "Demandes de pièces à la mairie et aux assureurs : l'outil écrit chaque lettre, l'envoie en votre nom après accord et relance tout seul. Voici comment.",
+    "sub": "Vous ne passez plus vos soirées à écrire à la mairie, à l'assureur et à l'entreprise. L'outil rédige chaque demande, l'envoie en votre nom et relance tant que la pièce n'est pas arrivée.",
+    "apercu": {
+      "titre": "Demandes du dossier",
+      "lignes": [
+        ["Mairie", "Copie du permis et de la déclaration d'achèvement", "Relancée", "warn"],
+        ["Assureur", "Attestation de dommages-ouvrage", "Reçue", "ok"],
+        ["Entreprise de maçonnerie", "Attestation décennale", "Envoyée", "info"],
+        ["Entreprise de couverture", "Facture des travaux", "Adresse à compléter", "mute"]
+      ]
+    },
+    "etapesH": "Comment partent les demandes de pièces ?",
+    "etapes": [
+      ["L'outil rédige", "Une lettre par pièce manquante, avec l'adresse du bien, la parcelle, l'année des travaux et ce qui est demandé."],
+      ["Vous relisez", "Vous pouvez modifier chaque lettre. Rien ne part sans votre accord, donné une fois pour le dossier."],
+      ["L'outil envoie", "En votre nom, à la mairie trouvée dans l'annuaire officiel, à l'assureur et aux entreprises. Vous recevez une copie de chaque envoi."],
+      ["L'outil relance", "Sans réponse après dix jours, une relance part. Une seconde dix jours plus tard. Tout s'arrête dès que la pièce arrive."]
+    ],
+    "vuesH": "Ce que vous voyez dans votre dossier",
+    "vues": [
+      ["Où en est chaque demande", "Brouillon, envoyée, relancée, reçue ou restée sans réponse : un mot par pièce."],
+      ["Ce qui attend une adresse", "Si l'e-mail d'une entreprise manque, la lettre reste prête et l'outil vous le signale."],
+      ["Ce qui est arrivé", "La pièce reçue est rangée à sa place dans le dossier remis au notaire."]
+    ],
+    "gain": ["Ce que vous y gagnez", "Les lettres partent le jour même, pas quand vous trouvez le temps. Et personne n'oublie de relancer la mairie pendant que le compromis approche."],
+    "limites": ["L'outil ne peut pas forcer une mairie ou une entreprise à répondre : après deux relances, il vous le dit.", "Il ne remplace pas une pièce qui n'a jamais existé : dans ce cas, il vous indique la démarche.", "Ce service fait partie du dossier complet, qui n'est pas encore ouvert. Le test gratuit, lui, l'est."],
+    "faqTitre": "Questions fréquentes sur les demandes de pièces",
+    "faq": [
+      {"q": "Qui envoie les demandes à la mairie ?", "a": "L'outil, en votre nom, après votre accord. Vous recevez une copie de chaque envoi. Personne chez l'éditeur n'intervient."},
+      {"q": "Puis-je modifier une lettre avant l'envoi ?", "a": "Oui. Chaque lettre peut être relue et corrigée tant qu'elle n'est pas partie."},
+      {"q": "Combien de fois l'outil relance-t-il ?", "a": "Deux fois, à dix jours d'intervalle. Ensuite la demande est marquée sans réponse et vous décidez de la suite."},
+      {"q": "Et si l'entreprise n'existe plus ?", "a": "La demande ne peut pas aboutir. L'outil vous indique alors l'autre chemin : l'assureur de l'époque, ou la mention à faire dans l'acte."},
+      {"q": "La mairie est-elle obligée de répondre ?", "a": "Oui pour une autorisation d'urbanisme : c'est un document que toute personne peut demander, et elle a un mois pour répondre."}
+    ],
+    "lies": [["/guides/retrouver-permis-de-construire/", "Retrouver un permis de construire"], ["/guides/attestation-decennale-introuvable-vente/", "Attestation décennale introuvable"], ["/comment-ca-marche/", "Comment ça marche, étape par étape"]]
+  }
+]

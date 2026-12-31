@@ -317,5 +317,14 @@
   ],
   "intention": "Un vendeur dont la maison a un permis, mais n'a pas été construite comme sur les plans.",
   "pourquoi": "10 à 100 recherches par mois (Google Ads, 30 déc. 2026)."
+ },
+ "fonctionnalites/demandes-mairie-assureurs": {
+  "requete": "demandes de pièces à la mairie et aux assureurs",
+  "variantes": [
+   "lettre demande copie permis de construire mairie",
+   "relance mairie permis de construire"
+  ],
+  "intention": "Un vendeur qui veut savoir ce que l'outil fait à sa place avant de payer.",
+  "pourquoi": "Aucun volume mesurable (Google Ads, 30 déc. 2026) : page sans trafic attendu, qui sert à convaincre. Contenu repris du code de l'appli (lettres, relances à 10 jours, deux au plus)."
  }
 }

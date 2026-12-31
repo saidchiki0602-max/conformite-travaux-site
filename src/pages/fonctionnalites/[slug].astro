@@ -1,0 +1,61 @@
+---
+import Page from '../../layouts/Page.astro';
+import WaitForm from '../../components/WaitForm.astro';
+import Faq from '../../components/Faq.astro';
+import fonctions from '../../data/fonctionnalites.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return fonctions.map(f => ({ params: { slug: f.slug }, props: { f } })); }
+const { f } = Astro.props;
+const site = Astro.site?.href.replace(/\/$/, '') ?? '';
+const url = site + '/fonctionnalites/' + f.slug + '/';
+const autres = fonctions.filter(x => x.slug !== f.slug);
+const ld = [
+  { '@type': 'HowTo', name: f.h1, step: f.etapes.map(([t, p], i) => ({ '@type': 'HowToStep', position: i + 1, name: t, text: p })) },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: site + '/' }, { '@type': 'ListItem', position: 2, name: f.title, item: url }] },
+  { '@type': 'FAQPage', mainEntity: f.faq.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
+];
+---
+<Page title={f.title} description={f.description} path={'/fonctionnalites/' + f.slug + '/'} ld={ld}>
+<header class="ph2"><div class="wrap" style="max-width:860px">
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href={L('/')}>Accueil</a> › Fonctionnalités</nav>
+  <div class="lbl">{f.etiquette}</div>
+  <h1 style="margin-top:10px">{f.h1}</h1>
+  <p class="sub" style="margin-top:16px">{f.sub}</p>
+  <p style="margin-top:22px"><a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a></p>
+</div></header>
+<section style="padding-block:clamp(24px,3vw,36px) 0"><div class="wrap" style="max-width:860px">
+  <div class="card" style="padding:22px">
+    <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-family:var(--display);font-size:18px">{f.apercu.titre}</b><span class="tag mute">Exemple, données fictives</span></div>
+    <ul style="margin-top:8px">{f.apercu.lignes.map(([qui, quoi, etat, t]) => <li style="justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:12px 0;flex-wrap:wrap"><span><b style="color:var(--ink)">{qui}</b><br />{quoi}</span><span class={'tag ' + t}>{etat}</span></li>)}</ul>
+  </div>
+</div></section>
+<section class="how" style="border-top:0"><div class="wrap">
+  <h2>{f.etapesH}</h2>
+  <div class="steps">{f.etapes.map(([t, p], i) => <div class="st"><div class="n">0{i + 1}</div><h3 style="font-size:18px;margin-top:10px">{t}</h3><p>{p}</p></div>)}</div>
+</div></section>
+<section><div class="wrap">
+  <h2>{f.vuesH}</h2>
+  <div class="tl2" style="grid-template-columns:repeat(3,1fr)">{f.vues.map(([t, p]) => <div><h3 class="h3c">{t}</h3><p>{p}</p></div>)}</div>
+  <div class="next" style="margin-top:34px">
+    <div><h3>{f.gain[0]}</h3><p>{f.gain[1]}</p></div>
+    <a class="btn p" href={L('/verifier-travaux-avant-vente/')}>Faire le test gratuit</a>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap" style="max-width:860px"><div class="art">
+  <h2>Ce que cette fonction ne fait pas</h2>
+  <ul class="ck">{f.limites.map(i => <li>{i}</li>)}</ul>
+  <h2>Combien ça coûte ?</h2>
+  <p>Le test est gratuit, sans compte. Le dossier complet coûtera 149 € pour un chantier et 349 € pour plusieurs chantiers ou une régularisation, payés une fois. <a href={L('/tarifs/')}>Voir les tarifs</a>.</p>
+  <h2>À lire aussi</h2>
+  <ul class="ck">{f.lies.map(([h, t]) => <li><a href={L(h)}>{t}</a></li>)}{autres.map(a => <li><a href={L('/fonctionnalites/' + a.slug + '/')}>{a.h1}</a></li>)}</ul>
+</div></div></section>
+<Faq title={f.faqTitre} items={f.faq} />
+<section class="final" id="commencer"><div class="wrap">
+  <div>
+    <div class="lbl" style="color:var(--acc2)">Ouverture</div>
+    <h2 style="margin-top:12px">Le dossier complet du bien arrive.</h2>
+    <p>Le test est ouvert. Laissez un e-mail pour être prévenu à l'ouverture du dossier complet. Un seul message.</p>
+  </div>
+  <WaitForm />
+</div></section>
+</Page>
