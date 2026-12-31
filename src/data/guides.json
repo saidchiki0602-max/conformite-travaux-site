@@ -89,8 +89,8 @@
   },
   {
     "slug": "declaration-achevement-daact-non-deposee",
-    "title": "Déclaration d'achèvement de travaux non déposée",
-    "description": "La déclaration d'achèvement des travaux n'a jamais été déposée : ce que ça bloque à la vente, le dépôt tardif et le délai de trois mois.",
+    "title": "DAACT jamais déposée : que faire avant de vendre ?",
+    "description": "Déclaration d'achèvement des travaux (DAACT) non déposée ? Vous pouvez encore la déposer, même des années après. Comptez 4 mois avant de vendre.",
     "h1": "Déclaration d'achèvement de travaux non déposée",
     "chapo": "Le cas le plus courant, et le plus facile à régler — à condition de s'y prendre trois à quatre mois avant la signature. Au-delà, il décide la date de l'acte à votre place.",
     "sections": [
@@ -168,8 +168,8 @@
   },
   {
     "slug": "veranda-piscine-non-declaree-vente",
-    "title": "Véranda non déclarée : vendre la maison",
-    "description": "Véranda, abri ou carport jamais déclaré : les seuils qui imposaient une déclaration, la régularisation en un mois, et ce que le notaire attend à la vente.",
+    "title": "Véranda non déclarée : peut-on vendre la maison ?",
+    "description": "Véranda non déclarée : elle n'empêche pas de vendre, mais doit être signalée. Les seuils, la régularisation en un mois, ce que le notaire attend.",
     "h1": "Véranda non déclarée : ce qu'il faut régler avant la vente",
     "chapo": "La véranda est l'annexe qu'on oublie le plus souvent de déclarer, parce qu'on la voit comme une pièce vitrée et non comme une construction. Le notaire, lui, la voit sur le plan et sur les photos de l'annonce.",
     "sections": [
@@ -248,8 +248,8 @@
   },
   {
     "slug": "regulariser-construction-sans-permis",
-    "title": "Régulariser une construction sans permis",
-    "description": "Travaux non déclarés : déposer un permis ou une déclaration de régularisation, les délais de 6 et 10 ans, le coût réel et les pièges du dépôt.",
+    "title": "Régulariser une construction sans permis : délai et coût",
+    "description": "Régulariser une construction sans permis : dépôt en mairie, 1 à 3 mois d'instruction, demande gratuite mais taxe d'aménagement due. Les pièges du dépôt.",
     "h1": "Régulariser une construction sans permis",
     "chapo": "Déposer une demande de régularisation, c'est se signaler soi-même à la mairie. C'est aussi, dans la grande majorité des cas, la décision la moins chère — à condition de savoir ce qu'on risque avant de le faire.",
     "sections": [
@@ -611,9 +611,9 @@
   },
   {
     "slug": "combles-amenages-sans-declaration",
-    "title": "Combles aménagés sans déclaration et vente",
+    "title": "Combles aménagés sans déclaration : peut-on vendre ?",
     "h1": "Combles aménagés sans déclaration : ce que ça change à la vente",
-    "description": "Combles aménagés sans déclaration ni permis : seuils de surface, fenêtres de toit, régularisation et pièces demandées par le notaire à la vente.",
+    "description": "Combles aménagés sans déclaration : la vente reste possible. Les seuils (5 m², 20 m²), la régularisation, et les pièces que le notaire demande.",
     "chapo": "Tout se passe sous le toit, sans emprise nouvelle au sol : c'est pourquoi tant d'aménagements de combles n'ont jamais été déclarés. Ils créent pourtant de la surface, et souvent des ouvertures.",
     "reponse": "L'aménagement de combles crée de la surface de plancher dès que la hauteur sous plafond atteint 1,80 m : une déclaration préalable est due à partir de 5 m² créés, un permis au-delà de 20 m² (40 m² en zone urbaine d'un PLU). La pose de fenêtres de toit exige à elle seule une déclaration préalable. Non déclarés, les combles n'empêchent pas la vente, mais doivent être signalés et peuvent être régularisés en un à trois mois.",
     "sections": [
@@ -1234,9 +1234,9 @@
   },
   {
     "slug": "vendre-maison-sans-dommages-ouvrage",
-    "title": "Vendre sa maison sans dommages-ouvrage ni décennale",
+    "title": "Vendre une maison sans dommages-ouvrage : oui, mais…",
     "h1": "Vendre une maison sans assurance dommages-ouvrage ni décennale : possible, mais voici ce qui change",
-    "description": "Travaux de moins de 10 ans sans dommages-ouvrage ou faits vous-même : la vente reste possible. Ce que le notaire écrit et ce dont vous restez responsable.",
+    "description": "Oui, vous pouvez vendre une maison sans dommages-ouvrage ni décennale. Ce que le notaire écrit, l'effet sur le prix, ce dont vous restez responsable.",
     "chapo": "Une maison construite ou agrandie il y a moins de dix ans, et aucune attestation d'assurance à donner au notaire. C'est fréquent, et la vente reste possible. Ce qui change : ce qui est écrit dans l'acte, et ce dont vous restez responsable après la vente.",
     "reponse": "Oui, on peut vendre. Si les travaux ont moins de dix ans, le notaire doit écrire dans l'acte s'il existe ou non une assurance dommages-ouvrage. Son absence n'annule pas la vente, mais elle pèse sur le prix et peut faire hésiter l'acheteur ou sa banque. Et si vous avez construit ou fait construire, vous restez responsable des dommages graves pendant dix ans après les travaux.",
     "sections": [
@@ -1326,9 +1326,9 @@
   },
   {
     "slug": "factures-travaux-vente-maison",
-    "title": "Factures de travaux et vente de maison : quoi réunir",
+    "title": "Factures de travaux perdues : que donner au notaire ?",
     "h1": "Factures de travaux et vente de la maison : quelles pièces donner au notaire ?",
-    "description": "Vente de maison après travaux : factures, attestations décennales, PV de réception, autorisations à réunir, et que faire si vous ne les avez plus.",
+    "description": "Vente de la maison : les factures de travaux et attestations que le notaire demande, selon l'âge des travaux. Et que faire si vous ne les avez plus.",
     "chapo": "Le jour du compromis, le notaire vous demande « les papiers des travaux ». Lesquels, exactement ? Et si la facture de la véranda a disparu dans un déménagement ? Voici ce qui compte vraiment, et comment le retrouver.",
     "reponse": "Pour des travaux de moins de dix ans, le notaire demande surtout l'attestation d'assurance dommages-ouvrage, les attestations décennales des entreprises et, si une autorisation était nécessaire, le permis ou la déclaration préalable avec la déclaration d'achèvement. Les factures et le procès-verbal de réception datent les travaux et permettent à l'acheteur d'agir contre l'entreprise. Perdus, ils se redemandent à l'entreprise ou à son assureur.",
     "sections": [
@@ -1581,9 +1581,9 @@
   },
   {
     "slug": "certificat-de-conformite-maison-vente",
-    "title": "Certificat de conformité et vente de maison : quel papier ?",
+    "title": "Certificat de conformité maison : supprimé. Que donner ?",
     "h1": "Certificat de conformité demandé pour la vente de la maison : quel papier donner au notaire ?",
-    "description": "Certificat de conformité et vente de maison : il n'existe plus depuis 2007. Le papier à donner au notaire selon l'année des travaux, que faire sans lui.",
+    "description": "Vente de la maison : le notaire réclame le certificat de conformité ? Il n'est plus délivré depuis 2007. Le papier à donner selon l'année des travaux.",
     "chapo": "« Il me faut le certificat de conformité de la maison. » La phrase revient dans beaucoup de ventes, alors que ce document n'est plus délivré depuis 2007. Voici ce que le notaire ou l'acheteur attend vraiment, selon la date de vos travaux.",
     "reponse": "Le certificat de conformité n'est plus délivré depuis le 1er octobre 2007. Pour des travaux terminés depuis cette date, le notaire attend la déclaration d'achèvement des travaux (DAACT) et l'attestation de non-contestation de la mairie. Pour des travaux plus anciens, il attend le certificat de l'époque, dont la mairie peut fournir une copie. Aucun de ces papiers n'est exigé par la loi pour vendre, mais leur absence doit être dite à l'acheteur.",
     "sections": [
