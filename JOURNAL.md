@@ -1,5 +1,10 @@
 # Journal des modifications — conformitetravaux.com
 
+## 31 décembre 2026 — accroches Google de deux guides
+- Guide déclaration d'achèvement : titre Google « DAACT jamais déposée : que faire avant de vendre ? » (avant : « Déclaration d'achèvement de travaux non déposée ») et nouvelle description. Pourquoi : 172 affichages en 7 jours autour de la 10e place et aucun clic ; « daact jamais déposée » est la recherche visible dans la Search Console. Le grand titre de la page ne change pas.
+- Guide certificat de conformité : titre Google « Certificat de conformité maison : supprimé. Que donner ? » (avant : « Certificat de conformité et vente de maison : quel papier ? ») et nouvelle description. À savoir : 94 de ses affichages sur 28 jours viennent d'une recherche sans rapport (« meusetravaux.be conformité domicile ») ; sur ses vraies recherches la page est encore entre la 40e et la 87e place.
+- llms.txt mis à jour avec les deux titres.
+
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
 - Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
 - Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.
