@@ -1,5 +1,9 @@
 # Journal des modifications — conformitetravaux.com
 
+## 2 janvier 2027 — contrôle des grands titres (préparé, en attente de l'accord de Saïd)
+- Nouveau contrôle à chaque mise en ligne (`controle/titres.mjs`, le même sur tous les sites du groupe) : une page nouvelle, ou un grand titre (H1) modifié, est bloqué si le titre porte une suite après le mot-clé (deux-points, question, tiret), dépasse 8 mots ou 60 caractères, ou n'a pas de phrase dessous. Méthode SaaS, étape 3 : sur une page intérieure, le H1 est le mot-clé seul.
+- Aucune page ne change. Les 25 pages déjà en ligne qui ne suivent pas cette règle gardent leur grand titre (liste dans `controle/titres-connus.json`) : on ne touche pas au H1 d'une page déjà référencée.
+
 ## 31 décembre 2026 — référencement : 15 pages ajoutées, menu dépliant (Méthode SaaS)
 Chantier mené avec la Méthode SaaS · Site et architecture, sur un site déjà en ligne : aucune adresse existante modifiée, aucun grand titre (H1) existant touché, design et composants conservés. Le site passe de 30 à 45 pages.
 - Cible confirmée (étape 0) : le vendeur déjà en vente, à qui le notaire ou l'agence réclame un papier. Le compteur de visites le confirme : les 8 visites venues de Google sur un guide sont arrivées sur une page « pièce demandée par le notaire », aucune sur l'abri de jardin.

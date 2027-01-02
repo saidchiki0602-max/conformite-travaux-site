@@ -12,8 +12,9 @@
     "en-ligne": "node controle/en-ligne.mjs",
     "audit": "node scripts/audit.mjs dist",
     "audit:preview": "node scripts/audit.mjs dist-preview",
-    "check": "npm run build && npm run audit && npm run fichiers && npm run ecran",
-    "veille": "python3 -I scripts/audit-live.py"
+    "check": "npm run build && npm run audit && npm run fichiers && npm run titres && npm run ecran",
+    "veille": "python3 -I scripts/audit-live.py",
+    "titres": "node controle/titres.mjs dist"
   },
   "dependencies": {
     "@fontsource/fraunces": "^5.3.0",
