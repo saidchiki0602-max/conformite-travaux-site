@@ -3,7 +3,8 @@
 // Règle (Méthode SaaS · Site et architecture, étape 3) : sur une page intérieure, le H1 est le mot-clé seul,
 // et la phrase du dessous dit ce que le client obtient. Un titre tordu pour faire passer un autre contrôle est une faute.
 // Bloque (code 1) toute page nouvelle, ou tout H1 modifié, dont le grand titre :
-//   - porte une suite après le mot-clé (deux-points, question, exclamation, point-virgule, tiret) ;
+//   - porte une suite après le mot-clé (deux-points, exclamation, point-virgule, tiret, ou une question suivie d'autre chose) ;
+//     une recherche qui est elle-même une question peut finir par « ? » ;
 //   - dépasse 8 mots ou 60 caractères ;
 //   - n'a pas de phrase dessous (60 caractères au moins).
 // Les pages déjà en ligne le jour où le contrôle a été posé gardent leur H1 : elles sont dans controle/titres-connus.json
@@ -32,7 +33,7 @@ for (const f of parcours(dir).sort()) {
   const h1 = txt(m[1]), suite = h.slice(m.index + m[0].length, m.index + m[0].length + 2500);
   const dessous = txt((suite.match(/<p\b[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '');
   const mots = h1.split(/\s+/).filter(Boolean).length, fautes = [];
-  if (/[:?!;]| [-–—] /.test(h1)) fautes.push('porte une suite après le mot-clé (deux-points, question, tiret) : la suite va dans la phrase du dessous');
+  if (/[:!;]| [-–—] |\?(?!\s*$)/.test(h1)) fautes.push('porte une suite après le mot-clé (deux-points, question, tiret) : la suite va dans la phrase du dessous');
   if (mots > 8 || h1.length > 60) fautes.push(`trop long (${mots} mots, ${h1.length} caractères ; 8 mots et 60 caractères au plus)`);
   if (dessous.length < 60) fautes.push('pas de phrase sous le grand titre (60 caractères au moins) pour dire ce que le client obtient');
   if (!fautes.length) continue;
